@@ -1,0 +1,1506 @@
+Age,Monthly_Income_INR,Years_At_Company,Overtime,Job_Role,Work_Life_Balance,Attrition
+25,38309.0,18,No,Developer,Medium,0
+33,49143.0,24,No,Manager,Medium,0
+59,81724.0,8,No,Manager,Low,1
+32,30294.0,3,Yes,Sales Executive,High,1
+58,50463.0,5,No,Manager,,0
+55,29843.0,14,No,Developer,Medium,0
+58,38043.0,2,No,Developer,Medium,0
+55,53520.0,2,No,Sales Executive,Low,1
+32,66787.0,12,Yes,Laboratory Technician,High,0
+23,61146.0,19,No,Research Scientist,Low,0
+24,49439.0,10,Yes,Laboratory Technician,Medium,0
+41,32549.0,5,Yes,Developer,High,0
+31,48837.0,8,No,Manager,Medium,0
+25,39914.0,4,No,Laboratory Technician,Low,0
+58,52376.0,0,No,Research Scientist,Medium,0
+24,62179.0,20,Yes,Developer,Medium,0
+37,72588.0,13,,Laboratory Technician,Low,1
+56,16555.0,8,Yes,Sales Executive,Medium,1
+27,55838.0,4,No,Laboratory Technician,Medium,0
+57,59640.0,0,No,Manager,Medium,0
+46,70743.0,20,Yes,Sales Executive,Low,0
+21,45143.0,25,No,Sales Executive,Medium,0
+48,65963.0,8,No,Laboratory Technician,Medium,1
+46,37118.0,8,No,Research Scientist,Low,0
+28,75790.0,3,Yes,Manager,Medium,0
+34,46479.0,14,No,Sales Executive,High,0
+46,51142.0,19,No,Laboratory Technician,High,0
+58,35323.0,8,No,Research Scientist,Medium,1
+34,38432.0,11,No,Manager,Medium,0
+37,52730.0,11,No,Manager,High,0
+59,61564.0,16,No,Sales Executive,Medium,0
+53,34910.0,9,Yes,Research Scientist,Medium,0
+40,71703.0,6,No,Laboratory Technician,Low,0
+50,51469.0,8,Yes,Research Scientist,Low,1
+60,49530.0,9,No,Developer,Medium,0
+44,60897.0,5,,Laboratory Technician,Medium,0
+40,40537.0,2,No,Sales Executive,High,1
+40,43071.0,15,No,Research Scientist,High,0
+24,74849.0,23,No,Sales Executive,Medium,0
+50,39892.0,20,Yes,Laboratory Technician,Medium,0
+29,60708.0,24,No,Research Scientist,Low,0
+30,40305.0,24,Yes,Developer,Low,0
+32,34499.0,11,Yes,Research Scientist,Medium,0
+38,34265.0,16,Yes,Manager,Medium,0
+49,25498.0,17,Yes,Research Scientist,Medium,0
+23,53464.0,11,Yes,Laboratory Technician,Medium,1
+54,40575.0,9,No,Laboratory Technician,Low,1
+26,70146.0,2,Yes,Laboratory Technician,Medium,0
+51,64337.0,7,No,Research Scientist,Medium,0
+43,44661.0,24,,Laboratory Technician,High,0
+57,72152.0,22,Yes,Research Scientist,High,1
+53,38870.0,1,Yes,Laboratory Technician,Medium,1
+30,49664.0,22,No,Research Scientist,Low,0
+44,90460.0,11,Yes,Research Scientist,Medium,0
+32,65823.0,6,No,Laboratory Technician,High,0
+35,63481.0,7,No,Sales Executive,High,0
+54,51405.0,17,No,Manager,Low,0
+57,41214.0,2,Yes,Research Scientist,High,1
+55,67988.0,0,No,Laboratory Technician,Medium,0
+53,68119.0,10,No,Laboratory Technician,Medium,0
+35,49934.0,7,Yes,Sales Executive,High,0
+38,15000.0,25,No,Laboratory Technician,High,0
+50,52577.0,6,No,Sales Executive,Low,0
+46,48341.0,25,No,Developer,Low,0
+54,31730.0,16,No,Manager,Medium,0
+28,,22,No,Research Scientist,Medium,0
+25,25427.0,7,No,Manager,Medium,0
+54,42894.0,5,Yes,Manager,High,0
+59,72118.0,11,No,Developer,Medium,0
+37,68358.0,10,Yes,Manager,Low,0
+50,58005.0,0,No,Laboratory Technician,Medium,1
+22,15000.0,15,No,Research Scientist,Medium,0
+39,31903.0,4,Yes,Developer,High,1
+50,82272.0,25,No,Laboratory Technician,High,0
+26,95583.0,4,No,Laboratory Technician,High,0
+23,55082.0,17,No,Manager,Medium,0
+21,65150.0,15,No,Research Scientist,Medium,0
+32,41415.0,22,No,Sales Executive,Medium,0
+44,51364.0,15,No,Developer,Medium,0
+53,66194.0,23,No,Laboratory Technician,Medium,1
+56,25453.0,18,No,Developer,Medium,0
+32,45690.0,4,,Sales Executive,Medium,0
+56,75446.0,6,No,Research Scientist,Low,0
+51,62724.0,25,No,Manager,Medium,0
+27,59998.0,5,No,Laboratory Technician,Medium,0
+21,66025.0,3,Yes,Sales Executive,Low,0
+27,60895.0,8,Yes,Manager,Medium,0
+38,63236.0,21,No,Research Scientist,Medium,0
+29,50524.0,10,No,Manager,High,0
+40,38744.0,4,No,Developer,Medium,1
+38,52569.0,8,No,Research Scientist,Medium,0
+38,72897.0,8,No,Laboratory Technician,Medium,0
+36,83851.0,22,Yes,Manager,High,0
+26,74573.0,25,Yes,Manager,High,0
+38,60169.0,23,Yes,Research Scientist,Low,0
+31,32552.0,23,No,Research Scientist,High,0
+49,36028.0,25,,Developer,High,0
+59,51331.0,24,No,Research Scientist,Medium,0
+39,60136.0,14,Yes,Research Scientist,High,1
+43,69715.0,3,Yes,Developer,Low,0
+59,34228.0,13,Yes,Developer,Medium,0
+44,60015.0,11,No,Developer,Low,0
+31,52461.0,3,No,Developer,Low,1
+42,30445.0,21,No,Research Scientist,Low,0
+28,52315.0,8,No,Research Scientist,High,0
+51,39796.0,17,No,Manager,Medium,0
+58,42882.0,3,No,Developer,High,1
+33,87679.0,24,No,Manager,Low,0
+21,37529.0,11,No,Sales Executive,Medium,0
+59,43347.0,17,No,Developer,High,0
+44,53306.0,0,Yes,Manager,Medium,0
+29,59485.0,22,No,Manager,Medium,0
+48,75129.0,8,Yes,Developer,Low,0
+29,17868.0,25,No,Manager,Medium,0
+25,65887.0,19,,Developer,Medium,0
+55,64246.0,24,No,Developer,Medium,0
+37,65989.0,3,No,Sales Executive,Medium,0
+52,50894.0,25,No,Laboratory Technician,Medium,0
+33,54571.0,23,Yes,Research Scientist,Medium,0
+48,36313.0,4,No,Developer,Low,0
+47,72616.0,6,No,Sales Executive,High,0
+44,,11,Yes,Research Scientist,Medium,0
+22,47449.0,7,Yes,Developer,High,0
+50,35385.0,9,No,Sales Executive,Medium,0
+32,15991.0,17,No,Manager,High,0
+43,51698.0,17,Yes,Sales Executive,Low,0
+24,39011.0,9,No,Laboratory Technician,High,0
+52,68568.0,13,No,Laboratory Technician,Medium,0
+23,45876.0,20,No,Research Scientist,Medium,0
+34,23437.0,6,No,Sales Executive,High,0
+48,57688.0,17,No,Sales Executive,High,0
+23,76152.0,0,No,Developer,Medium,0
+56,56508.0,6,Yes,Sales Executive,Medium,0
+60,60373.0,6,No,Research Scientist,Medium,1
+37,62514.0,3,Yes,Sales Executive,High,0
+33,15000.0,6,No,Laboratory Technician,High,0
+44,80309.0,8,Yes,Research Scientist,Medium,0
+60,68627.0,12,No,Research Scientist,Low,0
+58,41946.0,22,Yes,Research Scientist,Low,1
+41,52657.0,2,Yes,Developer,Medium,1
+51,69131.0,11,No,Sales Executive,Low,1
+36,42117.0,1,No,Sales Executive,Low,1
+55,15000.0,25,No,Developer,Low,0
+29,55572.0,10,No,Research Scientist,Medium,0
+44,40325.0,15,No,Research Scientist,High,0
+32,,24,Yes,Sales Executive,Low,0
+44,78994.0,3,Yes,Sales Executive,Medium,1
+54,46721.0,3,Yes,Research Scientist,Medium,1
+28,65892.0,10,Yes,Sales Executive,Low,1
+32,15000.0,15,No,Research Scientist,Medium,0
+33,56306.0,5,No,Developer,Medium,0
+25,71084.0,5,No,Manager,High,0
+60,59147.0,19,No,Laboratory Technician,,0
+54,73238.0,7,No,Research Scientist,Medium,0
+57,65210.0,25,Yes,Research Scientist,Low,0
+38,55417.0,25,No,Research Scientist,Low,0
+46,71678.0,24,No,Manager,Medium,0
+54,91550.0,8,No,Laboratory Technician,High,0
+55,23889.0,4,Yes,Sales Executive,Medium,0
+59,63153.0,22,Yes,Manager,High,0
+60,55723.0,12,No,Sales Executive,Medium,0
+40,37667.0,8,No,Manager,High,1
+50,70560.0,19,Yes,Sales Executive,High,0
+31,79406.0,11,No,Laboratory Technician,Medium,0
+52,50668.0,2,No,Developer,,0
+31,76519.0,16,No,Laboratory Technician,Low,0
+55,57335.0,16,Yes,Developer,Low,0
+56,15000.0,4,No,Developer,Low,0
+24,62089.0,12,Yes,Laboratory Technician,High,0
+26,41246.0,21,No,Sales Executive,Low,0
+38,40642.0,12,No,Developer,Medium,0
+24,37086.0,14,No,Manager,High,0
+44,56791.0,14,No,Research Scientist,Medium,0
+23,60316.0,19,No,Developer,High,0
+38,58294.0,19,No,Manager,Medium,0
+41,79383.0,22,No,Research Scientist,Medium,0
+49,65195.0,4,No,Laboratory Technician,High,0
+41,27304.0,0,Yes,Developer,Medium,1
+52,51761.0,10,No,Developer,Medium,1
+24,56193.0,5,No,Developer,Medium,0
+59,56611.0,16,No,Sales Executive,Low,0
+25,59545.0,15,No,Research Scientist,Medium,0
+37,41542.0,18,No,Sales Executive,Medium,0
+36,20426.0,17,No,Developer,Medium,0
+43,34469.0,6,No,Manager,High,0
+39,56979.0,14,No,Research Scientist,Low,0
+40,54866.0,24,No,Manager,High,0
+45,63914.0,13,Yes,Laboratory Technician,High,0
+39,44553.0,21,No,Sales Executive,High,0
+26,71907.0,10,No,Research Scientist,High,0
+43,56572.0,8,Yes,Developer,Medium,0
+59,38761.0,10,No,Manager,High,0
+43,43800.0,8,No,Manager,High,0
+42,70565.0,16,No,Developer,Medium,0
+46,51228.0,1,Yes,Laboratory Technician,Medium,1
+55,48066.0,22,No,Research Scientist,Low,0
+26,41701.0,10,Yes,Manager,Medium,0
+45,60395.0,7,No,Sales Executive,Low,0
+32,19494.0,16,No,Developer,Low,0
+43,32247.0,16,Yes,Research Scientist,Low,0
+55,49200.0,2,No,Manager,Medium,0
+42,45947.0,15,No,Manager,High,1
+48,75008.0,25,No,Sales Executive,Low,0
+24,15000.0,7,No,Laboratory Technician,Low,0
+25,64466.0,7,No,Research Scientist,Low,1
+52,48567.0,5,No,Manager,High,0
+42,65604.0,10,No,Laboratory Technician,Medium,0
+25,48437.0,3,No,Research Scientist,Low,0
+32,68273.0,0,No,Developer,Medium,0
+31,36794.0,16,Yes,Sales Executive,Medium,0
+58,49243.0,8,Yes,Research Scientist,Medium,1
+47,82961.0,15,Yes,Manager,Medium,0
+48,57917.0,23,No,Laboratory Technician,High,0
+57,54992.0,20,No,Sales Executive,Medium,0
+24,47395.0,12,No,Manager,Medium,0
+60,55387.0,20,Yes,Laboratory Technician,Low,0
+27,80165.0,15,No,Developer,Medium,0
+26,36535.0,15,No,Sales Executive,Medium,0
+21,72422.0,0,No,Laboratory Technician,Medium,0
+28,17202.0,10,No,Laboratory Technician,Medium,0
+28,71038.0,2,No,Laboratory Technician,High,0
+22,57259.0,1,No,Manager,High,0
+55,42982.0,10,No,Developer,High,0
+29,52851.0,24,No,Sales Executive,High,0
+36,56490.0,15,No,Sales Executive,Medium,0
+53,45497.0,7,No,Sales Executive,Medium,1
+32,43151.0,13,No,Manager,Low,0
+29,66720.0,2,No,Developer,High,0
+33,50321.0,24,Yes,Sales Executive,Medium,0
+30,57347.0,19,Yes,Manager,Low,0
+34,64448.0,25,,Sales Executive,Medium,0
+53,33169.0,4,No,Manager,Medium,1
+26,44879.0,9,No,Manager,Low,0
+60,,18,No,Laboratory Technician,Medium,0
+40,21565.0,16,No,Manager,Medium,0
+60,39584.0,11,No,Sales Executive,High,0
+53,43540.0,23,Yes,Sales Executive,Medium,0
+35,68530.0,23,No,Research Scientist,High,0
+36,75101.0,24,Yes,Laboratory Technician,High,0
+30,40758.0,1,No,Manager,Medium,0
+49,34508.0,14,No,Laboratory Technician,Medium,0
+50,52131.0,20,No,Developer,Medium,0
+25,55145.0,18,No,Research Scientist,Low,0
+59,62406.0,8,No,Sales Executive,Low,0
+38,34981.0,3,Yes,Manager,Medium,0
+28,84014.0,15,No,Research Scientist,Low,0
+59,52032.0,1,Yes,Laboratory Technician,Low,0
+47,51698.0,18,No,Research Scientist,Medium,0
+59,58462.0,5,No,Research Scientist,High,1
+60,32934.0,11,Yes,Developer,Medium,0
+54,62107.0,22,Yes,Laboratory Technician,Medium,0
+53,63109.0,20,Yes,Laboratory Technician,Low,0
+47,19659.0,19,Yes,Research Scientist,Medium,0
+48,66088.0,3,No,Manager,Medium,0
+35,67546.0,25,No,Manager,Medium,0
+37,21638.0,18,No,Laboratory Technician,Low,0
+55,27635.0,17,No,Manager,Medium,0
+47,73352.0,18,No,Manager,Low,0
+26,43838.0,23,No,Research Scientist,Low,0
+50,57027.0,19,No,Developer,Low,0
+42,38037.0,0,Yes,Research Scientist,High,0
+60,42918.0,1,No,Manager,High,1
+37,56721.0,5,No,Sales Executive,Low,1
+60,70711.0,2,No,Research Scientist,High,0
+52,85457.0,17,No,Developer,High,0
+33,53374.0,11,No,Laboratory Technician,Low,0
+60,27609.0,13,No,Laboratory Technician,Medium,0
+23,79660.0,22,No,Laboratory Technician,High,0
+43,42838.0,16,Yes,Laboratory Technician,High,0
+22,49185.0,24,Yes,Developer,Medium,0
+24,56570.0,17,No,Developer,Medium,0
+25,50255.0,19,No,Research Scientist,Low,0
+37,39909.0,9,Yes,Manager,High,0
+57,89979.0,15,No,Developer,Low,0
+33,33611.0,24,Yes,Developer,Medium,0
+37,48877.0,24,Yes,Sales Executive,Low,0
+34,67160.0,8,Yes,Laboratory Technician,Medium,0
+28,57067.0,18,No,Developer,Low,0
+28,54283.0,22,Yes,Manager,Medium,0
+21,29779.0,11,Yes,Manager,Medium,0
+41,64385.0,16,No,Developer,Medium,0
+58,63471.0,0,No,Research Scientist,Low,0
+22,59637.0,0,No,Manager,High,0
+55,54349.0,25,Yes,Research Scientist,Medium,0
+50,23709.0,3,No,Laboratory Technician,High,1
+29,74399.0,16,Yes,Manager,Medium,0
+29,60290.0,14,No,Developer,Low,0
+34,55106.0,4,Yes,Developer,High,0
+59,86549.0,1,No,Developer,High,0
+57,48802.0,13,Yes,Manager,Low,0
+47,30516.0,9,No,Manager,Medium,0
+34,15000.0,2,No,Developer,Medium,0
+30,64008.0,22,No,Sales Executive,Low,0
+42,58369.0,5,Yes,Developer,High,1
+40,77816.0,12,No,Manager,Low,0
+37,49429.0,21,Yes,Research Scientist,Medium,1
+39,42499.0,14,Yes,Laboratory Technician,Low,0
+60,26114.0,21,No,Developer,Low,0
+51,29600.0,14,No,Research Scientist,Low,0
+29,58891.0,16,No,Manager,Medium,0
+53,59524.0,23,No,Developer,High,0
+27,34291.0,25,No,Manager,High,0
+38,59414.0,23,No,Manager,Medium,0
+45,38678.0,16,No,Laboratory Technician,Medium,0
+35,46770.0,15,No,Laboratory Technician,Medium,0
+32,67649.0,4,Yes,Laboratory Technician,Low,0
+48,35590.0,9,No,Sales Executive,Medium,0
+53,50168.0,1,,Manager,Medium,0
+27,72620.0,11,No,Manager,Low,0
+42,53245.0,2,Yes,Research Scientist,Medium,0
+45,39293.0,0,Yes,Developer,High,0
+38,69536.0,10,Yes,Developer,High,0
+43,22605.0,15,No,Developer,Medium,0
+57,49661.0,20,Yes,Research Scientist,High,0
+56,65238.0,23,Yes,Sales Executive,High,0
+60,69855.0,0,Yes,Research Scientist,High,0
+25,89770.0,10,No,Laboratory Technician,Low,0
+24,24084.0,7,No,Laboratory Technician,High,0
+40,60178.0,11,No,Research Scientist,Low,0
+23,47210.0,24,No,Manager,Medium,0
+31,31236.0,14,No,Developer,Medium,0
+45,52918.0,0,Yes,Sales Executive,Medium,0
+57,50992.0,11,Yes,Manager,Medium,0
+43,48568.0,20,No,Developer,Medium,0
+47,74591.0,10,Yes,Developer,Low,0
+42,54167.0,15,No,Sales Executive,Medium,0
+42,49599.0,4,No,Developer,Medium,0
+34,79484.0,3,No,Sales Executive,Low,0
+25,52956.0,20,No,Developer,High,0
+44,55086.0,25,Yes,Developer,Medium,0
+33,47809.0,20,No,Developer,Low,0
+26,57994.0,17,No,Manager,Medium,0
+35,57340.0,24,No,Research Scientist,Low,0
+48,71636.0,13,Yes,Sales Executive,High,0
+31,60046.0,9,Yes,Manager,Medium,0
+48,26238.0,15,No,Developer,Medium,0
+34,51099.0,11,No,Sales Executive,High,0
+59,78607.0,23,No,Sales Executive,Low,0
+52,28423.0,3,No,Sales Executive,Medium,1
+55,37733.0,1,Yes,Manager,Medium,0
+59,40601.0,9,Yes,Laboratory Technician,Low,0
+29,60555.0,22,Yes,Manager,High,0
+35,15000.0,8,No,Sales Executive,Low,0
+28,24761.0,23,Yes,Manager,High,1
+31,55176.0,2,No,Research Scientist,High,0
+43,61250.0,12,No,Laboratory Technician,High,1
+43,25123.0,9,No,Manager,Medium,0
+57,64769.0,2,Yes,Manager,Medium,1
+50,41461.0,10,No,Sales Executive,Low,0
+55,79821.0,6,Yes,Research Scientist,Low,1
+22,61058.0,14,No,Laboratory Technician,High,0
+39,15000.0,3,No,Developer,High,1
+32,68737.0,10,No,Laboratory Technician,Low,0
+53,39198.0,24,No,Laboratory Technician,Low,0
+27,43146.0,4,Yes,Manager,Low,0
+42,88947.0,25,No,Laboratory Technician,Medium,0
+29,72772.0,22,No,Manager,Medium,0
+48,69708.0,24,No,Research Scientist,High,0
+37,33193.0,4,No,Laboratory Technician,Low,0
+47,71357.0,15,No,Sales Executive,Low,0
+55,52854.0,6,No,Laboratory Technician,Medium,1
+44,59259.0,6,No,Laboratory Technician,Medium,0
+27,52811.0,5,No,Laboratory Technician,High,1
+26,54696.0,23,No,Laboratory Technician,Medium,0
+37,64604.0,0,No,Manager,High,0
+59,41894.0,12,No,Research Scientist,Medium,0
+51,52165.0,17,No,Manager,Medium,0
+25,78594.0,12,Yes,Sales Executive,Low,0
+30,60405.0,24,Yes,Research Scientist,Medium,0
+50,57000.0,21,No,Sales Executive,High,0
+41,59344.0,15,Yes,Developer,High,0
+37,29241.0,0,No,Laboratory Technician,Low,0
+41,76328.0,1,No,Sales Executive,,0
+46,37404.0,25,No,Sales Executive,High,0
+45,41966.0,3,No,Developer,High,0
+41,43377.0,4,Yes,Research Scientist,Low,0
+21,43444.0,22,Yes,Manager,Medium,0
+39,41555.0,0,No,Manager,Medium,0
+31,41531.0,18,No,Manager,Medium,0
+50,50740.0,8,No,Sales Executive,Medium,0
+55,54674.0,3,No,Manager,Low,0
+55,95582.0,4,Yes,Laboratory Technician,Low,1
+35,65865.0,22,Yes,Sales Executive,Medium,0
+31,73013.0,13,No,Sales Executive,Low,0
+22,55444.0,16,No,Sales Executive,High,0
+26,54710.0,15,No,Developer,Medium,0
+33,38418.0,10,Yes,Laboratory Technician,Medium,0
+45,48213.0,15,No,Manager,Low,0
+56,45179.0,13,Yes,Laboratory Technician,Low,0
+33,67781.0,10,Yes,Manager,Low,0
+23,22085.0,10,No,Laboratory Technician,Medium,0
+21,26855.0,3,No,Research Scientist,Medium,0
+37,34264.0,13,No,Sales Executive,Medium,0
+22,30049.0,6,No,Manager,Low,0
+44,33732.0,16,No,Developer,High,0
+35,70654.0,15,No,Laboratory Technician,Medium,0
+37,49188.0,19,No,Sales Executive,Medium,0
+26,67733.0,1,Yes,Manager,Medium,0
+22,51977.0,4,Yes,Laboratory Technician,Medium,0
+55,42067.0,0,No,Sales Executive,Medium,1
+51,60075.0,7,No,Sales Executive,Medium,0
+21,64883.0,24,No,Laboratory Technician,Medium,0
+48,85881.0,19,Yes,Sales Executive,Low,0
+46,34058.0,5,No,Developer,Medium,0
+44,31495.0,0,No,Manager,Medium,0
+38,44946.0,19,No,Sales Executive,High,0
+31,86146.0,13,No,Sales Executive,Low,0
+53,47171.0,11,No,Sales Executive,,0
+30,38068.0,15,No,Manager,Medium,0
+22,35620.0,7,No,Sales Executive,Medium,0
+25,27966.0,11,Yes,Developer,Medium,0
+32,57409.0,13,Yes,Manager,High,0
+26,27510.0,6,No,Sales Executive,Medium,0
+48,59576.0,11,No,Manager,Low,0
+48,40401.0,7,Yes,Sales Executive,High,1
+49,39771.0,9,No,Research Scientist,Medium,1
+23,57774.0,14,,Sales Executive,Medium,0
+48,42471.0,16,No,Developer,Medium,0
+48,41933.0,18,Yes,Sales Executive,High,1
+30,42595.0,5,No,Sales Executive,Medium,0
+25,34576.0,23,No,Manager,Medium,0
+53,19936.0,5,Yes,Developer,Medium,0
+59,50532.0,8,Yes,Laboratory Technician,Medium,0
+48,61512.0,11,No,Sales Executive,High,0
+46,63234.0,3,No,Sales Executive,Medium,0
+35,46725.0,19,No,Research Scientist,Low,0
+25,38314.0,18,Yes,Developer,Medium,0
+57,30690.0,24,No,Sales Executive,Low,0
+36,67663.0,17,Yes,Laboratory Technician,Low,0
+45,72049.0,16,No,Manager,Medium,0
+54,62359.0,5,No,Manager,High,0
+31,59045.0,3,Yes,Research Scientist,Medium,0
+60,,18,No,Manager,Medium,1
+31,50559.0,5,No,Research Scientist,Medium,0
+32,42562.0,7,Yes,Research Scientist,Medium,0
+47,17954.0,1,Yes,Laboratory Technician,Medium,0
+29,50465.0,23,No,Laboratory Technician,Medium,0
+48,38636.0,16,Yes,Laboratory Technician,Medium,0
+31,40655.0,6,No,Laboratory Technician,Medium,0
+58,56476.0,19,No,Laboratory Technician,Medium,0
+57,68051.0,1,Yes,Sales Executive,High,0
+55,40627.0,15,No,Research Scientist,High,0
+47,42930.0,9,No,Sales Executive,High,0
+36,49590.0,19,Yes,Manager,Medium,0
+35,29132.0,23,Yes,Laboratory Technician,Medium,0
+52,64393.0,10,No,Manager,Low,0
+33,32429.0,8,No,Developer,Low,0
+48,67726.0,0,No,Laboratory Technician,Medium,0
+45,33727.0,15,Yes,Manager,High,0
+42,22507.0,14,No,Manager,High,0
+23,58944.0,5,No,Laboratory Technician,Low,0
+29,39030.0,9,No,Research Scientist,,0
+37,39827.0,14,Yes,Laboratory Technician,Low,0
+42,27671.0,24,No,Sales Executive,Medium,1
+21,76098.0,5,Yes,Research Scientist,Medium,0
+36,31912.0,15,No,Research Scientist,High,0
+31,60151.0,7,No,Sales Executive,High,0
+48,43255.0,25,Yes,Sales Executive,High,0
+45,29756.0,21,No,Sales Executive,Medium,0
+26,59576.0,19,Yes,Research Scientist,Medium,0
+24,61334.0,1,,Sales Executive,Medium,0
+58,41682.0,4,No,Manager,Medium,1
+21,22246.0,12,Yes,Developer,Low,0
+41,47066.0,20,No,Manager,Medium,0
+28,74382.0,0,Yes,Research Scientist,Medium,0
+46,49968.0,13,No,Laboratory Technician,High,0
+21,21240.0,15,Yes,Developer,Medium,0
+52,56918.0,8,No,Sales Executive,Medium,1
+34,48035.0,10,No,Sales Executive,Medium,0
+26,51310.0,20,No,Sales Executive,Low,0
+60,60191.0,22,No,Developer,Medium,0
+38,44365.0,11,Yes,Manager,Medium,0
+25,48511.0,9,No,Research Scientist,Medium,0
+29,45411.0,19,No,Manager,High,0
+41,53753.0,13,No,Sales Executive,Medium,0
+52,46121.0,3,Yes,Manager,Low,0
+35,66988.0,7,No,Manager,Medium,0
+47,32858.0,15,No,Laboratory Technician,Medium,0
+25,78193.0,15,No,Manager,Medium,0
+42,60835.0,0,No,Research Scientist,High,0
+33,78127.0,14,No,Laboratory Technician,Low,0
+55,59962.0,23,Yes,Manager,High,0
+36,26709.0,16,No,Developer,Medium,0
+23,31680.0,2,No,Developer,Medium,0
+24,50682.0,11,No,Laboratory Technician,High,0
+29,38102.0,23,No,Research Scientist,Low,0
+39,79077.0,12,Yes,Sales Executive,Medium,0
+34,24797.0,13,No,Developer,Low,0
+33,,7,Yes,Developer,High,0
+46,61980.0,2,Yes,Research Scientist,Low,1
+40,80387.0,20,No,Developer,Medium,0
+53,72888.0,4,No,Manager,High,0
+58,29302.0,23,No,Research Scientist,Medium,0
+54,25411.0,6,No,Manager,Low,1
+39,40685.0,8,No,Laboratory Technician,Low,0
+56,79593.0,0,Yes,Sales Executive,Medium,0
+52,49176.0,2,No,Laboratory Technician,Low,0
+56,57287.0,21,No,Developer,Medium,0
+48,52670.0,3,Yes,Developer,High,0
+57,23252.0,1,No,Research Scientist,High,0
+33,61697.0,21,Yes,Manager,High,0
+38,54607.0,22,Yes,Manager,Low,0
+48,55977.0,19,No,Research Scientist,Low,0
+60,15000.0,18,Yes,Laboratory Technician,Medium,1
+51,66959.0,21,Yes,Manager,Low,0
+27,88250.0,16,Yes,Manager,High,0
+56,33495.0,2,Yes,Research Scientist,Medium,0
+27,47448.0,2,No,Research Scientist,Low,0
+60,49651.0,12,No,Laboratory Technician,Medium,1
+57,44233.0,8,No,Sales Executive,Low,0
+48,45574.0,5,No,Research Scientist,Medium,0
+44,93197.0,4,No,Laboratory Technician,Low,0
+25,53591.0,7,Yes,Developer,Medium,0
+31,35618.0,3,No,Manager,High,0
+21,49055.0,23,Yes,Manager,Low,0
+26,73767.0,6,Yes,Sales Executive,Low,0
+57,35758.0,5,No,Research Scientist,Low,0
+59,45245.0,17,No,Manager,Low,1
+30,64167.0,25,Yes,Research Scientist,Medium,0
+27,37140.0,10,No,Research Scientist,Medium,0
+28,51452.0,21,No,Sales Executive,Medium,0
+34,107531.0,17,Yes,Laboratory Technician,Low,1
+32,53007.0,8,No,Laboratory Technician,Low,0
+36,51976.0,19,Yes,Developer,Medium,0
+32,26585.0,14,No,Laboratory Technician,Medium,0
+35,41642.0,25,No,Laboratory Technician,Low,0
+27,58994.0,9,Yes,Manager,High,0
+23,38270.0,20,Yes,Sales Executive,Low,0
+47,40637.0,12,No,Laboratory Technician,Low,0
+59,26904.0,16,Yes,Sales Executive,Medium,0
+45,55048.0,9,No,Manager,High,0
+22,45600.0,5,No,Developer,Medium,0
+40,30861.0,9,No,Sales Executive,Medium,0
+23,61846.0,5,No,Laboratory Technician,Low,0
+35,47569.0,2,Yes,Laboratory Technician,Medium,1
+23,56221.0,2,No,Sales Executive,Medium,1
+25,71406.0,18,No,Research Scientist,Medium,0
+43,52336.0,8,No,Laboratory Technician,Low,0
+27,18422.0,24,Yes,Manager,High,0
+35,71159.0,3,No,Manager,Low,0
+33,50553.0,8,No,Laboratory Technician,Medium,0
+34,70918.0,23,Yes,Laboratory Technician,Medium,0
+22,32463.0,6,Yes,Developer,High,1
+46,21544.0,18,Yes,Laboratory Technician,Low,0
+51,32435.0,2,Yes,Laboratory Technician,Low,0
+48,73361.0,10,No,Manager,Low,0
+60,29702.0,3,No,Laboratory Technician,Low,0
+59,22856.0,16,Yes,Research Scientist,Low,0
+53,42322.0,10,No,Research Scientist,Medium,0
+38,55741.0,19,Yes,Developer,High,0
+59,36585.0,12,No,Manager,Medium,0
+52,55218.0,19,No,Developer,High,0
+27,43981.0,12,No,Manager,Medium,0
+28,52778.0,22,No,Developer,Low,0
+50,67935.0,21,No,Developer,Medium,0
+25,61448.0,1,Yes,Manager,Medium,0
+55,73629.0,10,No,Research Scientist,Medium,0
+57,65918.0,5,Yes,Laboratory Technician,Low,1
+46,66689.0,6,No,Developer,Medium,1
+38,65969.0,24,No,Manager,Medium,0
+27,50159.0,0,No,Laboratory Technician,Low,0
+32,62479.0,19,No,Laboratory Technician,High,0
+46,76815.0,2,No,Manager,High,0
+54,59646.0,2,Yes,Manager,Medium,0
+29,49741.0,20,No,Manager,High,0
+32,79086.0,15,Yes,Developer,High,0
+41,51121.0,12,No,Research Scientist,Medium,0
+30,45883.0,4,No,Sales Executive,Medium,0
+27,66381.0,20,No,Laboratory Technician,Medium,0
+31,43134.0,2,No,Manager,Low,0
+55,42902.0,17,No,Sales Executive,Low,0
+47,64375.0,6,No,Sales Executive,Low,0
+31,82795.0,3,Yes,Laboratory Technician,Low,0
+41,55236.0,1,No,Laboratory Technician,Medium,0
+34,37406.0,22,Yes,Sales Executive,Medium,0
+26,43410.0,11,,Sales Executive,High,0
+43,56279.0,7,No,Sales Executive,Medium,0
+52,63867.0,21,Yes,Sales Executive,Low,0
+48,60371.0,7,No,Sales Executive,Low,0
+44,36841.0,11,Yes,Sales Executive,Medium,0
+50,59744.0,12,No,Manager,,0
+28,51212.0,2,Yes,Manager,Low,0
+50,69941.0,23,Yes,Research Scientist,Low,0
+32,52065.0,9,No,Research Scientist,Medium,0
+48,66353.0,19,No,Laboratory Technician,High,0
+43,71877.0,18,No,Manager,High,0
+28,,17,No,Sales Executive,High,0
+43,81795.0,14,No,Manager,Medium,0
+21,70938.0,22,No,Manager,Medium,0
+54,58672.0,2,No,Research Scientist,Low,1
+23,32342.0,9,No,Research Scientist,Medium,0
+58,19855.0,18,No,Research Scientist,Medium,0
+58,39540.0,24,No,Laboratory Technician,Low,0
+54,54602.0,2,No,Research Scientist,Low,0
+42,38921.0,0,Yes,Laboratory Technician,Low,0
+57,58323.0,8,No,Research Scientist,Medium,0
+59,15000.0,17,No,Manager,Medium,0
+26,74086.0,12,Yes,Sales Executive,Low,0
+51,41751.0,10,Yes,Laboratory Technician,Medium,0
+31,44259.0,23,Yes,Research Scientist,Medium,0
+33,25372.0,1,No,Developer,Low,0
+47,,11,Yes,Developer,Medium,0
+30,42485.0,23,Yes,Laboratory Technician,Medium,0
+51,48014.0,3,No,Laboratory Technician,High,0
+59,29614.0,1,No,Manager,Low,0
+48,45294.0,13,No,Developer,Medium,0
+22,80347.0,18,No,Sales Executive,High,0
+36,29642.0,23,No,Manager,Medium,0
+21,66602.0,9,No,Sales Executive,Medium,0
+49,43695.0,2,No,Manager,Low,0
+55,,21,No,Laboratory Technician,Medium,0
+29,51848.0,11,Yes,Sales Executive,High,0
+56,28430.0,13,Yes,Research Scientist,High,1
+31,36877.0,11,Yes,Developer,High,0
+39,56758.0,10,No,Sales Executive,Medium,0
+40,56216.0,6,No,Laboratory Technician,Medium,0
+59,51803.0,20,Yes,Research Scientist,Medium,0
+36,59108.0,19,Yes,Research Scientist,Medium,0
+38,35151.0,5,Yes,Research Scientist,Low,1
+47,78394.0,16,No,Manager,Medium,0
+44,29185.0,19,No,Sales Executive,High,0
+55,65778.0,21,Yes,Manager,Medium,1
+51,29988.0,23,No,Research Scientist,High,0
+39,41326.0,21,No,Developer,Medium,0
+38,78424.0,16,No,Laboratory Technician,High,0
+35,63968.0,5,Yes,Manager,Medium,0
+42,71351.0,1,No,Laboratory Technician,Medium,0
+36,45563.0,21,Yes,Research Scientist,Low,1
+39,22327.0,8,No,Sales Executive,Medium,0
+57,36956.0,13,No,Developer,Low,0
+39,47082.0,22,Yes,Manager,High,0
+27,52196.0,3,No,Laboratory Technician,Medium,0
+34,50096.0,3,No,Sales Executive,High,1
+48,58553.0,19,Yes,Sales Executive,Low,0
+49,20782.0,10,Yes,Laboratory Technician,High,0
+34,25506.0,4,No,Laboratory Technician,Low,1
+52,39582.0,18,No,Sales Executive,Medium,0
+31,26591.0,4,No,Laboratory Technician,High,0
+33,49661.0,18,Yes,Research Scientist,Low,0
+44,84184.0,2,Yes,Developer,High,0
+48,76007.0,16,Yes,Laboratory Technician,Low,1
+32,26816.0,10,No,Research Scientist,Medium,0
+40,45392.0,3,No,Manager,Medium,0
+34,59096.0,4,No,Laboratory Technician,High,0
+22,38832.0,15,No,Developer,Medium,0
+32,74427.0,22,No,Laboratory Technician,High,0
+29,82760.0,1,No,Manager,Low,0
+28,45526.0,14,No,Developer,Low,0
+38,44379.0,22,No,Manager,Medium,0
+33,43503.0,18,No,Laboratory Technician,Low,0
+35,60821.0,0,No,Developer,Medium,0
+45,66745.0,19,No,Laboratory Technician,Low,0
+50,59596.0,11,No,Manager,High,1
+43,41701.0,0,No,Research Scientist,Low,0
+23,60313.0,17,No,Developer,Medium,0
+31,42937.0,5,No,Research Scientist,Medium,0
+29,66674.0,13,No,Manager,High,0
+26,53685.0,13,,Developer,Medium,0
+27,95422.0,12,No,Laboratory Technician,Medium,0
+33,53598.0,20,No,Laboratory Technician,High,0
+22,62857.0,8,Yes,Developer,Medium,0
+56,86006.0,4,,Laboratory Technician,High,1
+45,77083.0,7,Yes,Research Scientist,Medium,0
+52,59665.0,11,Yes,Laboratory Technician,Medium,0
+58,61575.0,11,No,Manager,Low,0
+36,51917.0,23,Yes,Research Scientist,Medium,0
+22,78642.0,24,No,Research Scientist,Medium,0
+60,55318.0,16,Yes,Manager,Medium,0
+22,40282.0,23,No,Sales Executive,,0
+46,68232.0,3,Yes,Manager,Medium,1
+40,45884.0,8,No,Developer,Medium,0
+52,68521.0,22,No,Sales Executive,Low,0
+56,48464.0,9,Yes,Laboratory Technician,High,0
+24,66975.0,23,No,Developer,High,0
+35,15000.0,10,No,Developer,Medium,0
+28,35887.0,4,,Developer,Medium,1
+38,29509.0,12,Yes,Laboratory Technician,Medium,1
+34,49299.0,11,No,Research Scientist,Medium,0
+31,68965.0,8,Yes,Sales Executive,Medium,0
+60,32874.0,4,Yes,Research Scientist,Medium,0
+49,59240.0,5,No,Laboratory Technician,,0
+33,65164.0,14,No,Manager,Medium,0
+40,57340.0,21,Yes,Manager,High,0
+38,65375.0,0,No,Sales Executive,Medium,0
+53,56336.0,25,No,Developer,Low,0
+22,15000.0,8,No,Sales Executive,Low,0
+23,65262.0,6,No,Research Scientist,Medium,0
+60,50785.0,14,No,Research Scientist,Medium,0
+38,19588.0,7,Yes,Sales Executive,Medium,0
+24,56594.0,16,No,Laboratory Technician,Medium,0
+40,66475.0,10,Yes,Research Scientist,High,0
+34,43322.0,14,No,Manager,High,0
+24,,12,No,Manager,Medium,0
+23,40422.0,16,No,Laboratory Technician,Medium,0
+29,64788.0,12,No,Research Scientist,Medium,0
+31,53628.0,9,No,Laboratory Technician,Medium,0
+40,77576.0,6,No,Research Scientist,Medium,0
+28,48117.0,7,Yes,Laboratory Technician,Low,0
+41,68050.0,7,No,Research Scientist,Low,0
+36,35991.0,12,No,Laboratory Technician,Medium,0
+21,81246.0,23,No,Research Scientist,Low,0
+44,39929.0,5,No,Manager,Medium,1
+34,50723.0,5,Yes,Research Scientist,Medium,0
+38,86481.0,20,Yes,Research Scientist,Medium,0
+32,48732.0,5,No,Laboratory Technician,Medium,0
+49,72056.0,14,No,Sales Executive,Medium,0
+26,52308.0,11,No,Sales Executive,Low,0
+50,40557.0,22,No,Manager,Medium,0
+36,43806.0,19,No,Manager,Low,0
+40,42103.0,18,Yes,Developer,High,0
+39,68236.0,17,No,Laboratory Technician,Medium,0
+44,61275.0,19,Yes,Developer,Low,0
+35,23868.0,4,Yes,Research Scientist,Low,1
+47,44587.0,13,Yes,Research Scientist,Medium,0
+48,64232.0,1,Yes,Manager,Medium,0
+52,70329.0,6,No,Laboratory Technician,High,0
+39,36589.0,20,Yes,Manager,High,0
+26,70432.0,0,No,Research Scientist,Low,0
+48,66211.0,19,No,Manager,Medium,0
+56,77540.0,14,No,Laboratory Technician,Medium,0
+37,35018.0,21,No,Manager,Low,0
+33,53194.0,11,Yes,Sales Executive,High,0
+33,48864.0,7,Yes,Research Scientist,Medium,0
+24,28607.0,16,No,Manager,Medium,0
+35,59017.0,5,No,Developer,Medium,0
+45,58849.0,20,Yes,Manager,Medium,0
+25,48142.0,12,No,Research Scientist,Medium,0
+32,56561.0,6,Yes,Sales Executive,Low,0
+55,33070.0,8,Yes,Manager,High,1
+32,32960.0,25,No,Developer,Medium,0
+22,59758.0,0,Yes,Developer,Medium,0
+60,69545.0,23,No,Sales Executive,Medium,0
+36,71259.0,1,Yes,Manager,Medium,1
+48,64210.0,0,Yes,Sales Executive,Medium,0
+36,72718.0,12,Yes,Research Scientist,High,0
+40,66796.0,11,No,Sales Executive,Medium,0
+58,33520.0,4,No,Sales Executive,Medium,1
+32,33677.0,14,No,Research Scientist,Low,0
+50,56887.0,15,No,Research Scientist,Medium,0
+48,59772.0,9,No,Manager,Medium,0
+35,72694.0,19,No,Research Scientist,Low,0
+57,35274.0,24,No,Research Scientist,,0
+24,55392.0,21,Yes,Manager,Medium,0
+23,57214.0,2,No,Sales Executive,High,0
+58,78775.0,4,Yes,Developer,Medium,1
+41,53387.0,0,Yes,Developer,Medium,0
+28,45630.0,25,No,Research Scientist,High,0
+21,55565.0,12,No,Manager,Low,0
+27,63632.0,2,No,Laboratory Technician,Medium,0
+55,41646.0,6,No,Laboratory Technician,High,0
+60,41685.0,6,Yes,Developer,Medium,0
+42,27928.0,7,Yes,Manager,Medium,0
+46,77951.0,5,No,Research Scientist,High,0
+40,81055.0,21,Yes,Research Scientist,High,1
+31,58447.0,14,Yes,Developer,Medium,0
+22,29819.0,6,No,Sales Executive,Medium,0
+40,53502.0,15,No,Developer,Medium,1
+40,52425.0,15,Yes,Laboratory Technician,Low,0
+43,22900.0,6,No,Research Scientist,High,0
+47,67491.0,7,No,Laboratory Technician,Medium,1
+25,76825.0,24,No,Laboratory Technician,Medium,0
+35,48410.0,1,Yes,Research Scientist,Medium,1
+57,62368.0,10,No,Sales Executive,Medium,0
+32,28596.0,1,No,Research Scientist,High,0
+28,81221.0,2,No,Laboratory Technician,Medium,0
+50,60134.0,17,No,Laboratory Technician,High,0
+36,48390.0,24,No,Research Scientist,Medium,0
+39,77515.0,6,No,Sales Executive,High,1
+53,68172.0,18,No,Developer,High,0
+30,36062.0,4,No,Research Scientist,Medium,0
+59,56024.0,17,No,Research Scientist,High,0
+38,86052.0,22,Yes,Laboratory Technician,High,0
+25,59076.0,9,No,Sales Executive,High,1
+52,53538.0,21,No,Manager,,0
+30,60280.0,9,No,Developer,Medium,0
+59,80865.0,14,No,Research Scientist,High,0
+24,24798.0,10,No,Developer,Medium,0
+47,68055.0,20,Yes,Developer,High,0
+29,43694.0,16,No,Manager,Medium,0
+42,30444.0,24,No,Sales Executive,High,0
+49,73916.0,15,No,Manager,Medium,0
+26,61466.0,15,No,Developer,Low,0
+59,50644.0,8,No,Sales Executive,Medium,0
+45,42331.0,20,No,Research Scientist,Medium,0
+29,52379.0,20,No,Manager,Low,0
+48,52336.0,4,Yes,Laboratory Technician,High,0
+33,54612.0,4,No,Research Scientist,Medium,0
+53,50885.0,15,No,Manager,High,0
+23,57699.0,15,Yes,Laboratory Technician,High,0
+24,15000.0,22,Yes,Developer,Low,0
+45,65957.0,17,No,Laboratory Technician,Medium,0
+42,66476.0,18,No,Manager,Medium,0
+51,45550.0,24,Yes,Manager,Medium,1
+37,58318.0,14,No,Developer,High,0
+36,58410.0,2,Yes,Developer,Medium,1
+54,59395.0,1,No,Developer,High,0
+58,23101.0,19,No,Research Scientist,Medium,0
+44,54804.0,1,Yes,Sales Executive,High,0
+40,60316.0,10,No,Manager,Medium,0
+37,66640.0,11,Yes,Laboratory Technician,Low,0
+23,47441.0,5,No,Research Scientist,Medium,0
+22,50644.0,20,Yes,Laboratory Technician,High,1
+55,50449.0,8,No,Research Scientist,Medium,0
+43,59381.0,4,No,Manager,Medium,0
+29,66957.0,22,No,Developer,Medium,0
+49,50536.0,2,Yes,Laboratory Technician,Medium,0
+57,49167.0,23,No,Manager,Medium,0
+54,56744.0,24,No,Laboratory Technician,Medium,0
+43,15000.0,9,Yes,Manager,Low,1
+34,43520.0,5,No,Sales Executive,High,1
+57,26208.0,23,No,Developer,Medium,0
+51,49168.0,22,No,Research Scientist,Medium,0
+28,34272.0,24,Yes,Sales Executive,Low,0
+59,34547.0,16,No,Manager,Medium,0
+34,26488.0,1,Yes,Research Scientist,Medium,0
+26,43944.0,19,No,Research Scientist,Medium,0
+30,86817.0,5,No,Developer,Medium,0
+54,120000.0,3,No,Manager,High,0
+45,57250.0,21,No,Sales Executive,Low,0
+45,62880.0,9,No,Laboratory Technician,Low,0
+42,74844.0,24,Yes,Laboratory Technician,High,0
+54,67838.0,25,No,Sales Executive,High,1
+49,66451.0,19,Yes,Laboratory Technician,Medium,0
+33,50420.0,1,No,Research Scientist,Medium,1
+34,44893.0,19,No,Developer,Medium,0
+40,56334.0,11,No,Research Scientist,Medium,0
+52,71353.0,12,Yes,Sales Executive,High,0
+60,61184.0,15,No,Laboratory Technician,Medium,1
+43,44220.0,11,No,Manager,Low,0
+35,71329.0,6,No,Sales Executive,Low,0
+38,32649.0,20,No,Research Scientist,Medium,0
+39,73439.0,18,No,Laboratory Technician,Low,0
+58,70306.0,25,No,Manager,Medium,0
+24,42306.0,12,No,Manager,High,0
+49,66660.0,16,No,Developer,Medium,0
+22,67000.0,25,No,Manager,Medium,0
+59,91813.0,24,Yes,Sales Executive,Low,0
+24,36645.0,1,No,Manager,Low,0
+21,43783.0,10,No,Laboratory Technician,Medium,0
+59,78178.0,9,No,Laboratory Technician,High,0
+32,64480.0,4,Yes,Laboratory Technician,Medium,0
+59,42007.0,5,No,Research Scientist,Medium,0
+22,71640.0,11,No,Manager,Medium,0
+56,68568.0,12,No,Laboratory Technician,High,0
+58,87018.0,3,Yes,Laboratory Technician,Low,0
+27,68428.0,21,No,Developer,High,0
+39,53931.0,21,No,Research Scientist,Medium,0
+57,25388.0,6,Yes,Developer,High,1
+55,37523.0,2,Yes,Manager,High,0
+21,21222.0,22,No,Research Scientist,High,0
+38,,25,Yes,Laboratory Technician,High,0
+33,44645.0,16,Yes,Developer,High,0
+28,26828.0,6,No,Sales Executive,Medium,0
+21,56399.0,8,No,Manager,Low,0
+37,31278.0,14,No,Sales Executive,Medium,0
+52,67642.0,16,No,Laboratory Technician,Medium,1
+28,45325.0,8,Yes,Sales Executive,Medium,1
+53,42451.0,12,No,Research Scientist,Low,1
+30,30017.0,9,No,Laboratory Technician,Medium,0
+42,64729.0,18,Yes,Research Scientist,Medium,0
+23,41414.0,21,No,Laboratory Technician,Medium,0
+21,50744.0,10,No,Developer,Low,0
+57,79831.0,12,No,Laboratory Technician,Medium,0
+48,41694.0,16,Yes,Laboratory Technician,Medium,0
+24,15000.0,24,No,Sales Executive,High,1
+38,49960.0,2,No,Sales Executive,Low,1
+55,68633.0,0,Yes,Manager,Medium,0
+38,34579.0,15,No,Laboratory Technician,Medium,0
+41,47373.0,15,No,Sales Executive,Low,0
+27,58555.0,3,No,Research Scientist,Medium,0
+26,83504.0,21,Yes,Research Scientist,High,0
+53,59201.0,0,Yes,Laboratory Technician,Medium,0
+46,70239.0,0,Yes,Research Scientist,Medium,0
+38,24280.0,16,Yes,Manager,Medium,0
+34,60432.0,7,No,Sales Executive,Medium,1
+51,55174.0,21,Yes,Research Scientist,Medium,0
+28,60501.0,2,Yes,Laboratory Technician,Medium,1
+59,56140.0,5,Yes,Sales Executive,High,0
+33,37880.0,2,Yes,Laboratory Technician,Low,1
+42,41022.0,7,No,Manager,Medium,0
+47,81992.0,7,No,Manager,High,0
+59,28805.0,0,No,Manager,Medium,1
+26,36392.0,2,Yes,Laboratory Technician,Low,0
+33,48843.0,15,No,Research Scientist,High,0
+26,43827.0,11,No,Manager,High,0
+47,51171.0,0,No,Manager,Medium,0
+59,45283.0,7,No,Sales Executive,Low,0
+49,77782.0,19,No,Developer,Low,0
+60,39418.0,3,No,Sales Executive,Medium,0
+21,52428.0,25,No,Sales Executive,High,0
+45,57582.0,12,No,Manager,Low,0
+28,48336.0,9,No,Developer,Medium,0
+57,53450.0,17,No,Laboratory Technician,Low,0
+34,49131.0,23,Yes,Sales Executive,Medium,0
+57,50367.0,19,No,Manager,Low,0
+35,65634.0,20,,Developer,High,0
+60,63979.0,9,No,Manager,Medium,0
+54,50187.0,13,No,Laboratory Technician,High,0
+42,42975.0,9,No,Laboratory Technician,Medium,0
+42,37012.0,10,No,Sales Executive,Medium,0
+30,49424.0,13,Yes,Manager,Medium,0
+39,53401.0,18,Yes,Sales Executive,High,0
+42,90112.0,2,No,Developer,Low,0
+26,15000.0,18,No,Developer,Medium,0
+53,59784.0,2,Yes,Laboratory Technician,High,0
+47,59810.0,0,No,Research Scientist,,0
+21,46713.0,9,No,Developer,Medium,0
+37,15000.0,18,No,Sales Executive,High,0
+31,58754.0,6,No,Sales Executive,Medium,0
+46,42573.0,25,No,Laboratory Technician,Medium,0
+25,44990.0,16,No,Developer,High,0
+59,37410.0,25,No,Manager,Medium,0
+23,71223.0,0,Yes,Developer,Medium,1
+44,21905.0,15,No,Developer,Medium,0
+55,60559.0,1,No,Sales Executive,Low,0
+48,69646.0,11,No,Manager,High,0
+36,,2,No,Manager,Medium,0
+49,28747.0,9,Yes,Sales Executive,Low,1
+60,55678.0,6,No,Research Scientist,Medium,0
+60,79279.0,21,No,Manager,High,0
+32,34438.0,6,Yes,Developer,High,1
+49,23664.0,5,Yes,Research Scientist,High,1
+24,86883.0,24,No,Sales Executive,Medium,0
+37,33605.0,11,Yes,Manager,High,1
+40,53041.0,6,Yes,Developer,Low,1
+51,69902.0,0,Yes,Developer,High,0
+54,45605.0,5,No,Manager,High,0
+48,30963.0,24,Yes,Sales Executive,High,0
+52,63838.0,7,No,Laboratory Technician,Medium,0
+21,48666.0,8,Yes,Sales Executive,Medium,0
+59,69573.0,16,No,Laboratory Technician,Medium,0
+57,87789.0,22,No,Sales Executive,High,0
+42,79636.0,19,Yes,Laboratory Technician,Low,0
+23,44546.0,0,No,Manager,Low,0
+56,85557.0,19,Yes,Sales Executive,Medium,0
+49,21732.0,18,No,Sales Executive,Medium,0
+23,55318.0,9,Yes,Research Scientist,High,0
+43,28135.0,4,No,Sales Executive,High,0
+51,49445.0,23,Yes,Research Scientist,Medium,0
+43,37268.0,14,No,Developer,High,0
+50,65286.0,23,No,Research Scientist,Medium,0
+60,60858.0,24,Yes,Research Scientist,Medium,0
+30,59110.0,1,No,Research Scientist,Low,0
+34,74417.0,17,Yes,Developer,Low,0
+22,38723.0,17,No,Manager,Low,0
+21,28059.0,17,Yes,Laboratory Technician,High,1
+34,72065.0,2,No,Research Scientist,Medium,1
+50,27801.0,22,No,Manager,Low,0
+27,89411.0,8,Yes,Laboratory Technician,Medium,0
+36,37170.0,13,,Laboratory Technician,Medium,0
+24,45594.0,11,No,Research Scientist,Medium,0
+29,40931.0,19,Yes,Laboratory Technician,Medium,0
+52,42929.0,2,No,Sales Executive,Medium,0
+48,69538.0,17,No,Research Scientist,Low,0
+21,49010.0,17,Yes,Research Scientist,Low,0
+33,43594.0,10,Yes,Sales Executive,Medium,0
+53,53635.0,18,No,Manager,Medium,0
+34,57710.0,24,No,Sales Executive,Medium,0
+51,55937.0,5,Yes,Laboratory Technician,Medium,0
+29,97318.0,23,No,Laboratory Technician,Medium,0
+34,49291.0,1,Yes,Manager,Medium,0
+30,51459.0,20,No,Developer,Medium,0
+27,44878.0,6,No,Laboratory Technician,Medium,0
+47,38454.0,18,Yes,Developer,Low,0
+32,54055.0,19,No,Manager,High,0
+24,23342.0,7,No,Developer,High,0
+27,86897.0,19,No,Sales Executive,Medium,0
+42,44532.0,24,Yes,Developer,Low,0
+54,32171.0,13,No,Research Scientist,Medium,0
+53,56035.0,12,No,Manager,Medium,0
+56,67646.0,24,Yes,Manager,Medium,0
+26,34366.0,19,No,Laboratory Technician,High,0
+44,44983.0,17,No,Sales Executive,Medium,0
+45,29614.0,17,No,Laboratory Technician,Medium,0
+55,44094.0,24,No,Manager,Low,0
+45,59429.0,20,Yes,Manager,Medium,0
+55,41571.0,15,No,Laboratory Technician,High,0
+60,15000.0,14,Yes,Sales Executive,,0
+41,19623.0,22,Yes,Laboratory Technician,Low,0
+57,35384.0,15,No,Laboratory Technician,Medium,1
+60,54356.0,2,Yes,Developer,Medium,0
+38,43734.0,9,No,Manager,Medium,0
+53,15000.0,14,No,Developer,Medium,0
+45,40135.0,3,Yes,Laboratory Technician,,0
+28,55926.0,8,Yes,Developer,Medium,0
+59,88372.0,8,Yes,Developer,Medium,0
+50,47117.0,20,Yes,Laboratory Technician,Medium,1
+48,55627.0,7,No,Laboratory Technician,Medium,0
+47,24722.0,3,Yes,Laboratory Technician,Medium,1
+60,58308.0,1,Yes,Laboratory Technician,Medium,0
+42,40028.0,5,No,Manager,Low,1
+44,73786.0,20,Yes,Research Scientist,Medium,0
+50,59454.0,10,Yes,Laboratory Technician,Low,0
+56,51656.0,2,Yes,Developer,Medium,0
+33,17593.0,25,Yes,Laboratory Technician,High,0
+37,34150.0,5,Yes,Laboratory Technician,Medium,0
+58,67170.0,8,No,Research Scientist,Low,0
+46,69772.0,19,Yes,Manager,Medium,1
+25,71647.0,14,Yes,Manager,High,0
+27,40602.0,20,No,Sales Executive,Medium,0
+33,56510.0,15,No,Sales Executive,High,1
+44,26986.0,4,No,Research Scientist,Low,0
+54,71572.0,5,No,Laboratory Technician,Low,0
+53,37228.0,25,No,Manager,High,0
+35,21190.0,6,No,Research Scientist,Low,0
+38,53154.0,15,Yes,Laboratory Technician,Medium,0
+47,79827.0,11,No,Developer,Medium,0
+55,23830.0,6,Yes,Sales Executive,Low,1
+42,47167.0,22,No,Laboratory Technician,High,0
+55,75533.0,19,Yes,Sales Executive,Medium,0
+52,48772.0,19,No,Laboratory Technician,High,0
+31,15000.0,6,No,Developer,High,0
+50,44694.0,13,Yes,Laboratory Technician,High,0
+58,60213.0,24,No,Research Scientist,High,0
+50,25821.0,8,,Developer,Medium,0
+38,54065.0,4,Yes,Manager,Medium,1
+38,62323.0,7,No,Manager,Low,0
+38,75334.0,13,No,Research Scientist,High,0
+45,52241.0,13,No,Laboratory Technician,Medium,0
+33,40994.0,2,No,Developer,High,0
+46,43382.0,12,Yes,Laboratory Technician,Medium,1
+55,43724.0,21,No,Sales Executive,Low,0
+34,40340.0,10,Yes,Research Scientist,Low,1
+24,76661.0,25,No,Developer,Medium,0
+46,38029.0,22,Yes,Manager,High,1
+41,21918.0,16,Yes,Sales Executive,Low,0
+57,,10,No,Developer,Low,0
+41,69080.0,16,No,Laboratory Technician,Medium,0
+28,33339.0,3,Yes,Research Scientist,Medium,0
+32,58026.0,10,No,Developer,High,0
+53,47820.0,7,Yes,Laboratory Technician,Medium,0
+28,36058.0,11,No,Laboratory Technician,Medium,0
+43,61750.0,14,No,Laboratory Technician,Low,0
+55,54235.0,4,No,Manager,Low,0
+58,69739.0,11,No,Sales Executive,Medium,0
+57,61393.0,6,No,Developer,Medium,0
+43,46780.0,23,No,Research Scientist,Low,0
+23,65847.0,18,Yes,Manager,Medium,0
+23,63790.0,2,No,Laboratory Technician,Medium,0
+53,43854.0,13,No,Manager,Medium,0
+49,70930.0,16,No,Laboratory Technician,Medium,0
+40,43516.0,19,Yes,Developer,Medium,0
+54,29568.0,4,No,Developer,High,1
+55,63767.0,21,Yes,Developer,High,1
+59,56340.0,6,No,Developer,High,1
+50,46903.0,7,No,Developer,Medium,0
+33,45390.0,9,No,Manager,High,0
+34,28201.0,16,Yes,Laboratory Technician,Medium,0
+45,80927.0,8,No,Manager,Medium,0
+37,36013.0,17,Yes,Manager,High,0
+29,30932.0,16,Yes,Research Scientist,High,0
+46,60797.0,13,Yes,Manager,Low,1
+45,39337.0,24,Yes,Developer,High,1
+23,30843.0,24,No,Laboratory Technician,Medium,0
+50,34365.0,25,Yes,Sales Executive,Low,0
+49,76332.0,21,Yes,Manager,Low,0
+49,60187.0,11,No,Manager,Low,0
+33,57453.0,20,No,Sales Executive,Low,0
+48,53075.0,2,No,Research Scientist,Medium,0
+22,30723.0,13,No,Research Scientist,Medium,0
+24,,18,Yes,Laboratory Technician,Medium,0
+21,53251.0,13,Yes,Sales Executive,Medium,0
+30,32037.0,11,No,Developer,Medium,0
+46,46704.0,24,No,Developer,High,0
+38,78789.0,2,No,Research Scientist,High,0
+35,50488.0,13,No,Sales Executive,Low,0
+25,52780.0,20,Yes,Research Scientist,High,0
+33,61100.0,1,Yes,Developer,Medium,0
+39,81196.0,13,No,Laboratory Technician,Medium,1
+38,31231.0,8,Yes,Research Scientist,Medium,0
+59,55571.0,20,No,Developer,Medium,0
+27,55536.0,25,No,Laboratory Technician,High,1
+45,44972.0,21,No,Developer,Medium,0
+28,84963.0,4,No,Research Scientist,Medium,0
+48,37492.0,11,Yes,Manager,Medium,0
+42,43131.0,12,No,Manager,,0
+56,47480.0,11,No,Sales Executive,Medium,0
+43,41379.0,21,No,Manager,Low,0
+21,27044.0,21,No,Laboratory Technician,Medium,0
+23,15000.0,11,Yes,Developer,High,0
+33,70467.0,25,No,Developer,Medium,0
+48,66403.0,21,No,Manager,Medium,0
+21,34859.0,24,No,Research Scientist,Medium,0
+58,68679.0,9,No,Developer,Medium,0
+39,63045.0,10,No,Laboratory Technician,Medium,0
+52,73297.0,12,No,Developer,Medium,0
+32,57229.0,23,Yes,Manager,Medium,0
+60,63300.0,4,Yes,Manager,Medium,0
+30,37335.0,22,No,Research Scientist,Low,0
+60,51753.0,21,No,Developer,Low,1
+59,56963.0,8,Yes,Laboratory Technician,High,0
+45,30488.0,11,No,Developer,High,0
+25,35848.0,14,Yes,Laboratory Technician,Medium,0
+36,58190.0,9,No,Laboratory Technician,Low,0
+51,40131.0,24,No,Developer,Medium,0
+24,74498.0,0,Yes,Laboratory Technician,Medium,0
+47,23200.0,0,No,Developer,Low,0
+36,44797.0,13,No,Developer,Medium,0
+45,33193.0,7,No,Laboratory Technician,High,1
+36,65799.0,10,No,Laboratory Technician,High,0
+37,82656.0,11,No,Developer,Low,0
+50,69510.0,0,No,Manager,Medium,1
+26,37313.0,9,Yes,Laboratory Technician,High,0
+27,40957.0,3,Yes,Laboratory Technician,Medium,0
+55,26106.0,13,No,Sales Executive,Medium,0
+57,47581.0,18,No,Developer,Medium,0
+35,86102.0,13,No,Research Scientist,High,0
+33,15000.0,17,No,Developer,High,1
+50,56695.0,23,No,Manager,Low,0
+49,43518.0,1,No,Manager,Low,1
+27,37076.0,6,No,Laboratory Technician,High,0
+51,47725.0,24,No,Developer,Medium,0
+22,42751.0,15,No,Developer,Medium,0
+58,,12,No,Developer,Medium,0
+42,36823.0,3,Yes,Manager,High,0
+52,27622.0,21,Yes,Manager,High,0
+41,44517.0,5,No,Sales Executive,High,0
+44,43778.0,13,No,Developer,High,0
+52,70402.0,0,No,Developer,Medium,0
+40,48150.0,24,No,Manager,Medium,0
+38,59937.0,13,Yes,Manager,Medium,0
+33,59385.0,5,No,Developer,Medium,0
+42,68074.0,8,Yes,Laboratory Technician,Medium,0
+55,82509.0,18,No,Manager,High,0
+39,67455.0,4,Yes,Manager,Medium,0
+52,52792.0,10,Yes,Manager,High,0
+38,35831.0,9,Yes,Developer,Low,0
+26,67596.0,15,Yes,Laboratory Technician,Medium,0
+26,52403.0,9,Yes,Developer,Medium,0
+59,22863.0,0,No,Manager,Medium,0
+44,55016.0,21,Yes,Research Scientist,Low,0
+24,83320.0,22,No,Laboratory Technician,Medium,0
+40,33652.0,11,Yes,Laboratory Technician,Low,1
+22,39220.0,6,No,Laboratory Technician,Medium,0
+24,20858.0,14,Yes,Developer,Medium,0
+50,62881.0,14,Yes,Manager,Medium,1
+54,76348.0,12,No,Sales Executive,High,0
+45,15000.0,1,No,Research Scientist,Medium,0
+46,67813.0,8,Yes,Research Scientist,High,0
+26,15266.0,22,No,Sales Executive,Medium,0
+24,60371.0,18,No,Research Scientist,Medium,0
+44,89342.0,18,Yes,Developer,Low,0
+56,51122.0,4,Yes,Sales Executive,Medium,0
+57,38934.0,24,Yes,Laboratory Technician,Medium,0
+56,35153.0,24,No,Research Scientist,Medium,0
+49,33267.0,20,Yes,Research Scientist,Low,1
+22,76603.0,13,No,Research Scientist,High,0
+28,59671.0,16,No,Developer,Medium,0
+28,58361.0,23,No,Research Scientist,High,0
+50,80718.0,2,No,Manager,Low,1
+28,21474.0,11,No,Research Scientist,Low,0
+31,23858.0,18,No,Sales Executive,Medium,0
+57,15000.0,14,Yes,Developer,Medium,0
+31,37419.0,25,No,Research Scientist,Medium,0
+55,73398.0,19,No,Laboratory Technician,Low,0
+53,67168.0,7,No,Manager,Medium,0
+47,69543.0,7,No,Laboratory Technician,Low,0
+59,29218.0,3,Yes,Laboratory Technician,Medium,1
+60,67222.0,18,No,Laboratory Technician,Low,0
+29,58456.0,9,No,Research Scientist,Low,0
+22,33071.0,7,No,Research Scientist,Medium,0
+29,52615.0,4,No,Research Scientist,High,0
+31,56729.0,16,No,Research Scientist,Low,0
+42,42654.0,0,No,Manager,Medium,0
+28,82701.0,16,Yes,Sales Executive,High,0
+21,45761.0,14,Yes,Sales Executive,Medium,0
+56,61621.0,9,Yes,Sales Executive,Medium,0
+21,70707.0,3,Yes,Developer,Medium,0
+41,37200.0,23,No,Research Scientist,High,0
+27,66766.0,4,Yes,Developer,Medium,0
+28,59626.0,25,No,Developer,High,0
+50,47397.0,14,Yes,Manager,Medium,0
+51,61256.0,14,No,Research Scientist,Medium,0
+37,71117.0,0,No,Research Scientist,Medium,0
+58,36776.0,12,No,Manager,Low,0
+47,51112.0,9,No,Developer,Medium,0
+37,70715.0,12,No,Developer,Medium,0
+29,51161.0,10,No,Research Scientist,Medium,0
+48,35316.0,5,No,Laboratory Technician,Medium,0
+46,38641.0,14,No,Manager,Medium,0
+50,69150.0,22,No,Research Scientist,Medium,0
+34,45081.0,20,No,Sales Executive,Medium,0
+39,64514.0,19,No,Sales Executive,Low,0
+36,62516.0,24,Yes,Laboratory Technician,Medium,0
+33,43321.0,1,No,Laboratory Technician,High,0
+26,71639.0,21,Yes,Sales Executive,,0
+60,48631.0,9,No,Developer,Low,0
+28,66757.0,16,No,Research Scientist,Low,0
+44,63635.0,2,No,Laboratory Technician,High,1
+23,65785.0,7,Yes,Sales Executive,High,0
+28,39940.0,12,Yes,Laboratory Technician,Medium,0
+46,60806.0,8,No,Developer,Medium,0
+49,50770.0,6,No,Sales Executive,Low,0
+31,56676.0,22,No,Sales Executive,Low,1
+57,54705.0,14,No,Laboratory Technician,High,0
+25,57729.0,8,No,Laboratory Technician,Low,0
+58,30929.0,12,No,Manager,Medium,0
+39,74138.0,8,No,Manager,High,0
+50,52920.0,21,No,Research Scientist,Medium,0
+44,50420.0,18,Yes,Research Scientist,Medium,0
+58,62427.0,23,No,Laboratory Technician,Low,0
+53,64687.0,17,No,Developer,Medium,0
+57,66036.0,23,No,Sales Executive,Medium,0
+32,48699.0,25,No,Manager,Medium,0
+41,43252.0,21,No,Research Scientist,High,0
+57,46592.0,0,No,Developer,Low,0
+60,69074.0,0,Yes,Sales Executive,Medium,1
+36,56675.0,0,No,Research Scientist,Medium,0
+33,59745.0,7,No,Manager,Low,0
+41,,12,Yes,Laboratory Technician,High,0
+33,30161.0,11,No,Sales Executive,Medium,0
+55,37493.0,10,No,Sales Executive,Medium,1
+43,65523.0,25,No,Laboratory Technician,Medium,0
+41,78684.0,1,No,Developer,Medium,0
+29,61372.0,23,No,Developer,Medium,0
+39,34152.0,11,No,Manager,High,0
+21,66401.0,2,No,Developer,Medium,0
+21,40445.0,2,No,Developer,Low,0
+42,29031.0,4,No,Laboratory Technician,Medium,0
+34,75173.0,14,Yes,Manager,Medium,0
+35,60522.0,22,No,Developer,Medium,0
+36,64510.0,16,Yes,Sales Executive,Low,0
+58,46195.0,21,Yes,Research Scientist,Medium,0
+60,58954.0,7,Yes,Manager,High,1
+33,82150.0,14,No,Developer,Medium,0
+41,62294.0,22,Yes,Laboratory Technician,Medium,0
+38,39012.0,16,No,Developer,Medium,1
+36,34314.0,3,No,Developer,High,1
+24,39532.0,14,Yes,Sales Executive,High,0
+25,53998.0,6,No,Developer,High,0
+29,32587.0,21,Yes,Manager,Medium,0
+52,50081.0,3,No,Sales Executive,Medium,0
+41,57753.0,1,No,Sales Executive,Medium,0
+24,57793.0,7,Yes,Sales Executive,Medium,1
+51,60720.0,18,No,Laboratory Technician,Low,0
+34,16107.0,21,No,Developer,Medium,0
+53,41293.0,7,Yes,Developer,Medium,0
+37,39658.0,6,No,Developer,High,1
+44,83527.0,14,No,Laboratory Technician,Medium,0
+44,40431.0,23,No,Research Scientist,Medium,0
+25,120000.0,15,No,Developer,Low,0
+53,25487.0,13,No,Manager,Medium,0
+53,47890.0,4,Yes,Laboratory Technician,High,1
+57,59782.0,11,No,Manager,Low,0
+24,49718.0,4,No,Developer,High,0
+59,72592.0,21,No,Laboratory Technician,Low,0
+51,40293.0,24,No,Developer,High,0
+56,69907.0,12,Yes,Laboratory Technician,Low,1
+38,23468.0,25,No,Manager,Medium,0
+29,63171.0,22,No,Research Scientist,Medium,0
+28,45377.0,2,No,Manager,Medium,0
+59,64589.0,17,No,Laboratory Technician,Medium,1
+26,59351.0,14,No,Developer,Medium,0
+56,77763.0,14,No,Research Scientist,Medium,0
+40,46279.0,23,No,Developer,Medium,0
+53,62381.0,6,Yes,Manager,High,1
+46,75166.0,15,Yes,Developer,High,0
+42,46865.0,14,No,Developer,Low,0
+35,77753.0,11,No,Manager,Medium,0
+35,75368.0,15,Yes,Research Scientist,Low,0
+45,64942.0,13,No,Sales Executive,Low,0
+50,62745.0,10,Yes,Research Scientist,High,1
+32,65213.0,12,No,Research Scientist,Low,0
+32,55052.0,24,Yes,Laboratory Technician,High,0
+24,67976.0,9,Yes,Manager,Low,1
+47,78269.0,17,No,Developer,Medium,0
+48,52319.0,20,No,Research Scientist,Medium,0
+55,48609.0,17,Yes,Sales Executive,High,0
+26,35850.0,3,No,Laboratory Technician,Medium,1
+30,58149.0,16,Yes,Sales Executive,Low,0
+36,44802.0,18,Yes,Research Scientist,Low,0
+33,25104.0,8,Yes,Manager,Medium,0
+60,41762.0,22,No,Manager,Medium,1
+32,68304.0,21,No,Laboratory Technician,Medium,0
+45,54530.0,9,No,Manager,High,0
+45,64896.0,16,No,Research Scientist,Low,0
+49,51249.0,21,No,Developer,Medium,0
+24,36605.0,3,Yes,Research Scientist,High,1
+57,39212.0,21,No,Manager,High,0
+33,57504.0,25,No,Sales Executive,Medium,0
+31,74732.0,23,No,Sales Executive,Medium,0
+27,39793.0,6,No,Developer,Low,0
+22,45300.0,18,Yes,Research Scientist,Medium,0
+33,72186.0,9,No,Manager,Medium,0
+49,49341.0,5,No,Manager,Medium,0
+34,57889.0,13,No,Laboratory Technician,,0
+39,58095.0,11,,Laboratory Technician,High,0
+40,34470.0,4,Yes,Manager,Medium,1
+50,41152.0,6,No,Manager,High,0
+28,73723.0,2,No,Research Scientist,Low,0
+48,66457.0,6,Yes,Developer,Low,0
+21,64262.0,20,No,Developer,Medium,0
+57,33667.0,23,No,Manager,Medium,0
+54,24716.0,4,Yes,Developer,High,1
+60,,12,No,Research Scientist,Medium,0
+21,15000.0,8,Yes,Sales Executive,Low,0
+46,39698.0,4,No,Laboratory Technician,Medium,1
+46,23685.0,17,Yes,Laboratory Technician,Medium,0
+58,48260.0,20,No,Laboratory Technician,Medium,0
+28,68972.0,1,Yes,Developer,Medium,0
+29,46720.0,18,No,Research Scientist,High,0
+46,71662.0,7,Yes,Manager,High,0
+45,57450.0,4,No,Research Scientist,Medium,1
+25,40493.0,25,No,Manager,High,0
+40,81036.0,13,No,Laboratory Technician,Low,0
+25,83615.0,10,No,Sales Executive,Medium,0
+22,79810.0,5,Yes,Sales Executive,Low,0
+43,64888.0,15,No,Developer,Medium,0
+22,42241.0,7,No,Sales Executive,Low,0
+57,52107.0,8,No,Research Scientist,Low,0
+24,69944.0,17,No,Laboratory Technician,High,0
+50,49916.0,22,No,Manager,High,0
+40,55989.0,4,No,Laboratory Technician,Medium,0
+60,73593.0,14,No,Sales Executive,Medium,0
+32,34302.0,7,No,Developer,High,0
+60,33873.0,13,Yes,Laboratory Technician,Medium,0
+24,62762.0,0,No,Research Scientist,Medium,0
+56,44004.0,16,No,Sales Executive,Medium,0
+52,36896.0,8,Yes,Research Scientist,Medium,0
+46,51916.0,17,No,Laboratory Technician,High,0
+24,57963.0,19,No,Research Scientist,Low,0
+41,46746.0,15,No,Developer,High,0
+50,40565.0,10,No,Developer,Low,0
+42,15616.0,0,No,Laboratory Technician,Medium,0
+21,80010.0,21,Yes,Laboratory Technician,Low,0
+48,55408.0,18,Yes,Research Scientist,Low,1
+37,67460.0,19,No,Research Scientist,Medium,0
+52,35363.0,14,No,Laboratory Technician,Medium,0
+48,56033.0,9,Yes,Manager,High,0
+46,56716.0,1,No,Laboratory Technician,Medium,0
+47,51482.0,8,No,Manager,High,0
+50,39258.0,25,No,Sales Executive,Low,0
+60,71650.0,11,No,Developer,Low,0
+42,54039.0,25,No,Research Scientist,Low,0
+51,57013.0,11,No,Research Scientist,High,0
+46,39155.0,20,Yes,Developer,Medium,0
+43,56198.0,21,No,Manager,Low,0
+25,68555.0,13,No,Research Scientist,Medium,0
+23,67895.0,4,Yes,Research Scientist,Medium,0
+55,34204.0,8,No,Sales Executive,Low,1
+57,51922.0,6,No,Research Scientist,Medium,1
+42,42796.0,17,Yes,Manager,High,0
+23,63486.0,10,Yes,Sales Executive,High,0
+37,47587.0,14,No,Developer,High,1
+58,68864.0,16,Yes,Manager,Medium,0
+30,60120.0,12,Yes,Laboratory Technician,,0
+54,76329.0,25,No,Sales Executive,Medium,0
+52,72540.0,19,No,Sales Executive,Medium,0
+35,91087.0,17,No,Manager,Medium,0
+23,45148.0,23,No,Research Scientist,Medium,0
+28,59513.0,9,Yes,Research Scientist,High,0
+26,76625.0,10,Yes,Developer,High,0
+29,81629.0,23,No,Sales Executive,Medium,1
+50,54983.0,24,No,Manager,High,1
+21,18055.0,23,No,Developer,Medium,0
+37,68711.0,23,No,Manager,Low,0
+55,49574.0,9,Yes,Developer,Low,1
+27,70642.0,1,No,Laboratory Technician,Medium,0
+27,46559.0,15,No,Developer,Medium,0
+53,29802.0,21,No,Developer,Medium,0
+31,87674.0,18,Yes,Research Scientist,High,0
+40,40843.0,11,No,Manager,Medium,0
+26,74892.0,17,Yes,Manager,Medium,0
+29,62661.0,24,Yes,Laboratory Technician,High,0
+32,54513.0,13,No,Laboratory Technician,Medium,0
+39,58421.0,10,No,Sales Executive,Low,0
+21,61797.0,6,No,Manager,High,0
+30,66805.0,20,Yes,Research Scientist,Medium,0
+33,58147.0,8,Yes,Sales Executive,High,0
+40,57768.0,16,No,Manager,High,0
+47,69397.0,25,Yes,Laboratory Technician,Low,0
+32,26346.0,15,No,Sales Executive,Medium,0
+45,34772.0,11,No,Manager,Medium,0
+28,44896.0,20,No,Developer,Medium,0
+54,76772.0,10,Yes,Laboratory Technician,High,1
+46,67017.0,9,No,Manager,Low,0
+29,67079.0,10,Yes,Laboratory Technician,Low,0
+48,22145.0,12,No,Research Scientist,High,0
+47,30324.0,5,No,Developer,High,0
+35,50539.0,13,No,Developer,Low,0
+49,56611.0,18,No,Manager,Low,0
+58,56242.0,12,No,Developer,Low,0
+36,39002.0,25,Yes,Laboratory Technician,Medium,0
+52,75615.0,12,No,Laboratory Technician,Medium,0
+32,71228.0,12,Yes,Manager,High,0
+58,36633.0,11,No,Laboratory Technician,Low,1
+47,49899.0,4,Yes,Research Scientist,Medium,0
+23,33483.0,22,Yes,Laboratory Technician,High,0
+42,60399.0,6,No,Research Scientist,High,0
+30,51226.0,25,No,Laboratory Technician,Medium,0
+24,61774.0,24,Yes,Sales Executive,Low,0
+57,,19,No,Manager,Low,0
+58,75627.0,20,No,Sales Executive,Low,0
+40,47757.0,16,Yes,Developer,Low,0
+21,26879.0,3,No,Laboratory Technician,Medium,0
+50,57856.0,3,No,Research Scientist,Medium,0
+50,21681.0,19,No,Laboratory Technician,Medium,0
+51,81722.0,23,No,Sales Executive,Medium,0
+38,58843.0,11,No,Sales Executive,Low,0
+53,73613.0,24,No,Research Scientist,High,0
+27,32572.0,22,No,Laboratory Technician,Low,0
+44,25967.0,22,No,Laboratory Technician,Medium,0
+51,54908.0,23,No,Manager,Medium,0
+45,36800.0,1,No,Laboratory Technician,Medium,1
+57,38107.0,3,No,Sales Executive,Low,1
+21,29067.0,12,No,Developer,Medium,0
+47,35858.0,23,No,Sales Executive,Low,0
+47,35687.0,15,Yes,Sales Executive,High,1
+34,38484.0,5,Yes,Laboratory Technician,Medium,0
+43,54179.0,22,No,Developer,Medium,0
+45,43353.0,20,Yes,Developer,Medium,0
+51,34080.0,24,No,Sales Executive,High,0
+60,42849.0,6,No,Manager,High,0
+40,43293.0,24,No,Developer,Medium,0
+30,83780.0,20,Yes,Developer,Medium,0
+52,73562.0,13,No,Sales Executive,Medium,0
+41,64119.0,4,No,Research Scientist,High,0
+50,38903.0,17,Yes,Developer,Medium,0
+51,19025.0,9,No,Sales Executive,Medium,0
+41,50053.0,16,Yes,Sales Executive,High,0
+22,56281.0,13,Yes,Laboratory Technician,High,0
+56,44660.0,18,No,Laboratory Technician,Low,0
+30,80382.0,0,No,Developer,High,0
+53,59819.0,1,Yes,Research Scientist,Medium,0
+43,40860.0,21,No,Research Scientist,Medium,1
+58,43064.0,22,Yes,Research Scientist,Medium,1
+25,32474.0,23,No,Sales Executive,Medium,0
+25,36064.0,8,No,Sales Executive,Medium,0
+58,74461.0,17,Yes,Sales Executive,High,1
+27,31844.0,9,Yes,Research Scientist,Medium,0
+35,35526.0,16,Yes,Laboratory Technician,Low,0
+57,43355.0,18,Yes,Sales Executive,Medium,0
+56,73178.0,4,No,Research Scientist,Medium,0
+28,72374.0,11,No,Research Scientist,High,0
+36,89667.0,18,No,Laboratory Technician,High,0
+42,44554.0,17,No,Developer,High,0
+31,45086.0,14,No,Laboratory Technician,Medium,1
+46,73981.0,8,No,Laboratory Technician,High,0
+44,55858.0,3,No,Manager,Medium,0
+38,35277.0,11,Yes,Laboratory Technician,Medium,0
+42,43992.0,4,Yes,Sales Executive,High,1
+50,50089.0,14,No,Sales Executive,Medium,0
+23,33072.0,4,No,Manager,Medium,0
+32,76069.0,2,Yes,Laboratory Technician,Low,0
+28,70361.0,5,No,Research Scientist,High,0
+40,52762.0,18,No,Laboratory Technician,Medium,0
+36,26202.0,1,No,Research Scientist,High,1
+31,56341.0,22,No,Sales Executive,Low,0
+37,77734.0,19,No,Developer,Medium,0
+37,52541.0,9,No,Sales Executive,Low,0
+45,64998.0,7,No,Developer,High,0
+47,56877.0,21,No,Developer,High,0
+35,36856.0,19,Yes,Developer,High,0
+51,85591.0,0,No,Laboratory Technician,Medium,0
+30,52572.0,5,Yes,Laboratory Technician,Low,0
+56,43533.0,24,No,Developer,High,0
+36,62028.0,7,No,Sales Executive,Medium,0
+40,45828.0,8,Yes,Research Scientist,Medium,1
+51,43771.0,8,No,Research Scientist,Medium,0
+35,52153.0,10,No,Research Scientist,Medium,0
+30,49591.0,8,Yes,Research Scientist,Medium,0
+25,74606.0,25,No,Developer,High,0
+43,63765.0,5,No,Developer,Medium,0
+25,69596.0,17,Yes,Laboratory Technician,Medium,0
+53,58086.0,12,No,Developer,Medium,0
+50,39782.0,11,No,Laboratory Technician,Low,0
+42,68087.0,23,No,Developer,Low,0
+52,38790.0,6,No,Laboratory Technician,Medium,0
+51,60393.0,4,No,Manager,Medium,0
+27,33487.0,15,No,Developer,Medium,0
+42,76588.0,7,No,Sales Executive,Medium,1
+28,67610.0,9,Yes,Laboratory Technician,Medium,0
+29,60350.0,16,No,Manager,Medium,0
+29,28124.0,1,No,Research Scientist,Medium,0
+43,69039.0,7,No,Research Scientist,Medium,0
+43,91318.0,24,No,Developer,Low,0
+29,44084.0,17,Yes,Sales Executive,Low,0
+29,32820.0,25,No,Developer,High,0
+60,36576.0,2,Yes,Developer,Medium,1
+37,48250.0,23,Yes,Research Scientist,High,0
+59,30558.0,1,No,Sales Executive,High,0
+60,34652.0,21,No,Developer,High,0
+48,40579.0,10,No,Laboratory Technician,Low,0
+47,53969.0,14,No,Sales Executive,Medium,0
+53,21715.0,24,Yes,Manager,Medium,1
+59,48849.0,25,No,Laboratory Technician,High,0
+24,84305.0,22,Yes,Manager,Medium,0
+29,34634.0,7,Yes,Manager,Medium,0
+47,50890.0,10,Yes,Laboratory Technician,Medium,1
+41,51088.0,17,No,Sales Executive,Low,0
+29,64105.0,10,Yes,Developer,Low,0
+53,58763.0,4,Yes,Laboratory Technician,High,0
+24,27391.0,6,No,Sales Executive,Low,0
+37,17795.0,18,No,Manager,High,0
+22,70548.0,18,No,Manager,Medium,0
+54,65358.0,7,No,Developer,Medium,0
+57,58632.0,18,Yes,Sales Executive,Low,0
+39,55095.0,19,No,Developer,Medium,0
+45,39682.0,0,No,Research Scientist,Medium,0
+50,67713.0,8,No,Laboratory Technician,Medium,0
+42,68074.0,8,Yes,Laboratory Technician,Medium,0
+43,56279.0,7,No,Sales Executive,Medium,0
+29,50524.0,10,No,Manager,High,0
+37,15000.0,18,No,Sales Executive,High,0
+34,26488.0,1,Yes,Research Scientist,Medium,0

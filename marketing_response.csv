@@ -1,0 +1,1506 @@
+Age,Annual_Income_INR,Website_Visits,Previous_Purchases,Contact_Channel,Customer_Segment,Discount_Offered,Subscribed
+57,17578.0,7.0,6,Email,Returning,No,1
+46,71322.0,4.0,1,Email,New,No,0
+44,34073.0,4.0,6,Social Media,Returning,No,1
+41,44790.0,6.0,6,Email,New,No,1
+35,40370.0,4.0,3,Email,Returning,No,1
+44,39963.0,2.0,0,Social Media,Loyal,Yes,0
+23,24293.0,10.0,3,Email,Returning,Yes,1
+37,41179.0,5.0,4,Email,New,Yes,0
+23,64337.0,6.0,2,Email,New,No,0
+36,,6.0,5,Email,Returning,No,1
+37,61586.0,6.0,6,Email,New,No,0
+21,42574.0,6.0,7,Phone,Returning,Yes,1
+35,69154.0,7.0,3,Email,Returning,Yes,1
+54,42341.0,3.0,7,Phone,Loyal,Yes,1
+69,15000.0,3.0,1,Social Media,Loyal,No,1
+51,58016.0,4.0,7,Email,New,No,0
+56,66580.0,3.0,1,Email,Loyal,No,1
+54,41374.0,4.0,4,Email,New,No,0
+68,74785.0,6.0,5,Email,New,Yes,1
+67,35837.0,2.0,0,Email,Returning,No,0
+25,64744.0,4.0,3,Email,New,No,0
+44,85151.0,1.0,2,Email,Loyal,No,1
+66,52698.0,3.0,6,Email,Loyal,Yes,1
+64,47697.0,3.0,3,Email,Loyal,No,0
+47,49992.0,7.0,0,Phone,New,No,0
+42,82938.0,9.0,0,Email,Returning,No,0
+22,59653.0,6.0,0,Phone,Returning,Yes,0
+44,92740.0,2.0,0,Phone,New,No,1
+45,57306.0,4.0,3,,Loyal,No,0
+52,39578.0,4.0,2,Phone,Loyal,Yes,0
+46,40913.0,11.0,1,Email,Loyal,No,0
+31,53171.0,5.0,3,Phone,Loyal,Yes,0
+69,15000.0,1.0,3,Email,New,Yes,0
+31,42975.0,5.0,4,Phone,Loyal,No,0
+39,43397.0,10.0,3,Phone,Loyal,Yes,0
+46,56556.0,5.0,7,Phone,Returning,Yes,1
+34,88895.0,3.0,2,Phone,New,No,0
+23,53042.0,5.0,3,Email,Returning,No,1
+51,15469.0,9.0,3,Email,New,Yes,1
+32,34636.0,12.0,0,Email,New,Yes,0
+64,56983.0,7.0,5,Email,Loyal,Yes,1
+60,53767.0,7.0,4,Email,Loyal,Yes,1
+41,82865.0,5.0,3,Phone,Loyal,No,0
+43,70241.0,5.0,2,Phone,New,No,1
+68,69672.0,2.0,4,Social Media,Returning,No,0
+21,47874.0,5.0,7,Phone,Returning,No,1
+39,72883.0,7.0,3,Phone,Returning,No,1
+23,34977.0,5.0,3,Social Media,Returning,No,0
+27,70398.0,4.0,1,Email,Loyal,No,0
+66,46634.0,4.0,2,Phone,Loyal,No,1
+25,24488.0,5.0,5,Email,Loyal,No,1
+68,63271.0,2.0,5,Email,New,No,1
+59,78553.0,7.0,6,Social Media,Returning,No,1
+52,44275.0,4.0,3,Email,Returning,Yes,1
+57,81692.0,3.0,7,Social Media,Returning,No,0
+29,20537.0,4.0,4,Social Media,Loyal,No,0
+25,29261.0,6.0,1,Social Media,New,No,1
+38,49212.0,4.0,1,Phone,New,No,0
+58,44955.0,4.0,3,Phone,Loyal,Yes,1
+35,39324.0,6.0,3,Email,Returning,No,1
+28,54540.0,6.0,0,Email,Returning,No,0
+60,41957.0,8.0,0,Social Media,Loyal,Yes,0
+52,45179.0,,4,Email,Returning,No,0
+47,57290.0,4.0,6,Email,Returning,No,1
+41,39317.0,6.0,1,Social Media,New,Yes,0
+59,49986.0,3.0,1,Email,Returning,Yes,0
+57,39735.0,8.0,4,Social Media,Returning,No,1
+38,29093.0,6.0,0,Email,Returning,No,1
+26,66510.0,5.0,6,Email,Returning,Yes,1
+64,84448.0,6.0,4,Phone,New,Yes,1
+26,,3.0,2,Email,New,No,0
+41,58303.0,9.0,4,Social Media,Returning,Yes,0
+65,39811.0,4.0,1,Email,Returning,No,1
+41,46549.0,6.0,2,Email,New,No,1
+62,72083.0,5.0,4,Social Media,Loyal,No,1
+44,15000.0,5.0,7,Email,New,Yes,1
+57,45098.0,2.0,6,Phone,Returning,Yes,1
+50,65948.0,3.0,5,Email,Returning,No,1
+34,30373.0,3.0,2,Social Media,Returning,Yes,0
+65,60044.0,3.0,7,Social Media,Returning,Yes,1
+43,59163.0,3.0,1,Phone,New,No,0
+43,24368.0,6.0,2,Email,New,No,0
+53,53653.0,3.0,3,Social Media,New,Yes,0
+67,,5.0,4,Social Media,New,Yes,0
+64,59906.0,6.0,5,Phone,Returning,Yes,0
+40,64726.0,9.0,3,Phone,Returning,No,0
+31,59580.0,3.0,7,Email,New,Yes,1
+36,53379.0,3.0,3,Email,Returning,No,0
+33,57489.0,4.0,5,Phone,New,No,0
+35,29655.0,5.0,0,Phone,Loyal,No,0
+41,51416.0,7.0,1,Phone,Returning,No,0
+21,36867.0,4.0,1,Social Media,Returning,No,0
+47,71599.0,5.0,0,Email,New,Yes,0
+63,64982.0,1.0,6,Social Media,Returning,Yes,1
+41,64928.0,6.0,4,Email,Returning,No,1
+24,84556.0,5.0,6,Social Media,Loyal,No,1
+39,45730.0,7.0,2,Email,New,Yes,0
+37,41569.0,6.0,0,Email,Returning,No,0
+50,45282.0,4.0,2,Phone,Loyal,No,0
+32,21558.0,6.0,0,Email,Returning,No,0
+35,23052.0,8.0,2,Email,Returning,Yes,0
+57,63801.0,3.0,0,Phone,Loyal,No,0
+28,25492.0,6.0,1,Email,Returning,No,0
+67,31577.0,5.0,5,Social Media,New,Yes,1
+35,50067.0,5.0,7,Email,Loyal,Yes,0
+61,44168.0,3.0,1,Email,New,Yes,0
+24,68827.0,4.0,7,Email,Loyal,No,1
+36,53149.0,2.0,6,Email,New,No,1
+39,36829.0,2.0,0,Email,New,No,0
+43,70461.0,2.0,0,,Returning,Yes,0
+24,65847.0,1.0,0,Email,Loyal,No,0
+32,25191.0,3.0,5,Email,New,No,1
+64,56793.0,10.0,5,Phone,New,No,0
+67,38414.0,2.0,7,Email,New,Yes,0
+42,,5.0,4,Email,New,Yes,1
+26,87521.0,6.0,0,Email,New,No,0
+34,54361.0,6.0,7,Social Media,Loyal,No,1
+68,47867.0,7.0,6,Email,Returning,No,1
+66,53614.0,6.0,5,Social Media,New,Yes,0
+61,68611.0,7.0,7,Email,New,Yes,0
+64,38670.0,3.0,2,Social Media,New,Yes,1
+56,41914.0,1.0,4,Email,Returning,Yes,0
+51,64477.0,8.0,4,Phone,New,No,0
+59,23189.0,5.0,2,Email,Loyal,No,1
+52,70825.0,3.0,7,Social Media,New,No,1
+37,21502.0,6.0,4,Email,Returning,Yes,1
+52,47330.0,7.0,7,Phone,Returning,Yes,1
+35,21622.0,4.0,2,Email,New,No,0
+51,31931.0,4.0,3,Phone,Loyal,No,0
+39,76656.0,4.0,7,Phone,Returning,No,1
+44,71845.0,6.0,1,Email,New,No,0
+29,73875.0,1.0,4,Phone,Loyal,No,0
+68,24469.0,0.0,6,Social Media,Returning,Yes,1
+58,32030.0,4.0,6,Phone,New,No,1
+25,58458.0,4.0,6,Email,Returning,No,1
+44,65591.0,5.0,4,,Returning,Yes,0
+43,36809.0,4.0,0,Phone,New,Yes,0
+65,41000.0,4.0,2,Email,Returning,Yes,0
+58,30504.0,3.0,6,Phone,Loyal,No,1
+64,83507.0,4.0,4,Email,Returning,No,1
+43,42976.0,1.0,2,Social Media,Returning,Yes,0
+27,52595.0,6.0,7,Phone,Returning,Yes,1
+56,53589.0,4.0,2,Email,Returning,No,1
+31,,8.0,3,Social Media,Returning,No,0
+52,33903.0,5.0,3,Social Media,New,Yes,1
+40,74197.0,6.0,2,Email,New,No,0
+37,27704.0,4.0,4,Email,Returning,Yes,0
+26,74149.0,10.0,7,Email,Returning,Yes,1
+60,19409.0,7.0,7,Email,Returning,Yes,0
+55,50013.0,3.0,2,Email,Returning,Yes,1
+37,82883.0,3.0,2,Email,Returning,Yes,0
+57,65248.0,5.0,6,Email,Returning,Yes,0
+70,60004.0,6.0,4,Email,Loyal,Yes,0
+56,32080.0,4.0,1,Email,Loyal,No,0
+68,38039.0,2.0,4,Email,Loyal,No,1
+43,77544.0,3.0,6,Phone,Loyal,Yes,1
+39,60974.0,6.0,3,Email,Loyal,No,0
+63,68915.0,1.0,4,Email,New,Yes,1
+53,53402.0,6.0,6,Social Media,Returning,No,0
+50,46647.0,4.0,0,Phone,Returning,Yes,0
+52,66567.0,6.0,7,Social Media,Returning,Yes,1
+70,56928.0,4.0,0,Social Media,Loyal,No,0
+55,48771.0,5.0,0,Phone,New,Yes,0
+61,25134.0,7.0,2,Social Media,New,Yes,0
+21,70124.0,7.0,0,Email,New,Yes,0
+56,60360.0,6.0,5,Phone,New,No,0
+36,40481.0,9.0,4,Phone,Returning,Yes,0
+26,74406.0,1.0,2,Phone,New,Yes,1
+34,56632.0,3.0,7,Email,New,No,0
+62,57005.0,9.0,2,Social Media,Returning,Yes,0
+61,68794.0,8.0,7,Email,Returning,Yes,1
+35,64705.0,4.0,4,Social Media,Returning,No,1
+29,57580.0,5.0,5,Social Media,New,Yes,1
+41,48417.0,6.0,7,Social Media,Loyal,No,1
+36,89690.0,5.0,2,Email,New,Yes,0
+43,38058.0,9.0,0,Email,Returning,Yes,1
+59,66173.0,5.0,6,Phone,Loyal,No,1
+36,50407.0,6.0,5,Phone,Loyal,No,0
+28,60640.0,9.0,1,Email,Returning,No,1
+25,75435.0,5.0,7,Phone,New,Yes,0
+54,46080.0,2.0,5,Social Media,Loyal,No,1
+30,63435.0,5.0,4,Email,Returning,No,1
+31,57046.0,7.0,1,Email,Loyal,No,1
+60,39815.0,7.0,7,Phone,Returning,No,1
+24,75904.0,4.0,4,Phone,Loyal,No,0
+53,65513.0,3.0,4,Social Media,Loyal,No,0
+20,43744.0,5.0,0,Phone,Returning,Yes,0
+68,72968.0,7.0,5,Email,Loyal,No,1
+56,36203.0,5.0,6,Phone,Returning,No,0
+61,51450.0,8.0,6,Social Media,New,No,0
+53,43845.0,14.0,3,Email,Returning,No,0
+40,66275.0,4.0,1,Email,Returning,No,0
+70,42886.0,3.0,3,Phone,Returning,No,0
+60,66411.0,6.0,4,Email,New,No,0
+24,63295.0,3.0,2,Social Media,Returning,No,0
+49,44870.0,6.0,4,Email,New,No,0
+47,86765.0,3.0,7,Email,Loyal,No,0
+34,37841.0,2.0,0,Social Media,Loyal,No,1
+43,25229.0,7.0,1,Email,New,No,0
+69,68266.0,1.0,3,Email,Loyal,Yes,0
+24,15000.0,7.0,1,Email,New,No,0
+67,80345.0,4.0,6,Social Media,Returning,No,1
+55,53933.0,3.0,0,Social Media,Loyal,No,0
+25,24887.0,1.0,0,Email,New,Yes,0
+35,33979.0,,2,Phone,New,No,0
+62,20952.0,2.0,3,Phone,Loyal,Yes,1
+55,59275.0,5.0,5,Email,New,No,0
+23,26789.0,1.0,1,Email,New,No,1
+27,61540.0,8.0,6,Social Media,Returning,No,1
+67,46208.0,8.0,1,Email,New,No,1
+28,42968.0,5.0,7,Phone,New,Yes,1
+51,61678.0,4.0,4,Email,Loyal,No,0
+70,63847.0,4.0,6,Phone,Returning,No,1
+28,73770.0,1.0,0,Email,Returning,No,0
+22,39958.0,5.0,5,Email,Returning,Yes,0
+61,51434.0,5.0,3,Email,New,No,1
+68,39929.0,5.0,4,Social Media,Returning,No,1
+46,55097.0,3.0,0,Email,Loyal,No,0
+31,37212.0,4.0,4,Email,Loyal,No,1
+23,43942.0,4.0,7,Email,Returning,No,1
+66,44039.0,1.0,7,Email,Returning,No,0
+60,57574.0,4.0,7,Social Media,Loyal,Yes,1
+65,52056.0,5.0,5,Email,Returning,No,1
+60,61620.0,5.0,1,Phone,New,No,0
+42,49967.0,2.0,2,Phone,Returning,No,0
+44,40985.0,7.0,0,Social Media,New,Yes,0
+39,55634.0,6.0,1,Social Media,Loyal,Yes,0
+57,34574.0,11.0,2,Email,Returning,No,0
+25,62814.0,6.0,5,Social Media,Returning,No,0
+22,46576.0,4.0,0,Social Media,Returning,Yes,0
+69,55886.0,3.0,7,Social Media,Loyal,No,0
+36,56180.0,8.0,5,Social Media,Returning,Yes,1
+21,82429.0,5.0,5,Phone,Loyal,Yes,1
+54,59250.0,7.0,4,Email,Loyal,Yes,1
+40,53391.0,3.0,2,Email,Loyal,Yes,1
+31,38845.0,6.0,4,Social Media,Returning,Yes,0
+42,67245.0,8.0,5,Social Media,Loyal,Yes,1
+42,46866.0,7.0,6,Email,New,Yes,1
+51,23016.0,3.0,5,Phone,Loyal,No,0
+67,48293.0,9.0,6,Email,New,No,0
+64,55638.0,6.0,3,Email,Returning,No,0
+62,36448.0,4.0,3,Email,Returning,No,0
+45,49755.0,4.0,6,Email,Loyal,No,1
+48,50642.0,6.0,4,Phone,New,No,0
+26,50938.0,6.0,3,Email,New,Yes,1
+49,75458.0,6.0,3,Phone,Loyal,No,1
+54,27080.0,4.0,4,Phone,Returning,Yes,1
+65,90642.0,2.0,4,Social Media,New,No,0
+22,51376.0,2.0,2,Email,New,No,0
+64,63024.0,6.0,1,Email,Loyal,Yes,0
+46,54429.0,5.0,7,Phone,Returning,No,1
+24,19206.0,4.0,2,Phone,Returning,No,0
+70,31925.0,5.0,1,Email,Loyal,No,0
+43,42039.0,5.0,2,Email,Loyal,No,0
+40,70881.0,7.0,6,Social Media,Returning,No,0
+29,25698.0,5.0,1,Email,New,No,0
+23,35741.0,8.0,5,Email,Returning,Yes,0
+24,55132.0,10.0,3,Social Media,Returning,No,0
+33,60984.0,2.0,4,Social Media,New,Yes,1
+34,60412.0,4.0,5,Email,Loyal,No,1
+43,33304.0,5.0,1,Social Media,New,Yes,1
+51,21638.0,4.0,3,Email,Returning,No,0
+70,62242.0,9.0,6,Social Media,Returning,No,0
+60,79229.0,8.0,7,Phone,Loyal,Yes,1
+44,45439.0,6.0,6,Email,New,No,1
+66,30251.0,2.0,2,Social Media,Returning,No,0
+48,43832.0,2.0,1,Social Media,Returning,No,0
+41,59487.0,5.0,7,Email,Loyal,Yes,1
+31,,7.0,5,Phone,Returning,No,1
+41,78737.0,5.0,1,Social Media,Returning,No,0
+22,69574.0,6.0,5,Phone,Loyal,Yes,0
+27,55502.0,5.0,2,Email,Returning,No,0
+68,15000.0,8.0,1,Email,New,Yes,0
+29,38847.0,5.0,1,Social Media,New,No,0
+48,41588.0,6.0,3,Email,Returning,No,1
+25,37814.0,3.0,1,Phone,Returning,Yes,0
+50,55626.0,7.0,6,Phone,New,Yes,0
+69,56017.0,3.0,1,Email,Returning,Yes,1
+43,20193.0,2.0,1,Email,Loyal,No,0
+26,67287.0,7.0,4,Email,Returning,Yes,1
+21,52306.0,4.0,3,Email,Returning,No,0
+58,58795.0,4.0,1,Social Media,New,No,1
+25,66152.0,7.0,0,Email,New,Yes,0
+36,37428.0,4.0,0,Email,Loyal,No,0
+63,75919.0,7.0,2,Phone,Returning,No,1
+47,49306.0,3.0,2,Social Media,New,Yes,1
+64,80738.0,12.0,4,Email,Returning,No,0
+64,,6.0,5,Email,New,No,0
+53,79327.0,3.0,1,Phone,Returning,Yes,0
+67,34824.0,5.0,3,Phone,New,No,1
+21,100427.0,9.0,3,Phone,Loyal,No,1
+32,33915.0,5.0,1,Email,Returning,No,0
+34,72075.0,0.0,3,Social Media,Returning,Yes,1
+66,45115.0,4.0,0,Phone,Returning,No,0
+51,65585.0,1.0,2,Social Media,Loyal,Yes,0
+32,51230.0,5.0,5,Social Media,New,No,1
+30,31267.0,4.0,1,Phone,New,Yes,0
+61,15000.0,5.0,5,Email,Loyal,No,1
+63,99644.0,6.0,0,Phone,Loyal,No,0
+20,53387.0,3.0,3,Phone,New,Yes,0
+38,15000.0,6.0,7,Email,New,Yes,0
+47,57750.0,6.0,4,Email,Returning,No,0
+31,65102.0,3.0,6,Email,New,Yes,1
+57,38413.0,3.0,1,Social Media,Returning,Yes,0
+58,38541.0,5.0,1,Social Media,Returning,No,0
+62,51623.0,3.0,3,Phone,Returning,No,0
+60,74849.0,6.0,1,Social Media,Returning,Yes,0
+62,53899.0,3.0,5,Phone,Loyal,No,1
+38,79801.0,6.0,2,Social Media,Loyal,Yes,1
+35,73493.0,6.0,6,Email,Returning,No,1
+36,47653.0,8.0,0,Email,Returning,No,0
+63,22160.0,4.0,2,Phone,Loyal,Yes,0
+53,47693.0,6.0,1,Social Media,Returning,No,1
+36,62003.0,4.0,5,Social Media,New,No,1
+56,53138.0,0.0,1,Social Media,New,No,0
+31,64054.0,2.0,3,Social Media,New,No,0
+33,68405.0,2.0,2,Email,New,Yes,0
+20,62086.0,6.0,5,Email,Loyal,No,1
+69,46769.0,4.0,2,Email,New,No,0
+32,61878.0,7.0,5,Phone,Returning,No,1
+58,94474.0,9.0,0,Phone,Loyal,No,0
+26,23692.0,5.0,6,Email,New,No,1
+21,61258.0,3.0,5,Email,Returning,Yes,0
+54,86808.0,7.0,1,Social Media,Loyal,No,0
+25,29683.0,7.0,0,Email,New,Yes,1
+27,71021.0,7.0,2,Phone,New,Yes,0
+36,73560.0,9.0,7,Email,New,Yes,0
+49,23940.0,5.0,2,,Returning,No,0
+20,65535.0,3.0,3,Phone,Returning,No,0
+26,46845.0,6.0,3,Email,Loyal,No,1
+37,50852.0,7.0,2,Phone,Returning,No,0
+55,45826.0,3.0,3,Phone,Returning,Yes,0
+24,76941.0,4.0,1,Email,Loyal,Yes,1
+34,49870.0,3.0,5,Social Media,New,Yes,0
+29,43197.0,9.0,1,Social Media,Loyal,No,0
+35,43519.0,9.0,4,Phone,Returning,No,1
+33,45521.0,4.0,2,Email,Returning,Yes,0
+52,31489.0,4.0,4,Email,Returning,Yes,0
+23,43029.0,3.0,4,Email,New,Yes,0
+67,54236.0,5.0,5,Email,Loyal,Yes,0
+32,59683.0,2.0,4,Phone,Returning,No,1
+70,74877.0,6.0,2,Social Media,Loyal,No,0
+57,56579.0,3.0,4,Email,Loyal,Yes,1
+38,42985.0,4.0,1,Phone,Returning,Yes,0
+35,32790.0,4.0,3,Phone,Loyal,No,0
+68,57595.0,5.0,1,Phone,New,No,0
+70,49770.0,12.0,4,Social Media,New,No,0
+51,50398.0,5.0,6,Email,New,No,1
+22,56988.0,1.0,4,Phone,New,No,0
+66,61868.0,4.0,0,Email,Returning,No,0
+44,57125.0,7.0,0,Email,New,Yes,0
+21,48760.0,4.0,2,Phone,Returning,No,0
+60,36774.0,2.0,4,Email,Loyal,No,0
+21,40357.0,9.0,2,Email,Loyal,No,1
+38,68117.0,15.0,7,Email,Returning,No,1
+23,43952.0,11.0,4,Email,Loyal,No,1
+42,26425.0,7.0,7,Email,Loyal,No,1
+61,74032.0,2.0,7,Email,Loyal,Yes,0
+26,34095.0,7.0,0,Email,New,No,0
+27,52670.0,7.0,7,Phone,Returning,Yes,1
+68,61332.0,3.0,0,Phone,New,No,0
+29,52061.0,4.0,0,Social Media,New,Yes,0
+25,15000.0,7.0,4,Social Media,New,No,1
+49,59419.0,6.0,4,Social Media,Returning,No,0
+34,77203.0,7.0,5,Phone,New,Yes,1
+68,66944.0,4.0,0,Email,Returning,Yes,0
+28,15000.0,9.0,0,Email,Returning,No,0
+48,92418.0,1.0,6,Social Media,New,No,0
+66,26809.0,4.0,4,Social Media,Returning,Yes,0
+57,31510.0,11.0,2,Phone,Loyal,Yes,0
+21,66856.0,4.0,1,Phone,Loyal,Yes,1
+29,60604.0,7.0,1,Email,Loyal,Yes,1
+26,53526.0,8.0,2,Email,Returning,No,0
+66,41181.0,6.0,3,Phone,New,Yes,0
+30,77286.0,3.0,6,Email,New,No,0
+22,51253.0,8.0,3,Email,Returning,Yes,1
+39,22249.0,8.0,3,Social Media,Loyal,No,0
+34,75414.0,7.0,7,Social Media,New,No,1
+28,56166.0,4.0,0,Social Media,New,No,0
+43,73185.0,4.0,0,Email,Loyal,No,0
+65,62878.0,2.0,7,Email,Returning,Yes,1
+31,97441.0,8.0,7,Phone,Returning,Yes,1
+70,46111.0,4.0,3,Phone,Loyal,No,0
+53,52306.0,8.0,1,Social Media,Returning,No,1
+39,65677.0,5.0,0,Email,Loyal,Yes,0
+54,46228.0,2.0,1,Email,Returning,No,0
+37,67250.0,5.0,7,Email,Returning,No,0
+30,15000.0,3.0,5,Phone,New,No,1
+31,50617.0,8.0,6,Email,Returning,No,1
+20,50043.0,2.0,4,Email,New,No,0
+53,49355.0,6.0,5,Email,New,No,0
+23,35338.0,7.0,7,Email,New,No,1
+30,69216.0,6.0,2,Phone,Returning,Yes,0
+20,42416.0,10.0,4,Email,New,No,1
+23,55805.0,4.0,2,Social Media,New,Yes,1
+66,51294.0,6.0,4,Phone,Returning,No,0
+21,61507.0,4.0,1,Email,New,Yes,1
+51,79188.0,7.0,1,Email,New,Yes,0
+36,55707.0,7.0,2,Email,Loyal,Yes,0
+27,67987.0,5.0,7,Email,Returning,No,1
+35,54753.0,8.0,2,Phone,Loyal,Yes,1
+24,42386.0,7.0,5,Social Media,New,No,1
+35,49310.0,5.0,4,Email,Returning,Yes,1
+61,46613.0,6.0,4,Email,New,No,0
+51,62795.0,8.0,1,Social Media,Returning,No,0
+61,54026.0,2.0,6,Phone,Loyal,No,1
+55,36909.0,5.0,6,,Loyal,Yes,0
+67,47783.0,5.0,0,Email,Returning,Yes,0
+25,23008.0,6.0,3,Email,New,Yes,0
+28,48493.0,6.0,6,Email,Returning,No,1
+40,52025.0,5.0,1,Social Media,Returning,No,0
+46,86361.0,3.0,4,Phone,Returning,Yes,0
+59,77621.0,4.0,6,Email,Returning,No,1
+26,32353.0,3.0,6,Social Media,Returning,Yes,1
+25,55834.0,5.0,3,Email,New,No,0
+60,56167.0,3.0,5,Email,Returning,No,1
+48,47622.0,4.0,7,Social Media,New,No,1
+41,48833.0,2.0,3,Phone,Returning,No,0
+31,45275.0,6.0,7,Social Media,Returning,No,1
+55,87581.0,2.0,6,Email,Returning,Yes,1
+60,44092.0,3.0,5,Email,New,Yes,1
+21,58478.0,6.0,5,Social Media,Returning,No,1
+22,15000.0,5.0,1,Email,Returning,Yes,1
+59,67648.0,2.0,0,Social Media,New,No,1
+65,74501.0,5.0,6,Social Media,Returning,Yes,1
+31,32011.0,6.0,5,Email,New,Yes,0
+56,42274.0,,7,Social Media,Returning,No,1
+62,60579.0,3.0,4,Social Media,Returning,Yes,0
+25,52370.0,10.0,3,Social Media,Returning,No,1
+29,60861.0,6.0,6,Email,New,No,0
+26,46542.0,4.0,7,Phone,New,Yes,1
+60,87402.0,4.0,6,Email,Returning,Yes,1
+59,39275.0,6.0,6,Email,New,Yes,1
+26,103140.0,5.0,1,Social Media,Loyal,No,0
+28,75597.0,5.0,6,Social Media,Returning,No,0
+53,67810.0,3.0,0,Email,Returning,No,0
+65,32231.0,8.0,6,Phone,New,Yes,0
+59,69284.0,7.0,1,Social Media,Loyal,Yes,1
+28,63475.0,2.0,0,Phone,Returning,Yes,0
+39,15000.0,6.0,5,Email,Returning,Yes,0
+23,25313.0,6.0,2,Email,Returning,No,0
+32,58795.0,6.0,6,Phone,New,No,1
+48,49467.0,4.0,2,Social Media,Loyal,Yes,0
+37,42187.0,8.0,5,Email,New,No,0
+50,72500.0,5.0,5,Email,Loyal,No,0
+35,35208.0,10.0,6,Social Media,Loyal,No,1
+48,43350.0,2.0,6,Social Media,Returning,No,0
+52,39706.0,3.0,4,Social Media,Loyal,No,0
+29,61693.0,7.0,2,Social Media,New,No,1
+22,19330.0,6.0,4,Phone,Returning,Yes,1
+37,42544.0,3.0,4,Social Media,Returning,Yes,1
+22,19267.0,5.0,7,Phone,Returning,Yes,1
+28,46055.0,14.0,1,Phone,Returning,No,0
+34,65738.0,7.0,0,Email,Returning,No,0
+37,66077.0,4.0,3,Email,Returning,No,1
+34,38176.0,6.0,3,Email,New,No,0
+22,62133.0,7.0,7,Social Media,Returning,Yes,1
+29,48482.0,1.0,2,Email,New,No,0
+65,77861.0,5.0,1,Email,Returning,Yes,0
+56,49531.0,7.0,0,Social Media,New,Yes,0
+42,15000.0,9.0,7,Social Media,Returning,Yes,0
+21,68999.0,3.0,4,Social Media,Loyal,No,1
+38,43277.0,3.0,7,Phone,Loyal,Yes,1
+67,46790.0,10.0,2,Email,Returning,No,0
+61,58383.0,4.0,0,Email,New,No,0
+58,24931.0,7.0,3,Social Media,Returning,No,0
+32,53418.0,7.0,1,Social Media,Returning,No,0
+40,62155.0,6.0,1,Email,New,No,1
+21,58917.0,8.0,7,Email,Loyal,Yes,1
+63,40620.0,2.0,3,Email,New,Yes,0
+25,70847.0,5.0,0,Phone,Returning,Yes,0
+51,33048.0,,1,Email,Returning,No,0
+34,40115.0,4.0,2,Email,Loyal,Yes,1
+49,49416.0,2.0,7,Email,Loyal,No,1
+62,57614.0,4.0,5,Phone,New,Yes,1
+35,45834.0,4.0,4,Phone,Returning,No,0
+20,75343.0,2.0,4,Email,Loyal,No,0
+53,57610.0,3.0,6,Email,Returning,No,0
+47,53438.0,7.0,1,Email,New,No,1
+27,56943.0,5.0,3,Phone,Returning,Yes,0
+22,65925.0,8.0,3,Email,Loyal,Yes,1
+46,56575.0,3.0,0,Social Media,New,No,0
+51,17619.0,7.0,4,Email,Returning,No,0
+25,72701.0,4.0,5,Social Media,Returning,Yes,1
+50,54274.0,5.0,5,Email,Returning,No,1
+42,65012.0,3.0,0,Phone,New,No,0
+26,44287.0,6.0,3,Phone,New,Yes,1
+51,17292.0,5.0,3,,Returning,No,1
+52,15000.0,4.0,1,Email,New,No,0
+27,34057.0,8.0,4,Email,New,Yes,1
+54,61829.0,7.0,4,Phone,Returning,No,0
+31,76660.0,1.0,6,Social Media,New,Yes,0
+50,57737.0,3.0,6,Phone,Returning,No,1
+61,32008.0,4.0,7,Phone,Loyal,No,0
+67,37102.0,4.0,3,Email,Returning,Yes,0
+33,77855.0,4.0,1,Email,New,No,0
+37,27095.0,4.0,4,Phone,New,No,0
+24,91934.0,5.0,5,Email,Returning,No,1
+69,87645.0,6.0,2,Email,Returning,Yes,1
+36,92560.0,2.0,3,Email,Loyal,Yes,0
+60,59233.0,3.0,7,Email,Returning,No,0
+67,45511.0,10.0,6,Social Media,Returning,Yes,0
+44,58771.0,8.0,4,Email,Returning,Yes,0
+55,69263.0,7.0,7,Email,Returning,Yes,0
+44,39635.0,11.0,0,Email,New,No,1
+49,31077.0,6.0,4,Email,Returning,Yes,0
+32,46605.0,6.0,2,Email,New,Yes,0
+62,37326.0,6.0,2,Email,Returning,No,0
+26,75577.0,7.0,6,Email,Returning,Yes,1
+53,40288.0,8.0,6,Email,Loyal,Yes,0
+66,53817.0,4.0,3,Social Media,New,Yes,0
+61,70678.0,6.0,4,Phone,Loyal,Yes,0
+58,76317.0,5.0,4,Phone,Returning,Yes,1
+53,55963.0,6.0,7,Email,Returning,Yes,1
+68,59302.0,4.0,0,Email,Returning,No,0
+64,32677.0,5.0,4,Social Media,Loyal,Yes,1
+34,71438.0,5.0,0,Email,Returning,Yes,0
+51,76007.0,6.0,7,Email,New,No,1
+41,16463.0,3.0,1,Email,Returning,No,0
+33,85496.0,5.0,0,Email,Loyal,Yes,0
+61,38687.0,8.0,6,Phone,Returning,No,1
+22,63298.0,4.0,5,Phone,Loyal,No,0
+26,53474.0,4.0,7,Email,Loyal,No,1
+25,50853.0,3.0,2,Email,New,No,0
+30,48076.0,4.0,2,Email,Loyal,Yes,1
+46,33141.0,5.0,5,Email,Returning,No,1
+68,61953.0,,7,Social Media,New,No,1
+69,46565.0,7.0,7,Phone,Returning,No,1
+65,27121.0,4.0,3,Email,Loyal,No,0
+58,32335.0,9.0,5,Email,Returning,Yes,1
+43,27444.0,7.0,6,Phone,New,No,1
+59,42033.0,3.0,5,Email,Returning,No,0
+33,61217.0,6.0,4,Social Media,Returning,No,0
+53,38489.0,2.0,1,Social Media,Returning,No,0
+20,70533.0,5.0,5,Email,Returning,Yes,0
+66,49735.0,4.0,1,Social Media,Returning,Yes,0
+69,46501.0,5.0,3,Email,Returning,No,0
+57,52319.0,5.0,4,Email,New,Yes,0
+28,78508.0,4.0,0,Social Media,Loyal,No,1
+33,25945.0,5.0,3,Social Media,New,No,0
+57,83471.0,4.0,2,Email,Returning,No,1
+45,70243.0,9.0,0,Social Media,Loyal,Yes,0
+47,51589.0,5.0,5,Email,Returning,No,0
+40,74477.0,6.0,5,Phone,Loyal,Yes,0
+62,45873.0,7.0,7,Social Media,New,No,1
+28,57428.0,2.0,5,Social Media,Returning,No,0
+42,41713.0,2.0,1,Email,Returning,No,0
+31,70363.0,3.0,0,Email,Loyal,No,0
+55,38562.0,3.0,6,Social Media,Returning,No,1
+34,51024.0,3.0,0,Email,New,No,0
+35,64904.0,4.0,3,Social Media,New,No,0
+28,71916.0,7.0,3,Email,Loyal,No,1
+64,36398.0,5.0,1,Email,Returning,No,0
+31,66310.0,11.0,5,Email,New,No,0
+64,33342.0,6.0,6,Phone,Returning,Yes,1
+66,15000.0,9.0,7,Email,New,Yes,1
+69,37787.0,6.0,3,Email,New,No,0
+37,67859.0,3.0,3,Social Media,Loyal,Yes,1
+53,51768.0,6.0,1,Email,Returning,No,0
+62,41835.0,8.0,0,Phone,New,No,0
+23,53054.0,7.0,6,,Loyal,Yes,0
+23,52426.0,9.0,6,Phone,Loyal,No,0
+30,63816.0,6.0,7,Email,Loyal,Yes,0
+70,21378.0,1.0,0,Social Media,Returning,No,1
+24,50055.0,,3,Email,Loyal,Yes,1
+59,54361.0,10.0,5,Phone,New,Yes,1
+62,26058.0,5.0,7,Email,Loyal,Yes,1
+66,25797.0,5.0,3,Email,Returning,No,0
+46,45071.0,4.0,1,Email,New,No,0
+46,52162.0,7.0,7,Phone,New,No,1
+57,52229.0,3.0,0,Email,New,Yes,1
+52,41429.0,1.0,5,Social Media,Loyal,No,1
+60,40651.0,5.0,2,Email,Loyal,No,0
+38,44492.0,4.0,0,Phone,New,No,0
+67,57672.0,5.0,4,Email,Loyal,Yes,1
+42,75648.0,,2,Phone,Loyal,No,1
+32,15000.0,6.0,3,Social Media,New,No,0
+58,63837.0,8.0,1,Email,Returning,No,0
+51,49888.0,4.0,5,Email,New,No,1
+22,61989.0,1.0,2,Phone,New,Yes,0
+28,74525.0,7.0,1,,Returning,Yes,0
+21,37653.0,2.0,3,Email,Loyal,No,1
+49,69942.0,9.0,1,Email,New,No,0
+64,28173.0,10.0,4,Email,New,No,0
+36,54424.0,3.0,4,Social Media,Returning,No,0
+25,47392.0,,6,Email,Returning,Yes,1
+63,52879.0,5.0,7,Email,Loyal,Yes,1
+56,33208.0,5.0,0,Email,Returning,No,0
+47,60301.0,7.0,0,Email,Loyal,Yes,0
+30,82139.0,4.0,3,Phone,Returning,No,0
+54,33535.0,4.0,0,Phone,New,Yes,0
+38,55603.0,7.0,6,Social Media,Returning,No,0
+32,68262.0,4.0,6,Email,New,Yes,0
+34,46362.0,5.0,3,Email,Returning,No,0
+23,77847.0,7.0,7,Email,New,No,1
+45,43836.0,3.0,4,Phone,New,Yes,0
+58,49790.0,6.0,4,Phone,Loyal,No,1
+62,33130.0,4.0,6,Social Media,Loyal,No,0
+56,54405.0,4.0,4,Social Media,Returning,No,1
+64,52057.0,5.0,5,Email,Loyal,Yes,1
+69,64082.0,3.0,1,Social Media,Loyal,No,0
+31,39912.0,6.0,4,Social Media,New,Yes,0
+42,39042.0,3.0,6,Email,Returning,Yes,1
+37,60787.0,2.0,7,Email,New,No,1
+54,78547.0,4.0,1,Social Media,Loyal,No,0
+62,63951.0,3.0,0,Email,New,Yes,0
+65,87101.0,3.0,4,Email,Loyal,Yes,1
+24,62551.0,7.0,0,Email,New,Yes,0
+46,61867.0,10.0,5,Phone,Returning,No,0
+25,64907.0,5.0,3,Social Media,Loyal,No,1
+36,80275.0,9.0,6,Social Media,New,No,1
+44,75514.0,7.0,1,Social Media,Loyal,Yes,0
+51,31387.0,1.0,0,Email,New,Yes,0
+60,67211.0,3.0,1,Social Media,Returning,No,1
+70,57042.0,4.0,0,Email,Returning,Yes,1
+37,48313.0,6.0,1,Phone,New,Yes,0
+48,18314.0,5.0,6,Social Media,Returning,Yes,0
+23,22737.0,6.0,5,Social Media,Returning,No,1
+25,45075.0,3.0,4,Phone,Returning,No,0
+69,24173.0,3.0,3,Email,Returning,No,0
+67,45469.0,4.0,1,Email,Returning,Yes,1
+67,65572.0,2.0,6,Phone,New,No,1
+33,40962.0,9.0,7,Email,New,No,1
+53,53586.0,6.0,2,Email,Loyal,Yes,1
+31,31671.0,,7,Social Media,Returning,No,1
+54,57677.0,6.0,4,,New,No,1
+44,61655.0,7.0,2,Email,New,Yes,0
+67,24964.0,3.0,1,Email,Loyal,No,0
+39,37714.0,3.0,4,,Returning,No,0
+52,27924.0,3.0,0,Email,New,No,0
+53,61675.0,5.0,2,Email,Loyal,No,1
+60,55116.0,5.0,5,Phone,Loyal,No,0
+22,51055.0,7.0,3,Email,Loyal,No,0
+43,,,1,Email,Returning,Yes,0
+43,58134.0,2.0,1,Social Media,Returning,No,0
+31,58514.0,6.0,5,Email,New,No,0
+61,42584.0,4.0,6,Phone,Returning,No,0
+62,39924.0,3.0,5,Phone,Returning,No,0
+24,50879.0,6.0,1,Phone,New,No,0
+54,48395.0,,5,Email,Returning,No,1
+63,91153.0,3.0,2,Social Media,Returning,No,1
+34,44706.0,3.0,4,Email,Returning,Yes,1
+52,57504.0,6.0,4,Phone,New,No,1
+51,60853.0,8.0,7,Phone,Loyal,No,1
+20,78610.0,6.0,6,Social Media,Returning,No,1
+61,36587.0,2.0,0,Phone,Returning,No,0
+58,77453.0,6.0,0,Email,Loyal,No,0
+33,49199.0,6.0,7,Email,New,No,1
+36,99526.0,5.0,2,Social Media,Loyal,No,1
+59,58889.0,5.0,0,Email,Loyal,No,0
+60,28650.0,9.0,1,Social Media,Loyal,No,0
+23,48254.0,4.0,3,Social Media,Returning,No,1
+38,77389.0,4.0,7,Email,New,Yes,0
+51,53549.0,6.0,7,Email,New,No,0
+26,50867.0,4.0,5,,Loyal,Yes,1
+70,65661.0,3.0,2,Email,New,No,0
+30,45445.0,4.0,5,Email,New,Yes,0
+64,47996.0,9.0,6,Email,Loyal,No,0
+23,34051.0,3.0,3,Email,Returning,Yes,0
+64,84848.0,5.0,4,Email,New,No,1
+22,28770.0,7.0,3,Social Media,Loyal,No,1
+54,55220.0,3.0,6,Phone,New,Yes,1
+38,61118.0,4.0,4,Email,Returning,Yes,0
+43,51741.0,6.0,0,Phone,New,No,0
+25,28177.0,5.0,6,Email,Returning,Yes,1
+54,33023.0,3.0,4,Phone,New,No,1
+51,61928.0,9.0,3,Email,Loyal,No,0
+36,37182.0,2.0,1,Social Media,Returning,No,0
+44,15000.0,6.0,5,Social Media,New,Yes,0
+48,59353.0,3.0,0,Phone,Loyal,No,0
+55,35423.0,5.0,1,Phone,Loyal,No,0
+47,63993.0,0.0,5,Phone,Returning,Yes,1
+23,48169.0,3.0,2,Email,Loyal,No,0
+47,47254.0,4.0,5,Social Media,New,Yes,0
+37,52993.0,8.0,2,Social Media,Returning,No,0
+41,30369.0,5.0,5,Social Media,Loyal,Yes,1
+38,36316.0,6.0,5,Phone,Returning,Yes,1
+37,47061.0,7.0,5,Phone,New,Yes,0
+32,30257.0,5.0,5,Email,Loyal,No,1
+36,65563.0,10.0,6,Email,New,No,0
+56,46160.0,4.0,2,Phone,New,Yes,0
+31,24461.0,5.0,3,Social Media,Returning,Yes,1
+58,41378.0,5.0,0,Social Media,New,No,0
+42,53923.0,5.0,2,Social Media,New,Yes,0
+51,43524.0,8.0,3,Email,Returning,No,0
+26,59597.0,2.0,6,Phone,Returning,No,0
+30,62907.0,4.0,7,Phone,Returning,No,1
+65,97632.0,3.0,5,Phone,Returning,No,0
+62,73862.0,4.0,1,Email,Returning,No,1
+23,20909.0,2.0,1,Phone,Returning,Yes,1
+66,45156.0,4.0,4,Email,New,No,1
+62,46934.0,5.0,3,Phone,New,Yes,0
+26,62926.0,7.0,7,Social Media,Loyal,No,1
+32,34262.0,6.0,1,Phone,Returning,No,0
+29,41906.0,3.0,4,Email,New,No,0
+63,28356.0,4.0,6,Email,Loyal,No,0
+63,40557.0,4.0,3,Phone,Returning,No,1
+56,41266.0,4.0,1,Phone,Returning,Yes,1
+32,46053.0,7.0,1,Email,New,No,1
+66,29456.0,4.0,4,Phone,Returning,No,0
+63,70658.0,4.0,5,Social Media,New,No,1
+64,60972.0,5.0,5,Email,Returning,Yes,0
+38,24472.0,5.0,6,Phone,Loyal,No,0
+55,52493.0,4.0,7,Social Media,Returning,No,1
+54,22260.0,6.0,1,Social Media,New,Yes,0
+27,77503.0,8.0,3,Social Media,New,No,0
+49,82668.0,5.0,2,Social Media,Loyal,Yes,0
+48,50941.0,4.0,6,Phone,Loyal,Yes,1
+49,35800.0,7.0,0,Email,New,No,0
+37,39379.0,7.0,5,Email,Returning,Yes,1
+54,43379.0,9.0,2,Email,Returning,Yes,0
+65,49970.0,2.0,0,Phone,Loyal,No,0
+50,78039.0,5.0,4,Email,Loyal,No,0
+64,70156.0,,3,Email,Returning,No,0
+59,70449.0,4.0,5,Social Media,New,No,0
+36,55241.0,5.0,3,Email,Loyal,No,0
+57,30081.0,5.0,1,Email,Loyal,Yes,0
+54,37369.0,7.0,0,Phone,Returning,Yes,0
+68,53154.0,1.0,1,Email,Returning,No,0
+37,29179.0,5.0,3,Phone,New,Yes,0
+28,57776.0,6.0,2,Email,New,No,0
+54,67297.0,0.0,0,Social Media,Loyal,No,0
+52,62362.0,3.0,2,Phone,New,No,0
+51,61599.0,9.0,6,Phone,Loyal,No,0
+57,16541.0,3.0,6,Email,New,No,0
+46,77334.0,6.0,2,,New,No,0
+21,22220.0,4.0,4,Email,Returning,No,1
+64,49098.0,4.0,1,Phone,New,Yes,0
+34,63752.0,4.0,3,Email,Returning,No,0
+32,58813.0,5.0,4,Email,New,Yes,1
+61,27721.0,6.0,0,Email,Returning,No,0
+60,31132.0,4.0,6,Email,Loyal,No,1
+45,57454.0,7.0,7,Email,Returning,No,0
+55,61706.0,4.0,7,Email,New,Yes,0
+24,30963.0,2.0,1,Social Media,Loyal,Yes,0
+34,59459.0,4.0,7,Phone,New,No,1
+32,23210.0,6.0,0,Phone,New,Yes,0
+41,63863.0,2.0,7,Email,Loyal,No,1
+38,35207.0,2.0,1,Email,New,No,0
+23,53530.0,7.0,2,Social Media,Returning,Yes,1
+55,50339.0,7.0,7,Email,New,No,1
+50,74052.0,4.0,4,Social Media,Returning,Yes,1
+39,56600.0,6.0,1,Phone,Returning,No,1
+65,40617.0,,2,Email,Returning,Yes,0
+38,58832.0,6.0,2,Phone,Returning,Yes,0
+26,92706.0,3.0,7,Social Media,New,Yes,1
+63,66062.0,7.0,3,Social Media,New,No,0
+26,50876.0,4.0,0,Phone,Loyal,No,0
+23,36161.0,3.0,1,Email,Loyal,No,1
+44,40287.0,4.0,4,Phone,Loyal,No,0
+49,64920.0,2.0,0,Email,Returning,No,0
+34,35170.0,11.0,1,Email,Returning,No,0
+62,52051.0,5.0,4,Phone,Returning,No,0
+34,79315.0,4.0,6,Email,Returning,No,1
+69,54857.0,4.0,0,Social Media,New,Yes,1
+52,31496.0,7.0,2,Social Media,Returning,No,0
+29,93379.0,3.0,3,Email,New,No,0
+40,,5.0,6,Email,Returning,Yes,0
+23,61522.0,7.0,6,Email,Returning,No,1
+63,76239.0,4.0,7,Email,Returning,Yes,0
+53,,1.0,4,Email,Returning,No,0
+41,65765.0,8.0,1,Social Media,Loyal,No,0
+54,43953.0,5.0,7,Email,Loyal,Yes,0
+51,26247.0,2.0,6,Email,Loyal,Yes,1
+50,101247.0,3.0,5,Email,Loyal,No,0
+40,25276.0,8.0,2,Email,Returning,No,1
+37,57654.0,2.0,6,Social Media,Returning,No,1
+33,57432.0,1.0,3,Social Media,Returning,No,0
+60,61804.0,2.0,2,Email,Loyal,Yes,0
+44,50296.0,1.0,2,Email,Returning,Yes,0
+43,50494.0,4.0,5,Social Media,Returning,No,0
+56,54630.0,4.0,4,Phone,Loyal,No,0
+47,,3.0,1,Phone,Returning,No,0
+68,51965.0,7.0,2,Email,New,Yes,0
+32,50701.0,3.0,1,Phone,Returning,No,0
+22,26899.0,3.0,5,Email,Returning,Yes,1
+41,90260.0,7.0,2,Email,Returning,Yes,0
+47,62178.0,3.0,6,Phone,Loyal,Yes,0
+61,55969.0,7.0,1,Email,Returning,No,0
+52,40135.0,7.0,3,Phone,Loyal,Yes,0
+67,,3.0,0,Phone,Returning,Yes,0
+24,68340.0,6.0,0,Social Media,New,No,0
+47,48963.0,2.0,0,Phone,Returning,No,0
+62,63800.0,5.0,0,Email,Returning,Yes,0
+45,26309.0,7.0,7,Phone,Loyal,No,1
+34,81390.0,8.0,2,Social Media,Returning,Yes,1
+59,69126.0,7.0,4,Email,Returning,Yes,1
+64,50460.0,7.0,7,Social Media,Returning,Yes,1
+33,60885.0,6.0,3,Social Media,Loyal,No,0
+48,66079.0,4.0,3,Phone,New,No,0
+61,26597.0,10.0,5,Email,New,Yes,1
+27,83879.0,1.0,5,Phone,Returning,Yes,1
+20,61182.0,5.0,0,Email,Returning,Yes,0
+57,38622.0,3.0,7,Email,Returning,No,1
+58,31165.0,6.0,0,Email,New,No,0
+28,70755.0,6.0,2,Phone,Returning,Yes,1
+50,56012.0,5.0,7,Phone,New,No,0
+56,61169.0,4.0,4,Email,New,Yes,1
+69,52507.0,5.0,4,Email,New,Yes,1
+61,32948.0,3.0,6,Email,New,Yes,1
+31,61664.0,8.0,3,Email,Returning,Yes,1
+49,48247.0,1.0,4,Email,Loyal,No,1
+57,51588.0,4.0,4,Email,New,No,0
+33,97163.0,9.0,0,Email,Returning,No,0
+28,68512.0,6.0,2,Email,Returning,Yes,0
+42,69609.0,7.0,6,Social Media,New,Yes,1
+56,103690.0,8.0,2,Phone,Returning,No,0
+46,59307.0,5.0,7,Social Media,New,No,1
+50,54274.0,2.0,7,Email,Loyal,Yes,1
+53,39095.0,8.0,6,Email,Returning,Yes,1
+68,43402.0,5.0,0,Email,New,No,0
+52,15000.0,4.0,6,Email,Loyal,No,1
+26,67018.0,4.0,7,Email,Returning,Yes,1
+40,27929.0,3.0,6,Social Media,New,No,1
+28,69152.0,1.0,5,Email,Returning,Yes,0
+58,51183.0,3.0,4,Email,Returning,No,0
+70,54433.0,11.0,3,Email,Returning,No,1
+59,51195.0,6.0,1,Email,Returning,Yes,1
+32,78335.0,4.0,3,,Loyal,No,1
+55,74979.0,6.0,7,Email,Loyal,Yes,0
+21,51451.0,10.0,0,Email,New,Yes,0
+33,34919.0,2.0,1,Phone,Loyal,No,0
+35,69554.0,5.0,6,Email,New,No,0
+43,33483.0,4.0,6,,Loyal,Yes,0
+36,22458.0,3.0,4,Phone,New,Yes,0
+42,61469.0,7.0,2,Email,New,Yes,0
+20,75151.0,6.0,0,Social Media,Returning,Yes,0
+61,44303.0,8.0,5,Social Media,New,Yes,0
+40,59686.0,4.0,4,Email,Loyal,Yes,0
+61,44102.0,7.0,6,Email,New,No,1
+22,65718.0,4.0,2,Email,Returning,No,0
+64,72806.0,3.0,6,Social Media,Loyal,No,1
+51,47006.0,3.0,7,Email,Returning,Yes,1
+31,32476.0,2.0,1,Phone,Returning,Yes,0
+58,24316.0,2.0,6,Email,Loyal,No,1
+58,69588.0,3.0,4,Social Media,New,No,0
+57,30405.0,4.0,3,Social Media,New,No,0
+64,59068.0,6.0,1,Email,New,Yes,0
+68,66771.0,6.0,1,Email,New,No,0
+28,42475.0,6.0,0,Phone,New,No,0
+34,48842.0,1.0,2,Phone,Returning,Yes,1
+22,70982.0,7.0,4,Email,New,No,1
+23,36644.0,3.0,4,Phone,Returning,Yes,0
+25,34715.0,9.0,7,Phone,Returning,Yes,1
+55,47547.0,5.0,5,Social Media,Returning,No,0
+50,76280.0,5.0,7,Phone,Returning,No,1
+21,82604.0,6.0,6,Phone,New,Yes,1
+41,50123.0,7.0,4,Email,Loyal,Yes,0
+25,38470.0,11.0,6,Email,Returning,Yes,1
+29,72218.0,7.0,6,Phone,Loyal,No,0
+22,20283.0,4.0,6,Phone,Returning,No,0
+46,56705.0,7.0,1,Social Media,Returning,No,0
+24,51166.0,3.0,5,Email,Returning,No,0
+60,76583.0,7.0,1,Email,Returning,Yes,0
+67,78505.0,7.0,2,Email,Returning,No,0
+63,34092.0,3.0,5,Email,Returning,No,0
+62,55186.0,7.0,4,Email,Returning,No,0
+58,41159.0,5.0,6,Email,Loyal,No,1
+66,46427.0,8.0,5,Email,New,No,0
+65,63730.0,3.0,5,Email,Loyal,Yes,1
+31,45637.0,4.0,1,Email,Loyal,Yes,0
+50,55685.0,8.0,0,Social Media,New,Yes,0
+35,70188.0,4.0,1,Social Media,New,Yes,0
+62,80788.0,5.0,2,Email,Returning,Yes,1
+20,57485.0,6.0,6,Social Media,New,No,1
+41,54238.0,5.0,0,Email,New,Yes,1
+39,30961.0,3.0,4,Social Media,Returning,No,0
+63,82130.0,2.0,6,Phone,Returning,Yes,1
+35,61418.0,7.0,2,Email,New,Yes,0
+65,54588.0,7.0,2,Email,Loyal,Yes,0
+45,53616.0,4.0,1,Social Media,New,No,0
+55,58852.0,9.0,3,Social Media,New,No,0
+47,66664.0,3.0,4,Email,New,Yes,1
+41,69015.0,8.0,4,Phone,Loyal,Yes,1
+35,82605.0,7.0,6,Phone,Loyal,Yes,1
+34,56611.0,8.0,0,Social Media,New,No,0
+52,85330.0,8.0,2,Email,Returning,No,0
+36,72097.0,8.0,2,Email,New,Yes,1
+64,50858.0,5.0,3,Email,New,Yes,0
+26,20320.0,4.0,5,Phone,New,Yes,0
+30,53626.0,4.0,0,Email,Loyal,No,1
+22,81611.0,5.0,2,Social Media,Returning,No,1
+64,37270.0,2.0,0,Social Media,Returning,No,0
+41,53567.0,3.0,4,Email,New,Yes,1
+21,55139.0,5.0,7,Social Media,Loyal,Yes,1
+22,69900.0,6.0,7,Phone,Loyal,No,1
+66,44632.0,5.0,0,Phone,New,No,0
+64,35482.0,8.0,0,Email,Returning,No,0
+34,62830.0,6.0,4,Email,Returning,No,1
+53,37876.0,4.0,2,Social Media,Loyal,No,0
+32,17125.0,13.0,1,Phone,Returning,No,0
+63,86967.0,3.0,5,Phone,New,Yes,0
+56,69614.0,4.0,2,Email,Returning,No,0
+42,87784.0,2.0,4,Email,Returning,No,0
+67,68606.0,1.0,0,Email,Returning,No,0
+31,64927.0,2.0,7,Phone,New,No,1
+70,59021.0,7.0,0,Social Media,Loyal,Yes,0
+34,48465.0,10.0,0,Email,Loyal,No,0
+65,61730.0,4.0,3,Email,Returning,No,0
+63,41489.0,5.0,7,Email,Returning,No,1
+48,31685.0,5.0,5,Email,Returning,No,1
+26,45688.0,2.0,3,Email,Returning,No,0
+58,76538.0,6.0,2,Email,New,Yes,0
+55,28584.0,8.0,1,Social Media,Returning,No,0
+64,28886.0,5.0,5,Email,Returning,No,1
+31,63235.0,4.0,4,Social Media,Loyal,No,0
+32,44114.0,5.0,4,Social Media,New,No,1
+38,61224.0,3.0,3,Email,New,No,0
+38,70807.0,6.0,2,Phone,Returning,Yes,1
+20,60769.0,8.0,1,Email,Loyal,No,0
+27,39987.0,5.0,2,Email,Returning,No,1
+44,76376.0,7.0,1,Email,New,Yes,0
+69,66100.0,4.0,3,Email,Returning,No,1
+26,52510.0,6.0,2,Phone,New,No,0
+32,51590.0,6.0,6,Phone,Returning,No,1
+63,59106.0,3.0,4,Phone,Returning,No,1
+22,46072.0,6.0,2,Phone,Returning,Yes,0
+24,21007.0,6.0,0,Social Media,Returning,No,0
+65,66253.0,6.0,0,Social Media,New,No,0
+32,65124.0,2.0,0,Social Media,Returning,No,0
+35,15000.0,4.0,2,Phone,Loyal,Yes,0
+20,61703.0,5.0,2,Email,Returning,Yes,0
+40,85373.0,6.0,0,Phone,Loyal,No,0
+70,30575.0,10.0,5,Email,Returning,Yes,0
+70,50607.0,2.0,4,Email,Returning,No,1
+52,48542.0,4.0,7,Social Media,New,Yes,0
+54,83548.0,9.0,7,Social Media,Loyal,No,1
+52,73298.0,7.0,0,Social Media,New,No,0
+55,35310.0,2.0,5,Email,New,No,0
+46,58500.0,3.0,7,Email,New,No,1
+30,95751.0,5.0,6,Email,Returning,No,0
+64,40131.0,4.0,5,Social Media,Returning,No,0
+64,51788.0,6.0,1,Phone,Returning,No,1
+27,61757.0,1.0,7,Social Media,New,No,0
+24,40409.0,7.0,6,Social Media,Returning,No,0
+60,85501.0,1.0,4,Email,New,No,0
+22,43019.0,5.0,7,Email,Loyal,No,0
+61,25608.0,2.0,3,Social Media,New,No,0
+70,42025.0,1.0,4,Email,Returning,Yes,0
+21,64407.0,5.0,6,Phone,Returning,No,0
+60,36835.0,4.0,5,Email,Returning,No,1
+26,57742.0,6.0,4,Phone,Returning,Yes,1
+34,62688.0,4.0,6,Social Media,Loyal,Yes,0
+47,29030.0,3.0,7,Email,Returning,No,0
+54,41290.0,5.0,5,Email,Returning,Yes,1
+24,58630.0,,7,Social Media,New,No,1
+25,65346.0,7.0,3,Email,Returning,No,1
+34,41763.0,3.0,4,Phone,Returning,No,0
+54,54884.0,7.0,5,Social Media,Loyal,Yes,1
+40,46605.0,3.0,4,Email,Returning,Yes,0
+34,65829.0,5.0,1,Email,Returning,No,1
+28,61869.0,9.0,3,Email,Loyal,Yes,0
+69,44904.0,2.0,1,Email,New,No,0
+55,61090.0,5.0,5,Email,Returning,No,0
+70,44161.0,3.0,6,,Returning,No,0
+45,60690.0,8.0,5,Email,New,No,1
+61,60955.0,7.0,6,Social Media,New,No,0
+52,97050.0,1.0,5,Email,Returning,Yes,1
+46,45611.0,4.0,3,Email,New,No,0
+44,49316.0,1.0,0,Email,Loyal,No,0
+45,39703.0,3.0,0,Phone,New,No,0
+41,32376.0,4.0,7,Email,New,No,1
+52,43327.0,4.0,6,Email,Returning,Yes,1
+45,64637.0,5.0,2,Social Media,New,No,0
+69,66012.0,5.0,7,Social Media,New,No,1
+65,57618.0,9.0,1,Phone,Returning,No,0
+43,46380.0,6.0,6,Phone,Returning,Yes,0
+40,42626.0,2.0,1,Email,Returning,No,1
+58,34580.0,11.0,5,Email,Returning,Yes,0
+52,41419.0,6.0,0,Email,Returning,No,0
+31,27393.0,11.0,5,Social Media,Loyal,No,0
+62,77799.0,2.0,3,Social Media,Returning,No,1
+54,86906.0,4.0,4,Phone,Loyal,Yes,1
+51,15219.0,4.0,0,Email,New,No,0
+59,57496.0,3.0,2,Phone,Returning,No,0
+31,57181.0,3.0,1,Phone,Returning,Yes,0
+60,55967.0,7.0,4,Email,Returning,No,0
+26,40738.0,5.0,0,Email,New,Yes,0
+60,71428.0,2.0,7,Email,New,No,1
+50,,8.0,1,Email,New,No,0
+49,71648.0,6.0,4,Social Media,New,No,0
+57,37987.0,7.0,7,Email,Returning,Yes,0
+35,25720.0,5.0,3,Phone,Returning,No,0
+59,60263.0,8.0,4,Email,New,No,1
+21,33704.0,5.0,7,Email,Returning,No,1
+55,72037.0,7.0,0,Phone,Returning,No,0
+60,15000.0,1.0,4,Phone,New,Yes,1
+20,43098.0,6.0,4,Social Media,New,Yes,1
+55,40297.0,4.0,5,Phone,Returning,No,1
+59,45685.0,8.0,4,Social Media,Returning,No,1
+46,56961.0,6.0,3,Email,Loyal,Yes,0
+50,59528.0,6.0,4,Phone,New,No,0
+23,64155.0,5.0,2,Email,Returning,Yes,0
+70,66345.0,1.0,2,Phone,Returning,Yes,1
+69,48741.0,3.0,7,Phone,Loyal,No,1
+58,92065.0,6.0,5,Email,Returning,Yes,1
+20,78355.0,7.0,5,Phone,New,Yes,0
+41,46072.0,3.0,1,Phone,Loyal,No,1
+61,49399.0,5.0,3,Email,Returning,Yes,0
+54,45672.0,7.0,1,Phone,Loyal,Yes,0
+66,58903.0,2.0,7,Social Media,New,No,1
+51,33533.0,5.0,7,Email,Returning,Yes,1
+56,36999.0,11.0,2,Phone,Returning,No,1
+37,15000.0,6.0,3,Social Media,New,No,0
+61,44425.0,6.0,5,Email,Returning,No,0
+47,72230.0,3.0,1,Email,New,No,1
+60,49110.0,9.0,4,Phone,New,Yes,0
+30,50173.0,6.0,1,Phone,New,No,1
+33,57285.0,10.0,4,Social Media,Loyal,No,0
+24,32957.0,4.0,5,Phone,Loyal,Yes,1
+54,52480.0,2.0,5,Phone,Returning,Yes,0
+57,68916.0,5.0,0,Email,Returning,No,0
+34,57825.0,2.0,2,Email,New,No,0
+39,70585.0,5.0,2,Phone,Returning,No,0
+49,76019.0,4.0,5,Email,Loyal,Yes,0
+58,64589.0,5.0,2,Social Media,Loyal,Yes,0
+35,38446.0,4.0,3,Email,Returning,No,1
+44,45461.0,6.0,1,Email,New,No,1
+29,88698.0,6.0,2,,Loyal,No,0
+61,57969.0,7.0,3,Email,Loyal,No,0
+64,55438.0,7.0,1,Email,Loyal,No,0
+57,35661.0,3.0,0,Social Media,Returning,Yes,1
+61,50262.0,6.0,1,Social Media,New,No,0
+58,65611.0,6.0,3,Email,Loyal,No,1
+62,52282.0,3.0,1,Email,Returning,Yes,1
+41,42132.0,4.0,0,Phone,New,No,0
+30,46540.0,9.0,6,Email,New,No,1
+69,74645.0,5.0,7,Email,Returning,No,1
+20,64688.0,3.0,4,Email,Loyal,Yes,0
+40,62147.0,5.0,4,Social Media,Loyal,No,1
+57,60377.0,8.0,1,Email,Loyal,No,0
+60,29522.0,8.0,0,Social Media,Returning,Yes,0
+54,57175.0,7.0,0,Email,Loyal,No,1
+44,72292.0,9.0,1,Phone,New,No,0
+67,47042.0,8.0,0,Phone,New,Yes,0
+31,70571.0,3.0,5,Email,New,Yes,1
+27,62359.0,10.0,6,Phone,Loyal,No,1
+52,67726.0,4.0,5,Email,Loyal,No,1
+36,52968.0,5.0,2,Social Media,Loyal,No,0
+43,68845.0,5.0,2,Phone,Loyal,Yes,1
+43,24171.0,5.0,2,Email,Returning,Yes,1
+33,52630.0,2.0,1,Phone,Loyal,No,0
+70,65547.0,5.0,3,Social Media,New,Yes,0
+39,57630.0,5.0,4,Email,Loyal,No,0
+54,72817.0,5.0,1,Email,Loyal,Yes,0
+28,49015.0,4.0,2,Social Media,Returning,No,1
+70,41598.0,5.0,3,Email,New,No,0
+70,20858.0,8.0,0,Phone,New,No,1
+23,46814.0,2.0,4,Email,Loyal,Yes,0
+52,61821.0,5.0,2,Phone,Returning,No,1
+50,66459.0,9.0,5,Email,Returning,Yes,0
+28,25415.0,4.0,6,Email,Loyal,Yes,1
+59,74331.0,6.0,2,Social Media,Returning,No,1
+58,33486.0,2.0,2,Phone,New,No,0
+63,49698.0,3.0,4,Email,Loyal,No,1
+50,41192.0,6.0,0,Phone,Returning,Yes,0
+56,59928.0,5.0,1,Email,Returning,No,1
+56,53787.0,6.0,0,Email,Returning,Yes,0
+59,64881.0,6.0,2,Phone,Returning,No,1
+49,87032.0,3.0,4,Social Media,New,Yes,0
+57,59559.0,6.0,1,Email,New,No,1
+23,41043.0,3.0,4,Social Media,Loyal,No,1
+51,60760.0,5.0,5,Phone,Returning,Yes,1
+30,88958.0,6.0,5,Email,Loyal,No,1
+40,64470.0,4.0,4,,Returning,No,0
+59,69968.0,4.0,4,Email,New,No,0
+25,21722.0,2.0,3,Social Media,Returning,No,0
+58,59351.0,3.0,3,Phone,Returning,Yes,0
+33,46908.0,6.0,6,Email,Returning,Yes,1
+58,39078.0,2.0,3,Email,Returning,Yes,1
+59,51576.0,4.0,2,Email,Returning,No,0
+20,54064.0,2.0,7,Email,Loyal,Yes,0
+31,40137.0,5.0,7,Social Media,New,No,1
+61,55581.0,4.0,6,Social Media,Loyal,No,1
+37,48704.0,4.0,6,Social Media,Returning,No,0
+42,65346.0,6.0,3,Phone,Returning,Yes,0
+20,56324.0,6.0,7,Email,New,No,1
+55,59143.0,8.0,5,Phone,New,Yes,1
+24,70608.0,10.0,7,Email,Returning,No,1
+33,62544.0,10.0,0,Email,Returning,Yes,1
+44,51884.0,3.0,0,Email,Loyal,Yes,1
+59,15000.0,8.0,0,Social Media,Returning,No,0
+45,61761.0,5.0,7,Phone,Returning,Yes,0
+70,34673.0,2.0,2,Email,Returning,Yes,0
+46,50361.0,7.0,0,Social Media,Loyal,Yes,1
+32,59050.0,5.0,6,Social Media,Loyal,Yes,1
+29,77328.0,5.0,6,Phone,New,No,0
+59,87004.0,5.0,7,Email,Returning,Yes,1
+43,34497.0,6.0,4,Email,Loyal,Yes,0
+50,26999.0,4.0,5,Email,New,No,1
+38,58189.0,6.0,4,Phone,New,Yes,1
+33,56606.0,1.0,5,Phone,Loyal,Yes,1
+50,29164.0,5.0,4,Email,Returning,Yes,0
+35,51685.0,5.0,0,Email,Loyal,No,1
+70,63353.0,3.0,1,Phone,Returning,No,0
+57,28627.0,6.0,7,Social Media,Returning,No,1
+61,33103.0,6.0,0,Email,Returning,No,0
+34,39761.0,7.0,0,Phone,Returning,No,1
+21,47967.0,7.0,6,Social Media,Loyal,No,0
+22,65185.0,5.0,7,Phone,Returning,No,1
+63,45797.0,9.0,3,Email,Loyal,No,1
+64,53051.0,5.0,1,Phone,New,No,0
+54,94677.0,5.0,4,Social Media,Loyal,Yes,1
+50,33830.0,7.0,0,Social Media,Returning,No,0
+30,39593.0,2.0,2,Email,New,No,0
+58,64884.0,3.0,4,Email,Returning,Yes,1
+46,70773.0,2.0,7,Email,New,Yes,1
+50,59881.0,6.0,0,Email,New,Yes,0
+21,86370.0,3.0,4,Phone,Loyal,Yes,1
+46,58032.0,14.0,0,Email,Loyal,No,1
+55,15000.0,3.0,3,Phone,New,Yes,0
+59,53843.0,3.0,5,Phone,New,No,1
+27,41151.0,8.0,0,Phone,New,Yes,0
+21,78292.0,7.0,5,Email,Loyal,No,0
+63,70328.0,2.0,7,Email,Returning,Yes,1
+35,21796.0,2.0,2,Email,Returning,Yes,1
+44,77656.0,3.0,6,Social Media,Returning,No,1
+52,69848.0,5.0,4,Email,Loyal,Yes,1
+45,45835.0,5.0,7,Email,New,Yes,1
+68,50510.0,4.0,4,Email,New,No,0
+62,78451.0,7.0,6,Phone,Returning,No,1
+40,15000.0,3.0,1,Phone,Loyal,No,0
+29,60463.0,,2,Social Media,Returning,No,0
+69,72775.0,6.0,3,Email,Loyal,No,1
+56,50314.0,10.0,7,Email,Loyal,No,1
+58,64310.0,5.0,5,Social Media,New,No,0
+43,53960.0,3.0,1,Email,Returning,No,0
+44,37103.0,5.0,7,Email,Loyal,No,1
+29,36628.0,4.0,4,Social Media,New,No,1
+41,65527.0,5.0,3,Phone,Returning,Yes,1
+47,39922.0,2.0,3,Email,New,Yes,1
+26,23033.0,4.0,5,Social Media,Loyal,No,0
+52,54326.0,3.0,7,Email,New,No,0
+51,42251.0,2.0,4,Email,Returning,No,1
+62,29217.0,5.0,6,Email,Returning,Yes,1
+22,53363.0,2.0,5,Email,Returning,No,1
+31,66578.0,2.0,0,Email,New,No,1
+41,52383.0,5.0,6,Social Media,New,Yes,1
+64,31741.0,2.0,4,Social Media,Loyal,No,0
+32,61154.0,6.0,4,Phone,Loyal,Yes,0
+69,71668.0,7.0,4,Social Media,Returning,No,1
+68,94048.0,7.0,0,Email,New,Yes,0
+24,79395.0,9.0,7,Email,Returning,No,1
+38,32898.0,6.0,7,Email,Returning,Yes,1
+33,68304.0,1.0,7,Phone,Returning,Yes,1
+44,56874.0,2.0,4,Email,New,Yes,0
+67,30110.0,12.0,1,Email,New,Yes,0
+39,57392.0,4.0,4,Social Media,New,No,1
+53,88455.0,8.0,2,Email,Returning,Yes,1
+26,74721.0,5.0,4,Phone,New,Yes,1
+49,32744.0,6.0,6,Email,Returning,No,0
+37,52261.0,5.0,1,Phone,Returning,Yes,0
+66,61342.0,,3,Phone,Returning,No,0
+59,19132.0,6.0,3,Email,Returning,Yes,0
+30,19787.0,9.0,7,Email,Returning,No,0
+51,54938.0,7.0,4,Phone,New,No,1
+37,55186.0,7.0,2,Phone,New,Yes,0
+42,17062.0,3.0,3,Email,Returning,No,0
+43,59371.0,2.0,2,Email,Returning,Yes,0
+61,72652.0,5.0,1,Email,Returning,Yes,0
+34,47852.0,8.0,5,Email,Returning,No,0
+20,53136.0,6.0,6,Social Media,New,No,1
+29,62857.0,11.0,1,Email,New,No,0
+62,60342.0,5.0,3,Email,Returning,Yes,1
+35,20296.0,2.0,6,Phone,Returning,No,0
+23,34803.0,6.0,5,Social Media,Returning,Yes,1
+40,44479.0,6.0,0,Email,New,No,0
+64,35644.0,2.0,0,Phone,Loyal,Yes,0
+64,79872.0,6.0,0,Phone,Returning,No,0
+68,64055.0,5.0,4,Email,Returning,No,0
+54,30915.0,6.0,7,Email,Returning,No,1
+61,47928.0,8.0,0,Social Media,Returning,No,0
+59,73477.0,5.0,5,Email,Loyal,No,0
+20,39721.0,5.0,5,Email,New,No,0
+41,68180.0,3.0,7,Phone,New,No,0
+46,78280.0,5.0,4,Email,New,No,0
+43,75107.0,1.0,7,Email,Loyal,Yes,0
+62,55428.0,8.0,3,Email,Loyal,Yes,1
+70,,8.0,2,Email,Returning,No,0
+47,42077.0,8.0,7,Phone,Returning,Yes,1
+24,99232.0,3.0,4,Email,New,No,1
+38,56576.0,11.0,2,Email,Loyal,Yes,1
+30,73789.0,4.0,5,Phone,New,No,1
+44,45122.0,8.0,3,Phone,New,Yes,0
+31,61489.0,2.0,5,Phone,Loyal,No,0
+24,62326.0,10.0,5,Email,New,No,0
+28,34352.0,9.0,0,Email,Loyal,Yes,0
+45,33790.0,7.0,4,Social Media,Loyal,No,0
+27,48114.0,6.0,6,Email,Loyal,No,1
+21,73001.0,4.0,5,Email,Returning,No,1
+34,17203.0,8.0,5,Phone,Returning,No,0
+52,45106.0,5.0,7,Social Media,Returning,No,0
+52,,3.0,2,Social Media,Loyal,Yes,0
+39,28590.0,3.0,5,Email,Returning,No,0
+53,75824.0,5.0,0,Social Media,Loyal,Yes,1
+29,30572.0,3.0,1,Email,Loyal,No,1
+56,34586.0,9.0,5,Social Media,Returning,No,1
+20,49203.0,6.0,1,Email,Loyal,No,0
+26,87596.0,4.0,6,Social Media,New,No,0
+67,39840.0,5.0,6,Social Media,Loyal,Yes,1
+43,19074.0,2.0,7,Social Media,Loyal,Yes,1
+48,25363.0,4.0,0,Phone,New,Yes,1
+40,69707.0,5.0,2,Email,Returning,Yes,0
+52,26260.0,6.0,4,Email,Returning,Yes,0
+58,74571.0,4.0,0,Email,Loyal,No,0
+59,53326.0,3.0,7,Phone,New,No,1
+32,51387.0,6.0,7,Email,Returning,No,1
+51,57649.0,3.0,6,Email,Returning,No,0
+60,36783.0,2.0,2,Email,Returning,Yes,1
+41,54620.0,6.0,0,Social Media,Loyal,No,1
+39,29332.0,3.0,6,Email,Returning,Yes,1
+52,77629.0,7.0,5,Phone,Returning,No,0
+49,32481.0,3.0,7,Email,Loyal,No,0
+32,60339.0,7.0,3,Email,New,Yes,0
+68,32340.0,2.0,1,Phone,New,No,0
+48,41869.0,2.0,7,Email,New,No,1
+48,44897.0,1.0,0,Phone,Loyal,Yes,0
+30,108646.0,3.0,4,Email,Loyal,Yes,1
+54,51726.0,7.0,3,Social Media,Returning,Yes,1
+66,36391.0,3.0,4,Email,New,No,0
+57,43553.0,5.0,3,Email,Returning,No,0
+45,23411.0,7.0,0,Social Media,Returning,No,0
+52,48907.0,5.0,4,Social Media,Returning,Yes,0
+31,87171.0,4.0,1,Email,New,Yes,0
+23,58385.0,2.0,0,Email,New,No,1
+52,69165.0,3.0,3,Email,Loyal,Yes,1
+29,34711.0,4.0,2,Phone,Returning,No,1
+24,48136.0,1.0,5,Email,New,Yes,1
+59,55874.0,4.0,2,Email,Loyal,Yes,0
+42,38219.0,6.0,4,Phone,Returning,No,1
+63,59600.0,,3,Email,Returning,Yes,0
+64,63693.0,3.0,6,Social Media,New,No,0
+26,62314.0,1.0,0,Email,Loyal,No,0
+59,49129.0,7.0,0,Social Media,New,No,0
+37,72727.0,9.0,6,Phone,Loyal,No,0
+55,,7.0,2,Social Media,Returning,No,1
+22,45372.0,6.0,5,Social Media,New,No,0
+44,,3.0,4,Email,New,No,0
+52,30968.0,7.0,6,Email,Loyal,No,0
+42,19644.0,8.0,5,Email,New,Yes,0
+48,35511.0,4.0,1,Phone,New,No,0
+20,59358.0,3.0,4,Email,Returning,Yes,1
+20,76388.0,7.0,2,Phone,New,No,1
+50,39450.0,9.0,3,Social Media,Returning,Yes,1
+41,86482.0,3.0,4,Email,Returning,No,1
+49,52517.0,3.0,0,Phone,New,No,0
+38,49805.0,3.0,0,Social Media,Returning,Yes,1
+20,35851.0,8.0,5,Social Media,New,No,0
+55,89076.0,4.0,0,Email,Loyal,No,0
+26,49145.0,7.0,7,Email,New,No,1
+60,26692.0,4.0,5,Phone,Returning,No,0
+20,98696.0,2.0,6,Email,Returning,Yes,1
+67,59480.0,5.0,3,Phone,Loyal,No,0
+32,67178.0,2.0,5,Social Media,New,No,0
+65,83950.0,6.0,1,Email,New,No,0
+20,63675.0,7.0,5,Email,Returning,No,1
+42,70523.0,8.0,2,Email,Returning,Yes,1
+41,53032.0,4.0,6,Social Media,Loyal,No,0
+28,65941.0,7.0,2,Email,New,Yes,0
+44,51351.0,2.0,6,Email,Loyal,Yes,0
+30,51616.0,4.0,7,Phone,New,No,1
+42,54275.0,9.0,0,Email,Returning,No,0
+39,44461.0,6.0,0,Email,Returning,No,0
+30,61583.0,3.0,2,Phone,New,No,0
+60,61535.0,9.0,4,Phone,Loyal,Yes,1
+46,67559.0,5.0,6,Email,Returning,No,0
+62,64153.0,3.0,3,Email,New,No,1
+61,90001.0,3.0,6,Phone,New,No,1
+33,72000.0,8.0,5,Email,Loyal,Yes,1
+34,48062.0,7.0,5,Social Media,Loyal,Yes,1
+68,60608.0,,7,Email,New,Yes,1
+35,78841.0,5.0,2,Email,New,No,0
+24,33951.0,6.0,5,Phone,Returning,No,1
+47,90271.0,6.0,6,Phone,Returning,No,1
+69,37282.0,7.0,7,Email,New,Yes,1
+31,69105.0,5.0,1,Phone,Returning,No,0
+52,52125.0,10.0,6,Social Media,Returning,No,0
+37,51032.0,4.0,1,,New,No,0
+39,27245.0,5.0,7,Email,Returning,Yes,0
+43,,7.0,4,Email,New,No,1
+27,27521.0,2.0,7,Email,New,No,0
+39,24587.0,6.0,4,Email,Loyal,No,0
+33,74034.0,2.0,0,Social Media,New,No,0
+61,86003.0,5.0,2,Social Media,New,Yes,0
+31,39322.0,4.0,4,Social Media,Loyal,Yes,0
+63,71059.0,6.0,4,Email,Loyal,Yes,0
+20,67134.0,4.0,4,Email,Loyal,Yes,1
+40,50261.0,5.0,5,Email,New,Yes,1
+33,77381.0,7.0,4,Email,Returning,No,0
+42,48891.0,3.0,1,Phone,Returning,Yes,0
+59,61833.0,4.0,0,Email,Loyal,No,0
+68,28178.0,6.0,2,Email,New,Yes,1
+57,28990.0,3.0,1,Social Media,Returning,Yes,0
+45,74212.0,12.0,5,Social Media,New,Yes,0
+46,62473.0,4.0,7,Social Media,Returning,Yes,0
+70,49293.0,4.0,7,Email,New,No,0
+70,88249.0,4.0,4,Social Media,Returning,No,1
+58,88049.0,8.0,7,Email,Returning,No,0
+28,60344.0,4.0,5,Email,Loyal,No,1
+33,24343.0,4.0,1,Email,Loyal,Yes,0
+33,49880.0,7.0,4,Phone,Returning,No,0
+31,36181.0,4.0,4,Email,New,Yes,1
+69,53701.0,3.0,4,Social Media,Loyal,Yes,1
+28,34210.0,8.0,6,Email,New,Yes,0
+63,29272.0,5.0,7,Social Media,New,No,0
+61,15000.0,3.0,1,Email,Returning,No,0
+46,55178.0,5.0,0,Phone,Returning,Yes,1
+35,15000.0,3.0,5,Social Media,New,Yes,0
+33,45915.0,5.0,0,Phone,New,No,0
+54,65194.0,8.0,3,Social Media,New,No,0
+54,38280.0,2.0,7,Phone,Returning,No,1
+47,31388.0,4.0,5,Email,Returning,No,0
+48,50711.0,2.0,7,Phone,Returning,Yes,1
+62,36256.0,5.0,0,Phone,Returning,No,1
+58,55528.0,3.0,5,Email,Loyal,Yes,1
+58,32376.0,3.0,2,Email,Returning,No,0
+34,50015.0,4.0,0,Email,Returning,Yes,1
+23,45418.0,7.0,2,Email,Returning,No,1
+43,51781.0,6.0,7,Social Media,Returning,No,0
+37,83068.0,1.0,3,Social Media,Loyal,Yes,1
+37,55796.0,13.0,7,Phone,New,No,0
+46,61584.0,2.0,0,Email,Loyal,Yes,1
+67,40129.0,4.0,5,Email,Returning,No,1
+60,56242.0,3.0,3,Email,Loyal,No,1
+54,46779.0,4.0,2,Email,Returning,Yes,1
+56,52563.0,1.0,4,Social Media,Returning,Yes,1
+41,64330.0,9.0,4,Phone,New,No,1
+48,42496.0,4.0,0,Email,Returning,No,0
+42,44437.0,5.0,5,Email,Returning,No,1
+61,42758.0,2.0,2,Social Media,Loyal,Yes,1
+70,42391.0,3.0,6,Email,Loyal,Yes,1
+42,55291.0,8.0,1,Email,Returning,No,0
+56,45084.0,4.0,2,Email,Loyal,No,0
+22,80461.0,6.0,7,Email,Loyal,Yes,1
+40,102904.0,6.0,1,Phone,Loyal,No,0
+64,41209.0,8.0,1,Phone,Returning,No,0
+55,57586.0,2.0,4,Phone,New,Yes,1
+46,71722.0,3.0,5,Email,Loyal,No,0
+30,46951.0,0.0,4,Social Media,Returning,No,0
+61,33107.0,3.0,3,Phone,Returning,Yes,0
+69,85025.0,3.0,0,Social Media,Returning,Yes,0
+39,65037.0,5.0,2,Email,New,No,1
+61,58055.0,7.0,0,Social Media,New,No,0
+50,79560.0,6.0,6,Phone,New,Yes,1
+40,66634.0,6.0,2,Phone,Returning,No,0
+36,51089.0,9.0,5,Email,Returning,No,1
+45,33444.0,2.0,2,Email,Returning,No,0
+40,42627.0,2.0,4,Social Media,New,No,0
+51,74892.0,4.0,0,Email,New,Yes,0
+27,64960.0,5.0,0,Phone,Returning,No,0
+44,48453.0,5.0,2,Phone,New,Yes,0
+57,85565.0,2.0,2,Social Media,Loyal,Yes,1
+63,49013.0,4.0,2,Email,Returning,Yes,1
+34,70763.0,9.0,2,Social Media,Returning,No,1
+50,56181.0,5.0,5,Email,Returning,Yes,0
+35,88726.0,8.0,3,Social Media,Returning,Yes,0
+60,66308.0,2.0,1,Email,New,Yes,0
+38,52877.0,7.0,7,Email,Returning,No,0
+54,48603.0,4.0,5,Email,New,Yes,1
+42,51708.0,10.0,3,Social Media,Returning,Yes,0
+33,38217.0,7.0,4,Phone,Returning,No,1
+49,26033.0,11.0,2,Email,Returning,No,0
+51,57866.0,2.0,3,Email,Returning,No,0
+54,41863.0,3.0,0,Phone,Loyal,No,0
+60,41813.0,2.0,6,Email,Returning,Yes,1
+54,50312.0,7.0,3,Email,New,Yes,0
+63,52992.0,8.0,5,Phone,Returning,Yes,1
+41,52140.0,5.0,0,Email,Returning,No,0
+45,85028.0,3.0,0,Email,Returning,No,1
+44,64585.0,4.0,2,Email,Returning,No,0
+49,92048.0,7.0,0,Phone,Returning,No,1
+27,43659.0,2.0,7,Phone,Returning,No,0
+63,66891.0,6.0,0,Email,Returning,No,0
+46,44715.0,3.0,4,Email,Loyal,Yes,1
+48,41338.0,2.0,2,Email,Returning,No,1
+64,92765.0,9.0,1,Email,Returning,Yes,0
+43,37405.0,6.0,1,Email,New,Yes,0
+43,15000.0,4.0,2,Email,New,Yes,0
+48,38549.0,5.0,0,Phone,New,No,0
+67,15000.0,3.0,4,Email,New,No,1
+32,33925.0,9.0,1,Social Media,New,No,0
+27,35685.0,0.0,0,Social Media,Returning,No,0
+25,52670.0,5.0,0,Email,New,Yes,0
+57,15000.0,3.0,7,Phone,New,Yes,0
+20,74723.0,5.0,1,Phone,Returning,Yes,0
+56,16360.0,4.0,4,Email,Loyal,Yes,1
+65,49573.0,10.0,3,Email,New,No,0
+54,45841.0,2.0,3,Social Media,Loyal,Yes,0
+28,67682.0,4.0,6,Email,Loyal,No,1
+53,58679.0,3.0,5,Phone,Loyal,No,0
+42,74551.0,5.0,4,Phone,Returning,Yes,0
+21,45132.0,5.0,1,Email,Loyal,No,0
+30,43170.0,8.0,6,Phone,Returning,No,1
+57,59843.0,6.0,0,Social Media,Returning,No,1
+48,71555.0,5.0,4,Email,New,Yes,0
+45,67676.0,8.0,4,Email,New,No,1
+59,58114.0,5.0,7,Email,Loyal,No,0
+46,56421.0,5.0,1,Social Media,Returning,No,0
+69,51311.0,6.0,2,Phone,New,Yes,0
+22,59789.0,9.0,0,Phone,New,No,0
+34,90664.0,7.0,1,Social Media,Returning,Yes,0
+29,47391.0,4.0,7,Social Media,Loyal,No,1
+41,45075.0,6.0,0,Email,Loyal,Yes,0
+66,43620.0,8.0,6,Social Media,New,No,0
+40,59398.0,5.0,7,Email,New,Yes,0
+36,15000.0,5.0,0,Email,New,No,0
+24,49434.0,3.0,2,Email,Returning,No,0
+40,68732.0,8.0,7,Email,Returning,Yes,1
+31,42002.0,6.0,5,Social Media,Returning,Yes,0
+29,55547.0,3.0,0,Email,Returning,No,0
+26,92077.0,2.0,6,Phone,New,No,1
+52,58300.0,5.0,6,Email,New,No,0
+56,15000.0,9.0,2,Email,New,Yes,1
+57,25212.0,9.0,3,Social Media,Returning,Yes,0
+22,47231.0,3.0,2,Social Media,Returning,No,1
+66,36727.0,5.0,4,Email,Loyal,No,1
+45,53964.0,6.0,6,Email,New,Yes,1
+48,46403.0,5.0,5,Email,Loyal,Yes,1
+64,74155.0,6.0,7,Social Media,New,No,1
+34,31265.0,8.0,0,Email,New,No,0
+45,48058.0,4.0,7,Email,New,No,1
+23,56128.0,3.0,7,Phone,New,No,0
+45,58482.0,5.0,3,Social Media,New,No,0
+33,54789.0,4.0,1,Email,New,Yes,0
+29,15000.0,3.0,1,Social Media,Returning,No,0
+51,53583.0,9.0,7,Email,Loyal,No,1
+26,49136.0,9.0,0,Phone,Returning,Yes,1
+69,68418.0,8.0,0,Email,Loyal,Yes,0
+31,65736.0,8.0,0,Social Media,Returning,Yes,0
+24,56576.0,9.0,1,Phone,Loyal,Yes,1
+42,57950.0,5.0,6,Social Media,New,Yes,1
+39,77695.0,3.0,0,Phone,Loyal,Yes,0
+53,73856.0,6.0,7,Social Media,Returning,No,1
+54,57231.0,4.0,3,Phone,Returning,Yes,1
+50,92763.0,0.0,4,Phone,Returning,No,1
+49,40064.0,1.0,4,Email,New,No,0
+59,29477.0,3.0,6,Social Media,New,Yes,0
+53,51794.0,6.0,5,Email,Returning,No,1
+27,44898.0,5.0,0,Phone,Loyal,No,0
+43,15000.0,2.0,6,Phone,Loyal,No,0
+55,39605.0,4.0,0,Social Media,New,No,0
+33,58528.0,5.0,4,Phone,New,No,0
+64,50897.0,5.0,6,Phone,Returning,No,1
+44,37247.0,4.0,4,Phone,Returning,No,0
+36,52804.0,7.0,3,Phone,New,Yes,0
+39,54338.0,6.0,2,Email,Returning,No,0
+51,65586.0,4.0,6,Social Media,Returning,No,0
+56,39811.0,3.0,5,Social Media,New,No,0
+33,68603.0,5.0,6,Phone,New,No,1
+28,31278.0,0.0,7,Email,New,Yes,1
+24,42436.0,4.0,4,Email,Returning,No,0
+45,84281.0,6.0,2,Social Media,New,No,0
+67,32546.0,4.0,4,Social Media,Returning,No,0
+68,39483.0,8.0,2,Email,Loyal,No,1
+48,28191.0,6.0,1,Social Media,New,No,0
+47,36282.0,5.0,2,Email,New,Yes,0
+45,54629.0,2.0,3,Social Media,New,No,0
+32,65424.0,4.0,1,Social Media,Loyal,No,0
+41,51646.0,4.0,2,Phone,Returning,Yes,1
+67,45831.0,2.0,4,Social Media,Loyal,Yes,0
+51,28387.0,0.0,1,Phone,Loyal,No,0
+32,38185.0,6.0,0,Email,Loyal,No,1
+24,22625.0,5.0,6,Social Media,Loyal,Yes,1
+58,65995.0,5.0,6,Email,New,No,1
+66,67315.0,6.0,2,Email,Returning,Yes,1
+25,51231.0,7.0,1,Email,Loyal,No,0
+39,60388.0,4.0,3,Phone,Returning,Yes,0
+63,68648.0,5.0,1,Phone,Loyal,Yes,0
+32,53923.0,3.0,7,Social Media,Loyal,Yes,1
+29,78479.0,4.0,0,Social Media,Returning,No,0
+40,32548.0,4.0,4,Social Media,Returning,Yes,1
+40,45375.0,2.0,3,Phone,Returning,No,0
+44,43113.0,6.0,3,Social Media,New,No,1
+69,64298.0,2.0,6,Email,New,No,1
+69,24751.0,3.0,2,Phone,Returning,No,0
+49,79512.0,3.0,7,Email,Loyal,No,1
+23,62674.0,3.0,7,Email,Loyal,Yes,1
+33,85256.0,8.0,3,Email,New,Yes,0
+29,51229.0,3.0,3,Email,Loyal,No,0
+20,41544.0,3.0,1,Social Media,New,No,0
+39,64485.0,7.0,6,Email,Returning,No,1
+20,71581.0,10.0,5,Social Media,Loyal,Yes,1
+49,38426.0,6.0,3,Email,Loyal,Yes,0
+34,15000.0,7.0,5,Phone,Returning,No,0
+56,17301.0,7.0,2,Email,Returning,No,0
+46,56966.0,4.0,5,Social Media,Returning,No,0
+68,81264.0,5.0,6,Email,Returning,No,0
+44,27284.0,2.0,3,Phone,New,No,0
+27,46825.0,6.0,5,Social Media,New,No,0
+67,45379.0,6.0,4,Social Media,Loyal,No,0
+35,88490.0,5.0,0,Social Media,New,No,0
+58,94915.0,6.0,0,Email,Returning,Yes,0
+59,60065.0,3.0,2,Email,Returning,Yes,1
+67,69062.0,6.0,2,Email,New,No,0
+52,68534.0,8.0,1,Email,New,No,1
+46,27674.0,7.0,7,Email,New,Yes,0
+39,65272.0,4.0,4,Social Media,New,No,1
+42,32627.0,11.0,0,Social Media,Returning,No,0
+59,48741.0,3.0,7,Phone,Returning,Yes,1
+48,73655.0,6.0,2,Social Media,Returning,No,1
+57,17578.0,7.0,6,Email,Returning,No,1
+46,71322.0,4.0,1,Email,New,No,0
+44,34073.0,4.0,6,Social Media,Returning,No,1
+41,44790.0,6.0,6,Email,New,No,1
+35,40370.0,4.0,3,Email,Returning,No,1

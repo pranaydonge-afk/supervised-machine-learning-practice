@@ -1,0 +1,1506 @@
+Applicant_Income_INR,Credit_Score,Loan_Amount_INR,Employment_Type,Education,Property_Area,Existing_Loans,Loan_Approved
+60936.0,743.0,90497.0,Self-employed,Graduate,Urban,2,0
+84947.0,716.0,186185.0,Salaried,Graduate,Urban,2,0
+77971.0,515.0,270540.0,Salaried,Not Graduate,Rural,3,0
+58871.0,732.0,259283.0,Salaried,Not Graduate,Urban,4,0
+85104.0,672.0,314826.0,Salaried,Graduate,Rural,0,0
+68357.0,655.0,326877.0,Salaried,Graduate,Urban,2,0
+51249.0,672.0,20000.0,Salaried,Graduate,Urban,0,1
+48007.0,559.0,78542.0,Self-employed,Graduate,Urban,3,0
+74846.0,694.0,26304.0,Salaried,Graduate,Urban,3,1
+63020.0,578.0,233714.0,Salaried,Graduate,Urban,4,0
+31988.0,659.0,121088.0,Salaried,Graduate,Rural,0,0
+85332.0,692.0,138420.0,Self-employed,Graduate,Rural,3,1
+53473.0,761.0,161589.0,Salaried,Graduate,Urban,3,0
+103211.0,619.0,212519.0,Self-employed,Graduate,Urban,3,0
+31328.0,789.0,53748.0,Self-employed,Graduate,Urban,3,1
+60663.0,751.0,72997.0,Salaried,Graduate,Rural,2,0
+48201.0,648.0,180110.0,Salaried,Graduate,Urban,0,0
+41590.0,597.0,281893.0,Salaried,Graduate,Urban,4,0
+53317.0,572.0,177841.0,Salaried,Graduate,Rural,1,0
+107494.0,700.0,112709.0,Salaried,Graduate,Rural,0,1
+68441.0,625.0,20000.0,Salaried,Graduate,Semiurban,3,1
+45999.0,770.0,260977.0,Self-employed,Graduate,Urban,4,0
+21113.0,629.0,117446.0,Salaried,Graduate,Semiurban,3,0
+23687.0,612.0,82468.0,Salaried,Graduate,Urban,1,0
+52125.0,698.0,34197.0,Salaried,Graduate,Semiurban,4,1
+49791.0,,57676.0,Salaried,Graduate,Rural,4,1
+59623.0,681.0,98297.0,Salaried,Graduate,Urban,1,0
+12000.0,754.0,159698.0,Salaried,Graduate,Rural,2,0
+62800.0,689.0,77257.0,Salaried,Not Graduate,Semiurban,4,1
+89666.0,689.0,195785.0,Salaried,Graduate,Rural,0,1
+103948.0,695.0,159052.0,Salaried,Not Graduate,Urban,1,1
+19533.0,553.0,368869.0,Self-employed,Graduate,Urban,2,0
+45767.0,709.0,35122.0,Salaried,Not Graduate,Urban,0,1
+44498.0,692.0,193726.0,Self-employed,Not Graduate,Semiurban,0,0
+68497.0,747.0,194790.0,Salaried,Graduate,Urban,3,0
+35725.0,725.0,92403.0,Self-employed,Graduate,Urban,1,0
+105374.0,665.0,188096.0,Salaried,Graduate,Rural,1,0
+66045.0,757.0,245416.0,Salaried,Graduate,Rural,1,0
+62044.0,658.0,188202.0,Salaried,Graduate,Semiurban,0,0
+103225.0,699.0,297679.0,Self-employed,,Semiurban,3,1
+64615.0,657.0,20000.0,Salaried,Not Graduate,Semiurban,1,0
+74607.0,715.0,108410.0,Salaried,Not Graduate,Semiurban,3,0
+46981.0,652.0,305380.0,Self-employed,Not Graduate,Urban,4,0
+32108.0,804.0,257522.0,Salaried,Not Graduate,Urban,2,0
+50351.0,831.0,225943.0,Salaried,Not Graduate,Semiurban,4,0
+117487.0,746.0,284823.0,Self-employed,Graduate,Urban,0,0
+80193.0,796.0,20000.0,Salaried,Not Graduate,Semiurban,4,1
+71589.0,565.0,247627.0,Self-employed,Graduate,Semiurban,1,0
+41567.0,573.0,270471.0,Self-employed,Graduate,Urban,1,0
+86870.0,656.0,124010.0,Self-employed,Graduate,Rural,4,0
+32415.0,683.0,403485.0,Self-employed,Graduate,Semiurban,2,0
+27391.0,665.0,196690.0,Salaried,Not Graduate,Semiurban,3,0
+51587.0,557.0,20000.0,Salaried,Graduate,Rural,4,0
+111908.0,766.0,212408.0,Salaried,Graduate,Urban,2,1
+110549.0,842.0,118812.0,Self-employed,Graduate,Urban,1,0
+54170.0,776.0,279025.0,Salaried,Graduate,Urban,2,0
+48819.0,761.0,226575.0,Self-employed,Graduate,Semiurban,1,0
+25631.0,697.0,129177.0,Salaried,Graduate,Urban,2,0
+66873.0,617.0,307708.0,Salaried,Graduate,Rural,1,0
+68888.0,685.0,259853.0,Salaried,Graduate,Urban,4,0
+83949.0,838.0,109627.0,Salaried,Graduate,Semiurban,2,1
+86857.0,654.0,167076.0,Salaried,Graduate,Semiurban,3,0
+60262.0,646.0,223938.0,Salaried,Graduate,Urban,3,0
+78345.0,763.0,149038.0,Salaried,Not Graduate,Rural,1,0
+48185.0,768.0,151576.0,Salaried,Not Graduate,Semiurban,1,0
+77889.0,616.0,183122.0,Self-employed,Not Graduate,Rural,4,0
+52826.0,660.0,89407.0,Salaried,Graduate,Semiurban,0,0
+76027.0,642.0,20000.0,Salaried,Graduate,Semiurban,1,1
+74084.0,685.0,200326.0,Salaried,Not Graduate,Semiurban,3,0
+66651.0,763.0,20000.0,Salaried,Not Graduate,Semiurban,2,1
+84069.0,620.0,95592.0,Salaried,Graduate,Urban,3,0
+27310.0,762.0,29415.0,Salaried,Not Graduate,Semiurban,0,0
+39442.0,688.0,39882.0,Salaried,Graduate,Urban,1,1
+58519.0,850.0,216240.0,Salaried,Graduate,Semiurban,2,0
+30362.0,704.0,161104.0,Salaried,Not Graduate,Urban,1,0
+55235.0,673.0,158036.0,Self-employed,Not Graduate,Rural,2,0
+56009.0,723.0,68148.0,Salaried,Not Graduate,Urban,4,0
+96432.0,655.0,124253.0,Salaried,Graduate,Semiurban,3,0
+68421.0,545.0,211999.0,Salaried,Graduate,Urban,3,0
+89706.0,662.0,175573.0,Self-employed,Not Graduate,Urban,0,1
+72240.0,661.0,249927.0,Salaried,Graduate,Urban,2,0
+52144.0,561.0,262033.0,Self-employed,Graduate,Semiurban,4,0
+68209.0,675.0,158561.0,Self-employed,Graduate,Urban,3,0
+82506.0,,22559.0,Self-employed,Graduate,Urban,3,1
+93642.0,654.0,115685.0,Self-employed,Graduate,Urban,4,0
+61825.0,698.0,171696.0,Salaried,Not Graduate,Urban,4,0
+25460.0,687.0,113999.0,Self-employed,Graduate,Rural,1,0
+23773.0,649.0,90357.0,Self-employed,Graduate,Semiurban,1,0
+57166.0,674.0,185929.0,Salaried,Graduate,Rural,1,0
+12000.0,621.0,386576.0,Salaried,Graduate,Semiurban,3,0
+108083.0,681.0,138504.0,Self-employed,Graduate,Semiurban,1,1
+79326.0,684.0,179762.0,Salaried,Graduate,Rural,4,0
+49744.0,612.0,68477.0,Self-employed,Not Graduate,Urban,4,0
+38368.0,700.0,285689.0,Salaried,Graduate,Rural,3,0
+89675.0,700.0,254353.0,Self-employed,Graduate,Semiurban,0,0
+38273.0,668.0,248487.0,Salaried,Graduate,Urban,3,0
+40563.0,850.0,295583.0,Self-employed,Graduate,Rural,1,0
+46617.0,669.0,143676.0,Salaried,Graduate,Urban,2,0
+67738.0,659.0,154294.0,Self-employed,Not Graduate,Rural,1,0
+79899.0,648.0,325340.0,Salaried,Graduate,Rural,0,0
+93624.0,607.0,233782.0,Salaried,Graduate,Urban,3,0
+90079.0,731.0,20000.0,Salaried,Graduate,Urban,2,1
+65019.0,629.0,218660.0,Salaried,Graduate,Rural,3,0
+89493.0,637.0,130556.0,Self-employed,Graduate,Urban,2,1
+48896.0,640.0,256345.0,Salaried,Graduate,Rural,1,0
+21299.0,606.0,214696.0,Salaried,Graduate,Urban,0,0
+48893.0,549.0,32054.0,Self-employed,Graduate,Urban,1,0
+45650.0,645.0,202851.0,Salaried,Not Graduate,Semiurban,4,0
+49832.0,746.0,197903.0,Salaried,Graduate,Rural,3,0
+41975.0,695.0,210894.0,Salaried,Not Graduate,Rural,2,0
+53933.0,797.0,228920.0,Salaried,Graduate,Semiurban,0,0
+79880.0,736.0,307157.0,Self-employed,Graduate,Urban,4,0
+106166.0,719.0,215181.0,Salaried,Graduate,Semiurban,3,1
+23592.0,821.0,181946.0,Salaried,Graduate,Urban,0,0
+34094.0,673.0,277577.0,Salaried,Not Graduate,Urban,1,0
+46005.0,685.0,370633.0,Self-employed,Not Graduate,Urban,0,0
+83378.0,679.0,257781.0,Salaried,,Semiurban,4,0
+60081.0,796.0,197528.0,Self-employed,Graduate,Urban,4,1
+47621.0,680.0,216765.0,Salaried,Not Graduate,Urban,2,0
+82202.0,631.0,201764.0,Salaried,Graduate,Semiurban,0,0
+87953.0,724.0,181574.0,Self-employed,Not Graduate,Urban,3,0
+64550.0,619.0,364040.0,Salaried,,Rural,1,0
+45411.0,720.0,116330.0,Salaried,Not Graduate,Urban,0,0
+71487.0,711.0,278167.0,Salaried,Graduate,Urban,1,1
+59402.0,666.0,169302.0,Self-employed,Graduate,Rural,1,0
+59216.0,722.0,54164.0,Salaried,Not Graduate,Semiurban,0,1
+52702.0,568.0,163993.0,Salaried,Not Graduate,Rural,3,0
+87200.0,692.0,133524.0,Salaried,Not Graduate,Semiurban,1,1
+70997.0,645.0,229094.0,Self-employed,Graduate,Urban,2,0
+89857.0,850.0,187761.0,Salaried,Graduate,Semiurban,2,1
+97072.0,692.0,93128.0,Salaried,Not Graduate,Semiurban,3,1
+76016.0,635.0,305036.0,Salaried,Graduate,Semiurban,3,0
+52845.0,577.0,272661.0,Salaried,Not Graduate,Urban,2,0
+89968.0,778.0,314815.0,Salaried,Graduate,Urban,4,0
+76176.0,654.0,200142.0,Self-employed,Graduate,Urban,2,0
+127481.0,621.0,176963.0,Salaried,Not Graduate,Rural,0,0
+72442.0,705.0,239803.0,Salaried,Graduate,Urban,4,0
+81745.0,729.0,130915.0,Salaried,Not Graduate,Rural,3,0
+71970.0,728.0,191055.0,Salaried,Not Graduate,Urban,2,0
+62622.0,681.0,165067.0,Salaried,Graduate,Semiurban,1,0
+58789.0,692.0,55812.0,Salaried,Graduate,Urban,4,0
+72062.0,697.0,190834.0,Salaried,Graduate,Semiurban,2,0
+77508.0,705.0,142518.0,Self-employed,Graduate,Rural,1,0
+92705.0,712.0,159383.0,Salaried,Not Graduate,Semiurban,3,0
+72412.0,762.0,210922.0,Salaried,Graduate,Urban,1,0
+53891.0,684.0,288165.0,Self-employed,Graduate,Rural,2,0
+57156.0,619.0,107855.0,Salaried,Graduate,Urban,3,0
+33250.0,669.0,151393.0,Salaried,Graduate,Semiurban,1,1
+104869.0,737.0,114968.0,Salaried,Not Graduate,Rural,0,1
+52012.0,546.0,109435.0,Self-employed,Graduate,Urban,1,0
+88219.0,546.0,129462.0,Salaried,Graduate,Semiurban,0,1
+71637.0,749.0,163302.0,Salaried,Graduate,Rural,1,0
+72290.0,794.0,229799.0,Salaried,Graduate,Urban,0,1
+62181.0,585.0,207238.0,Salaried,Graduate,Urban,2,0
+46093.0,688.0,90167.0,Salaried,Not Graduate,Semiurban,2,0
+41755.0,650.0,290004.0,Salaried,Graduate,Rural,1,0
+106483.0,660.0,260275.0,Self-employed,Graduate,Semiurban,3,0
+67735.0,703.0,103399.0,Self-employed,Graduate,Semiurban,0,1
+92006.0,583.0,284049.0,Salaried,Not Graduate,Urban,0,0
+98238.0,597.0,207790.0,Salaried,Graduate,Urban,2,0
+55140.0,657.0,166701.0,Salaried,Graduate,Urban,0,0
+75164.0,669.0,210437.0,Salaried,Not Graduate,Urban,4,0
+66080.0,596.0,177809.0,Salaried,Graduate,Urban,1,0
+37227.0,739.0,226332.0,Salaried,Not Graduate,Urban,2,0
+60548.0,649.0,195922.0,Self-employed,Not Graduate,Semiurban,1,0
+79100.0,648.0,151319.0,Salaried,Not Graduate,Semiurban,2,1
+53023.0,701.0,20000.0,Salaried,Graduate,Urban,0,1
+57204.0,670.0,224811.0,Self-employed,Graduate,Semiurban,4,0
+60839.0,743.0,148239.0,Salaried,Not Graduate,Urban,0,0
+115677.0,610.0,246125.0,Self-employed,Graduate,Urban,1,0
+20983.0,575.0,220942.0,Self-employed,Graduate,Rural,4,0
+77039.0,657.0,150449.0,Salaried,Graduate,Semiurban,2,1
+58920.0,685.0,266954.0,Salaried,Graduate,Urban,3,0
+49624.0,587.0,197412.0,Salaried,Graduate,Urban,0,0
+58331.0,576.0,193910.0,Self-employed,Not Graduate,Semiurban,1,0
+81017.0,694.0,168261.0,Salaried,Graduate,Urban,3,0
+82389.0,623.0,323102.0,Self-employed,Graduate,Rural,1,0
+69464.0,571.0,119372.0,Salaried,Not Graduate,Semiurban,2,0
+91226.0,752.0,152573.0,Self-employed,Not Graduate,Urban,0,1
+95452.0,633.0,74827.0,Salaried,Graduate,Semiurban,2,1
+84593.0,766.0,241772.0,Self-employed,Graduate,Semiurban,1,0
+51891.0,682.0,130517.0,Salaried,Graduate,Semiurban,4,1
+76867.0,702.0,140047.0,Salaried,Graduate,Rural,1,1
+76981.0,664.0,136060.0,Self-employed,Graduate,Rural,4,1
+45425.0,481.0,185331.0,Salaried,Graduate,Urban,4,0
+27333.0,,73685.0,Salaried,Graduate,Urban,4,0
+16453.0,671.0,20000.0,Self-employed,Graduate,Urban,3,0
+66677.0,707.0,218905.0,Self-employed,Graduate,Semiurban,2,0
+72153.0,546.0,20000.0,Salaried,Graduate,Semiurban,2,0
+36637.0,676.0,252602.0,Salaried,Graduate,Urban,0,0
+90105.0,596.0,312475.0,Salaried,Not Graduate,Rural,0,0
+68653.0,698.0,166041.0,Salaried,Not Graduate,Urban,1,0
+97387.0,679.0,290457.0,Salaried,Graduate,Rural,3,0
+73893.0,736.0,177938.0,Salaried,Not Graduate,Rural,0,0
+39408.0,760.0,315935.0,Salaried,Graduate,Urban,4,0
+75999.0,714.0,141221.0,Salaried,Graduate,Urban,4,1
+81083.0,745.0,20000.0,Self-employed,Graduate,Urban,0,1
+51857.0,654.0,173208.0,Salaried,Graduate,Rural,0,0
+30390.0,850.0,325177.0,Salaried,Graduate,Urban,4,0
+67407.0,589.0,225472.0,Self-employed,Not Graduate,Rural,0,0
+40980.0,640.0,136198.0,Self-employed,Not Graduate,Semiurban,0,0
+91901.0,748.0,207957.0,Salaried,Not Graduate,Semiurban,0,0
+55228.0,736.0,262546.0,Self-employed,Not Graduate,Rural,3,0
+106390.0,717.0,172723.0,Salaried,Graduate,Semiurban,0,1
+14020.0,,403243.0,Salaried,Graduate,Rural,0,0
+68235.0,524.0,136019.0,Salaried,Graduate,Semiurban,1,0
+99305.0,799.0,265213.0,Salaried,,Urban,3,1
+43633.0,665.0,244765.0,Salaried,Not Graduate,Urban,4,0
+61179.0,773.0,120515.0,Salaried,Graduate,Urban,1,0
+55327.0,527.0,143923.0,Self-employed,Graduate,Semiurban,1,0
+48590.0,699.0,266538.0,Salaried,Graduate,Urban,2,0
+70871.0,638.0,192307.0,Salaried,Not Graduate,Semiurban,2,0
+33910.0,723.0,208736.0,Salaried,Graduate,Urban,3,0
+62337.0,704.0,40943.0,Salaried,Not Graduate,Semiurban,1,0
+77384.0,707.0,235760.0,Self-employed,Graduate,Rural,3,0
+59838.0,601.0,204420.0,Salaried,Graduate,Semiurban,4,0
+40995.0,676.0,174568.0,Self-employed,Graduate,Rural,3,0
+89724.0,666.0,210676.0,Self-employed,Not Graduate,Urban,3,0
+82526.0,717.0,145216.0,Salaried,Not Graduate,Urban,0,1
+40012.0,754.0,129688.0,Salaried,Graduate,Semiurban,4,0
+33941.0,691.0,159440.0,Salaried,Graduate,Urban,3,0
+42154.0,584.0,140543.0,Self-employed,Graduate,Semiurban,3,0
+78087.0,688.0,365345.0,Salaried,Graduate,Rural,0,0
+71614.0,850.0,257509.0,Salaried,Graduate,Urban,2,0
+83962.0,803.0,97680.0,Salaried,Graduate,Rural,3,1
+57172.0,457.0,353085.0,Salaried,,Urban,3,0
+42806.0,685.0,143207.0,Salaried,Not Graduate,Semiurban,0,1
+87052.0,750.0,182504.0,Salaried,Not Graduate,Semiurban,0,1
+51717.0,666.0,256280.0,Salaried,Not Graduate,Semiurban,2,0
+,645.0,20000.0,Salaried,Not Graduate,Urban,3,1
+27802.0,660.0,159853.0,Self-employed,Not Graduate,Rural,1,0
+51325.0,721.0,131267.0,Self-employed,Graduate,Rural,3,0
+89226.0,594.0,197432.0,Salaried,Graduate,Semiurban,4,0
+47809.0,769.0,211454.0,Self-employed,Graduate,Semiurban,4,0
+84548.0,676.0,173433.0,Self-employed,Not Graduate,Semiurban,3,0
+12000.0,610.0,169490.0,Salaried,Graduate,Semiurban,3,0
+51575.0,764.0,270536.0,Self-employed,Graduate,Semiurban,0,0
+,564.0,205626.0,Self-employed,,Semiurban,0,0
+106821.0,638.0,183521.0,Salaried,Graduate,Rural,3,0
+36942.0,637.0,192569.0,Salaried,Graduate,Semiurban,4,0
+81104.0,841.0,336051.0,Salaried,Not Graduate,Urban,0,1
+90366.0,629.0,194677.0,Salaried,Graduate,Rural,2,0
+47684.0,518.0,136272.0,Self-employed,Not Graduate,Urban,1,0
+56035.0,636.0,20000.0,Salaried,Graduate,Urban,0,1
+68399.0,714.0,58115.0,Salaried,Not Graduate,Rural,1,0
+29444.0,739.0,140303.0,Self-employed,Graduate,Urban,2,0
+54078.0,850.0,170788.0,Salaried,Graduate,Urban,3,0
+95627.0,786.0,132772.0,Salaried,Not Graduate,Semiurban,4,0
+77544.0,694.0,209847.0,Self-employed,Not Graduate,Rural,4,0
+61238.0,613.0,131677.0,Salaried,Not Graduate,Urban,0,0
+67714.0,802.0,102268.0,Salaried,Not Graduate,Semiurban,4,1
+78942.0,652.0,232075.0,Salaried,Graduate,Urban,2,0
+83538.0,631.0,296399.0,Self-employed,Graduate,Semiurban,0,1
+51646.0,649.0,85891.0,Salaried,Graduate,Urban,3,0
+101833.0,586.0,200716.0,Salaried,Not Graduate,Urban,0,1
+96592.0,645.0,20000.0,Salaried,Not Graduate,Rural,2,0
+81254.0,663.0,54664.0,Self-employed,Not Graduate,Semiurban,4,0
+44769.0,735.0,129955.0,Salaried,Not Graduate,Rural,4,0
+40515.0,651.0,276467.0,Salaried,Graduate,Rural,1,0
+57162.0,585.0,113810.0,Self-employed,Graduate,Rural,0,0
+66458.0,560.0,110631.0,Self-employed,Graduate,Rural,2,0
+22556.0,696.0,183067.0,Salaried,Graduate,Urban,0,0
+76873.0,685.0,183152.0,Salaried,Not Graduate,Rural,4,1
+95899.0,638.0,113264.0,Salaried,Graduate,Semiurban,1,0
+78835.0,645.0,348829.0,Salaried,Not Graduate,Urban,0,0
+48775.0,709.0,157444.0,Salaried,Not Graduate,Semiurban,1,0
+45934.0,784.0,189655.0,Self-employed,Graduate,Urban,1,0
+72196.0,621.0,145849.0,Salaried,Not Graduate,Semiurban,3,0
+61321.0,,217398.0,Self-employed,Graduate,Rural,4,0
+75633.0,752.0,284971.0,Salaried,Not Graduate,Semiurban,3,0
+,622.0,321411.0,Self-employed,Graduate,Urban,3,0
+91205.0,679.0,115207.0,Salaried,Graduate,Urban,1,0
+37829.0,677.0,273568.0,Salaried,Graduate,Rural,4,0
+70319.0,582.0,226723.0,Salaried,Graduate,Semiurban,4,0
+56277.0,693.0,262836.0,Salaried,Not Graduate,Semiurban,3,0
+62633.0,682.0,172190.0,Salaried,Not Graduate,Rural,3,0
+85746.0,722.0,164102.0,Salaried,Not Graduate,Rural,1,0
+88355.0,591.0,259536.0,Self-employed,Graduate,Semiurban,2,0
+98563.0,681.0,261149.0,Salaried,Not Graduate,Semiurban,4,0
+,784.0,313086.0,Salaried,Graduate,Urban,2,0
+62360.0,836.0,196877.0,Salaried,Graduate,Rural,3,0
+58931.0,776.0,170912.0,Self-employed,Not Graduate,Semiurban,4,0
+23366.0,592.0,20000.0,Salaried,Not Graduate,Semiurban,4,1
+97154.0,714.0,43043.0,Salaried,Not Graduate,Urban,1,1
+57274.0,644.0,146489.0,Salaried,Not Graduate,Semiurban,2,0
+77142.0,701.0,86410.0,Salaried,Graduate,Urban,1,1
+81296.0,622.0,249201.0,Salaried,Graduate,Semiurban,2,0
+35112.0,551.0,68648.0,Salaried,Graduate,Semiurban,3,0
+,654.0,137389.0,Salaried,Graduate,Rural,1,0
+102128.0,734.0,140728.0,Self-employed,Graduate,Urban,1,0
+71970.0,702.0,282403.0,Salaried,Graduate,Rural,1,0
+51066.0,710.0,128300.0,Salaried,Graduate,Urban,3,0
+61968.0,696.0,218455.0,Salaried,Graduate,Semiurban,4,0
+91070.0,710.0,196635.0,Self-employed,Not Graduate,Urban,0,0
+87424.0,720.0,256780.0,Salaried,Graduate,Urban,4,0
+29814.0,659.0,252268.0,Salaried,Graduate,Rural,0,0
+104223.0,686.0,177158.0,Self-employed,Graduate,Urban,2,0
+88188.0,811.0,35815.0,Salaried,Not Graduate,Rural,0,1
+61341.0,691.0,160302.0,Salaried,Graduate,Urban,4,0
+36399.0,683.0,178304.0,Salaried,Graduate,Semiurban,3,1
+90296.0,688.0,204311.0,Salaried,Not Graduate,Urban,1,0
+76434.0,,117308.0,Salaried,Not Graduate,Semiurban,3,0
+30013.0,647.0,276977.0,Salaried,Graduate,Rural,4,0
+59430.0,696.0,181158.0,Salaried,Graduate,Semiurban,1,0
+140028.0,642.0,101758.0,Salaried,Graduate,Urban,3,1
+65396.0,669.0,141051.0,Self-employed,Graduate,Rural,1,1
+47193.0,621.0,343926.0,Salaried,Graduate,Semiurban,3,0
+40796.0,688.0,236472.0,Self-employed,Not Graduate,Urban,2,0
+107530.0,724.0,269119.0,Salaried,Graduate,Semiurban,3,0
+85346.0,664.0,91465.0,Self-employed,Graduate,Semiurban,3,0
+98779.0,529.0,121449.0,Self-employed,Not Graduate,Rural,3,0
+70956.0,724.0,122079.0,Salaried,Graduate,Urban,0,0
+95096.0,689.0,195673.0,Salaried,Graduate,Semiurban,4,0
+44640.0,606.0,165210.0,Salaried,Graduate,Rural,0,0
+68902.0,738.0,138393.0,Salaried,Graduate,Semiurban,1,0
+71889.0,575.0,149054.0,Salaried,Graduate,Semiurban,2,0
+98179.0,758.0,112507.0,Self-employed,Not Graduate,Rural,4,0
+72652.0,676.0,164714.0,Salaried,Graduate,Urban,3,1
+49988.0,510.0,274623.0,Salaried,Not Graduate,Semiurban,0,0
+66538.0,693.0,51383.0,Salaried,Graduate,Rural,1,0
+24766.0,650.0,209451.0,Salaried,Not Graduate,Semiurban,0,0
+12000.0,638.0,297308.0,Salaried,Graduate,Rural,2,0
+84952.0,625.0,164429.0,Salaried,Graduate,Semiurban,3,0
+56006.0,670.0,135046.0,Self-employed,Graduate,Urban,3,0
+58726.0,644.0,258560.0,Salaried,Graduate,Semiurban,3,0
+84943.0,541.0,96341.0,Salaried,Graduate,Urban,3,0
+98528.0,775.0,178071.0,Salaried,Graduate,Rural,4,1
+77828.0,662.0,91613.0,Salaried,Not Graduate,Urban,4,1
+111274.0,625.0,21041.0,Salaried,Graduate,Semiurban,1,1
+77065.0,595.0,167081.0,Salaried,Graduate,Semiurban,1,1
+72253.0,738.0,72611.0,Salaried,Not Graduate,Urban,0,1
+70769.0,583.0,179008.0,Self-employed,Graduate,Urban,1,0
+34148.0,690.0,274778.0,Salaried,Graduate,Semiurban,2,0
+87944.0,636.0,337612.0,Salaried,Not Graduate,Urban,3,0
+12000.0,641.0,187950.0,Self-employed,Not Graduate,Rural,4,0
+50930.0,597.0,266633.0,Self-employed,Graduate,Rural,2,0
+65550.0,633.0,213912.0,Salaried,Graduate,Urban,4,1
+46046.0,681.0,147435.0,Self-employed,Graduate,Rural,2,0
+54158.0,698.0,20000.0,Self-employed,Graduate,Urban,4,0
+109145.0,621.0,318252.0,Salaried,Not Graduate,Urban,4,0
+91497.0,673.0,90826.0,Salaried,Not Graduate,Urban,2,0
+48540.0,,297536.0,Salaried,Graduate,Rural,4,0
+53730.0,555.0,225629.0,Salaried,Graduate,Semiurban,4,0
+34352.0,680.0,97039.0,Self-employed,Not Graduate,Urban,1,0
+81920.0,609.0,206520.0,Salaried,Graduate,Semiurban,1,0
+59006.0,601.0,361297.0,Salaried,Not Graduate,Semiurban,0,0
+17805.0,700.0,310530.0,Salaried,Graduate,Rural,4,0
+67419.0,639.0,136419.0,Salaried,Graduate,Semiurban,2,0
+75535.0,589.0,119482.0,Self-employed,Not Graduate,Rural,2,0
+88115.0,779.0,188518.0,Salaried,Not Graduate,Semiurban,1,1
+63239.0,749.0,165931.0,Salaried,Graduate,Urban,1,0
+56056.0,535.0,281978.0,Salaried,Not Graduate,Rural,2,0
+112670.0,569.0,242865.0,Self-employed,Graduate,Urban,2,0
+65158.0,725.0,36159.0,Salaried,Graduate,Semiurban,0,1
+82269.0,659.0,218987.0,Salaried,Graduate,Semiurban,3,0
+52051.0,793.0,164777.0,Salaried,Graduate,Urban,1,1
+81558.0,726.0,183154.0,Salaried,Not Graduate,Urban,1,1
+30065.0,702.0,201160.0,Salaried,Graduate,Semiurban,0,0
+53910.0,603.0,281892.0,Salaried,Graduate,Rural,0,0
+36001.0,717.0,263112.0,Salaried,Graduate,Rural,1,0
+50481.0,584.0,116272.0,Self-employed,Not Graduate,Semiurban,3,0
+95011.0,778.0,175018.0,Salaried,Not Graduate,Urban,4,1
+50304.0,712.0,141876.0,Salaried,Graduate,Urban,4,0
+82238.0,618.0,37043.0,Self-employed,Graduate,Rural,1,0
+101414.0,740.0,170704.0,Salaried,Not Graduate,Semiurban,3,0
+64338.0,848.0,336804.0,Self-employed,Graduate,Rural,1,0
+88850.0,664.0,34476.0,Salaried,Not Graduate,Urban,0,1
+77746.0,721.0,177955.0,Self-employed,Graduate,Urban,2,0
+67794.0,648.0,175228.0,Salaried,Not Graduate,Semiurban,3,0
+83008.0,686.0,204458.0,Self-employed,Graduate,Semiurban,3,1
+109159.0,567.0,98168.0,Self-employed,Graduate,Semiurban,0,1
+49706.0,680.0,58866.0,Salaried,Graduate,Urban,3,1
+41979.0,683.0,62819.0,Salaried,Graduate,Rural,1,0
+40570.0,815.0,293129.0,Salaried,Graduate,Semiurban,1,0
+88866.0,545.0,96472.0,Salaried,Not Graduate,Rural,0,0
+92105.0,659.0,137537.0,Self-employed,Graduate,Semiurban,1,0
+52111.0,777.0,358894.0,Salaried,Graduate,Semiurban,2,0
+13736.0,662.0,117588.0,Self-employed,Graduate,Semiurban,0,0
+48806.0,667.0,209104.0,Salaried,Graduate,Semiurban,1,0
+78149.0,618.0,270424.0,Salaried,Graduate,Semiurban,2,0
+63399.0,610.0,266336.0,Self-employed,Graduate,Semiurban,0,0
+69328.0,543.0,66816.0,Salaried,,Urban,4,0
+52440.0,633.0,119365.0,Salaried,Not Graduate,Rural,1,0
+89338.0,606.0,205701.0,Salaried,Graduate,Urban,3,1
+73237.0,689.0,343966.0,Salaried,Not Graduate,Urban,3,0
+79075.0,621.0,115272.0,Salaried,Graduate,Rural,3,0
+68818.0,644.0,138043.0,Salaried,Graduate,Urban,1,0
+77585.0,646.0,215664.0,Salaried,Not Graduate,Rural,0,0
+76006.0,676.0,232671.0,Self-employed,Not Graduate,Semiurban,0,0
+42726.0,640.0,237822.0,Salaried,Graduate,Urban,1,0
+73954.0,600.0,108060.0,Salaried,Graduate,Urban,2,0
+83996.0,686.0,134776.0,Salaried,Graduate,Urban,3,0
+92723.0,760.0,198318.0,Salaried,Graduate,Urban,3,1
+74987.0,690.0,287296.0,Self-employed,Not Graduate,Urban,4,0
+41834.0,634.0,159729.0,Salaried,Graduate,Urban,4,0
+45528.0,671.0,178104.0,Salaried,Not Graduate,Urban,1,0
+54556.0,526.0,92796.0,Salaried,Not Graduate,Semiurban,2,0
+69547.0,670.0,338374.0,Salaried,Graduate,Urban,4,0
+62066.0,650.0,193112.0,Salaried,Not Graduate,Urban,3,0
+38030.0,610.0,271609.0,Salaried,Not Graduate,Urban,2,0
+37887.0,624.0,182541.0,Salaried,Graduate,Urban,4,0
+14635.0,649.0,187248.0,Salaried,Graduate,Urban,0,0
+12000.0,754.0,52474.0,Salaried,Not Graduate,Urban,3,0
+61837.0,762.0,20000.0,Salaried,Not Graduate,Urban,4,1
+120686.0,610.0,286412.0,Salaried,Graduate,Rural,2,0
+108123.0,641.0,186635.0,Salaried,Graduate,Urban,3,1
+41522.0,643.0,197546.0,Salaried,Not Graduate,Urban,0,0
+68598.0,741.0,73830.0,Salaried,Not Graduate,Semiurban,3,0
+29850.0,691.0,103240.0,Salaried,Graduate,Semiurban,1,0
+33509.0,687.0,270296.0,Salaried,Graduate,Urban,4,0
+36261.0,720.0,327912.0,Salaried,Not Graduate,Rural,1,0
+59588.0,635.0,127192.0,Salaried,Graduate,Semiurban,1,0
+60621.0,782.0,237076.0,Salaried,Graduate,Rural,1,0
+71065.0,680.0,196152.0,Salaried,Graduate,Rural,3,0
+80917.0,616.0,169755.0,Salaried,Graduate,Semiurban,4,0
+56915.0,663.0,337417.0,Salaried,Not Graduate,Semiurban,1,0
+65869.0,772.0,141478.0,Salaried,Graduate,Semiurban,1,1
+38748.0,648.0,285461.0,Salaried,Not Graduate,Rural,3,0
+32732.0,751.0,212421.0,Salaried,Graduate,Semiurban,2,0
+29025.0,633.0,178564.0,Self-employed,Not Graduate,Urban,2,0
+80582.0,623.0,296621.0,Self-employed,Graduate,Urban,4,0
+56890.0,729.0,204661.0,Salaried,Graduate,Semiurban,2,0
+20093.0,614.0,171804.0,Salaried,Not Graduate,Semiurban,3,0
+63486.0,742.0,297253.0,Salaried,Not Graduate,Rural,4,1
+35028.0,706.0,286187.0,Self-employed,Graduate,Urban,1,0
+104849.0,614.0,282167.0,Salaried,Graduate,Rural,4,0
+51108.0,675.0,20000.0,Salaried,Graduate,Urban,4,0
+81356.0,639.0,217415.0,Self-employed,Not Graduate,Semiurban,2,0
+91135.0,706.0,198030.0,Salaried,Graduate,Semiurban,1,1
+42082.0,822.0,177037.0,Salaried,Not Graduate,Urban,0,0
+66825.0,652.0,231831.0,Salaried,Graduate,Semiurban,0,0
+78283.0,720.0,202147.0,Salaried,Not Graduate,Urban,4,1
+67773.0,682.0,237614.0,Self-employed,Graduate,Urban,2,0
+73666.0,682.0,157223.0,Salaried,Graduate,Rural,3,0
+33089.0,668.0,307345.0,Salaried,Not Graduate,Urban,1,0
+78297.0,616.0,246210.0,Salaried,Graduate,Rural,1,0
+53332.0,705.0,226115.0,Salaried,Not Graduate,Semiurban,4,0
+73387.0,658.0,221965.0,Self-employed,Graduate,Urban,3,0
+87080.0,612.0,278369.0,Self-employed,Graduate,Rural,1,0
+81051.0,756.0,266843.0,Self-employed,Not Graduate,Rural,0,0
+73369.0,687.0,170414.0,Self-employed,Graduate,Rural,4,0
+80411.0,663.0,264176.0,Salaried,Graduate,Rural,0,0
+81522.0,781.0,194794.0,Salaried,Graduate,Semiurban,0,1
+100892.0,542.0,342939.0,Salaried,Graduate,Rural,1,0
+64183.0,775.0,273307.0,Salaried,Not Graduate,Urban,4,0
+68935.0,614.0,126823.0,Salaried,Graduate,Urban,3,0
+87370.0,696.0,378110.0,Salaried,Graduate,Semiurban,0,0
+53231.0,636.0,20000.0,Salaried,Graduate,Urban,4,1
+32954.0,611.0,234175.0,Self-employed,Not Graduate,Semiurban,4,0
+76838.0,779.0,120819.0,Salaried,Not Graduate,Semiurban,3,0
+60055.0,819.0,339985.0,Salaried,Not Graduate,Urban,0,0
+36019.0,663.0,201489.0,Self-employed,Graduate,Rural,0,0
+77013.0,705.0,112527.0,Salaried,Graduate,Urban,4,0
+99347.0,684.0,157348.0,Salaried,Graduate,Urban,4,0
+25886.0,810.0,119316.0,Salaried,Not Graduate,Semiurban,4,0
+89536.0,522.0,154009.0,Self-employed,Graduate,Rural,2,0
+12000.0,708.0,152065.0,Self-employed,Graduate,Rural,2,0
+55393.0,625.0,116152.0,Salaried,Graduate,Urban,0,0
+109172.0,503.0,202955.0,Salaried,Not Graduate,Rural,0,0
+57120.0,653.0,213254.0,Salaried,Graduate,Semiurban,1,0
+67159.0,819.0,95314.0,Salaried,Graduate,Rural,3,0
+83309.0,631.0,39047.0,Self-employed,Not Graduate,Urban,2,1
+23805.0,739.0,206431.0,Salaried,Not Graduate,Urban,3,0
+66730.0,770.0,225213.0,Self-employed,Graduate,Semiurban,2,0
+66541.0,679.0,242068.0,Self-employed,Not Graduate,Semiurban,2,0
+109696.0,689.0,226850.0,Salaried,Graduate,Urban,4,0
+35342.0,551.0,313681.0,Self-employed,Graduate,Semiurban,3,0
+55843.0,626.0,264751.0,Salaried,Graduate,Semiurban,4,0
+42719.0,748.0,407785.0,Salaried,Not Graduate,Urban,4,0
+40174.0,685.0,443555.0,Self-employed,Not Graduate,Semiurban,3,0
+92058.0,708.0,30561.0,Salaried,Graduate,Urban,4,0
+65640.0,690.0,20000.0,Self-employed,Graduate,Rural,1,1
+51666.0,844.0,179372.0,Salaried,Not Graduate,Semiurban,2,0
+52572.0,648.0,222860.0,Salaried,Graduate,Semiurban,0,0
+51483.0,800.0,173550.0,Self-employed,Not Graduate,Rural,0,0
+53629.0,690.0,239804.0,Salaried,Not Graduate,Semiurban,0,0
+34653.0,807.0,157029.0,Salaried,Graduate,Urban,0,0
+58790.0,588.0,121014.0,Salaried,Graduate,Semiurban,2,0
+56379.0,694.0,133854.0,Salaried,Graduate,Rural,3,0
+,650.0,162986.0,Salaried,Graduate,Urban,4,0
+68721.0,690.0,251699.0,Self-employed,Graduate,Semiurban,4,0
+70757.0,772.0,138627.0,Salaried,Not Graduate,Urban,0,0
+51640.0,708.0,155438.0,Self-employed,Not Graduate,Rural,2,0
+61541.0,772.0,228468.0,Self-employed,Graduate,Semiurban,2,0
+116807.0,630.0,163102.0,Salaried,Not Graduate,Rural,0,1
+115890.0,618.0,274920.0,Salaried,Graduate,Semiurban,0,1
+39702.0,681.0,101842.0,Salaried,Not Graduate,Urban,1,0
+43053.0,677.0,83409.0,Self-employed,Graduate,Semiurban,4,1
+39574.0,666.0,205893.0,Salaried,Graduate,Rural,1,0
+90369.0,608.0,214365.0,Salaried,Graduate,Urban,1,0
+55435.0,770.0,106478.0,Self-employed,Graduate,Urban,4,0
+70752.0,653.0,294206.0,Salaried,Not Graduate,Semiurban,1,1
+112927.0,787.0,343620.0,Salaried,Graduate,Semiurban,3,1
+64749.0,681.0,126632.0,Self-employed,Graduate,Urban,4,0
+81950.0,729.0,306421.0,Salaried,Graduate,Urban,0,0
+77490.0,722.0,20000.0,Salaried,Graduate,Urban,2,1
+50883.0,618.0,271470.0,Salaried,Graduate,Semiurban,1,0
+90420.0,708.0,107090.0,Self-employed,Graduate,Semiurban,0,0
+44607.0,825.0,262966.0,Self-employed,Graduate,Semiurban,0,0
+97157.0,699.0,98292.0,Self-employed,Not Graduate,Rural,3,0
+50901.0,748.0,174179.0,Self-employed,Graduate,Urban,3,0
+53529.0,732.0,111140.0,Salaried,Graduate,Semiurban,2,1
+38876.0,703.0,161820.0,Salaried,Graduate,Urban,3,0
+42818.0,694.0,335544.0,Salaried,Not Graduate,Semiurban,3,0
+54758.0,721.0,170825.0,Self-employed,Not Graduate,Semiurban,0,1
+12000.0,737.0,359376.0,Self-employed,Graduate,Semiurban,0,0
+59400.0,579.0,147206.0,Salaried,Graduate,Rural,1,1
+52809.0,699.0,306800.0,Self-employed,Graduate,Urban,2,0
+83960.0,666.0,41816.0,Salaried,Graduate,Urban,4,0
+75152.0,651.0,155647.0,Salaried,Not Graduate,Semiurban,4,1
+48017.0,777.0,134431.0,Salaried,Not Graduate,Semiurban,4,0
+53995.0,625.0,310705.0,Self-employed,Graduate,Urban,1,0
+59369.0,575.0,195746.0,Salaried,Not Graduate,Rural,2,0
+100663.0,740.0,20000.0,Salaried,Not Graduate,Rural,0,1
+45265.0,573.0,68639.0,Self-employed,Not Graduate,Semiurban,2,0
+47726.0,535.0,93924.0,Salaried,Not Graduate,Semiurban,0,0
+37914.0,748.0,259394.0,Salaried,Graduate,Urban,4,0
+29431.0,692.0,248426.0,Salaried,Not Graduate,Semiurban,2,0
+72368.0,715.0,154466.0,Salaried,Graduate,Semiurban,3,1
+69870.0,647.0,133377.0,Salaried,Graduate,Rural,0,0
+95786.0,576.0,240893.0,Salaried,Graduate,Semiurban,4,0
+89994.0,591.0,83991.0,Self-employed,Not Graduate,Urban,2,0
+122531.0,660.0,218902.0,Salaried,Graduate,Urban,0,1
+63227.0,585.0,211664.0,Salaried,Graduate,Urban,1,0
+58747.0,703.0,156660.0,Self-employed,Not Graduate,Rural,1,1
+33795.0,645.0,213803.0,Salaried,Graduate,Rural,0,0
+81718.0,694.0,188678.0,Self-employed,Graduate,Rural,0,0
+67845.0,692.0,222281.0,Self-employed,Graduate,Rural,3,0
+80630.0,709.0,66601.0,Self-employed,Not Graduate,Urban,4,1
+37661.0,717.0,232233.0,Salaried,Graduate,Semiurban,3,0
+73439.0,654.0,267261.0,Salaried,Graduate,Semiurban,3,0
+69925.0,694.0,207281.0,Salaried,Graduate,Urban,0,0
+68337.0,698.0,231103.0,Self-employed,Not Graduate,Semiurban,0,0
+48602.0,498.0,170657.0,Self-employed,Not Graduate,Semiurban,0,0
+93544.0,728.0,255763.0,Salaried,Graduate,Rural,4,1
+114207.0,691.0,185546.0,Salaried,Not Graduate,Urban,3,1
+38352.0,722.0,82425.0,Salaried,Not Graduate,Rural,4,0
+82291.0,583.0,249718.0,Salaried,Not Graduate,Rural,4,0
+12000.0,656.0,41098.0,Self-employed,Graduate,Rural,1,0
+81047.0,598.0,204036.0,Self-employed,Graduate,Urban,2,0
+20116.0,736.0,147341.0,Salaried,Not Graduate,Urban,3,0
+52401.0,575.0,141909.0,Self-employed,Graduate,Semiurban,3,0
+33487.0,610.0,194619.0,Salaried,Graduate,Urban,3,0
+59825.0,720.0,119711.0,Salaried,Graduate,Urban,2,0
+85131.0,633.0,223538.0,Salaried,Graduate,Rural,0,0
+20424.0,610.0,184828.0,Salaried,Graduate,Urban,4,0
+56372.0,748.0,127530.0,Self-employed,Graduate,Semiurban,3,0
+52679.0,751.0,293745.0,Salaried,Graduate,Rural,4,0
+102945.0,734.0,197407.0,Salaried,Not Graduate,Semiurban,1,1
+75362.0,744.0,233618.0,Salaried,Graduate,Rural,0,0
+36747.0,663.0,300410.0,Salaried,Graduate,Semiurban,4,0
+53689.0,665.0,299015.0,Salaried,Graduate,Urban,4,0
+102347.0,631.0,229282.0,Salaried,Graduate,Urban,4,0
+82145.0,693.0,154274.0,Salaried,Not Graduate,Urban,2,0
+42962.0,640.0,58475.0,Salaried,Graduate,Urban,4,0
+58590.0,648.0,197569.0,Self-employed,Not Graduate,Rural,1,0
+59357.0,725.0,273040.0,Salaried,Not Graduate,Rural,3,0
+,769.0,210117.0,Salaried,Graduate,Urban,2,0
+23955.0,710.0,20000.0,Salaried,Not Graduate,Urban,0,1
+48737.0,815.0,253955.0,Salaried,Graduate,Semiurban,3,0
+98341.0,627.0,259177.0,Salaried,Graduate,Semiurban,1,0
+55853.0,542.0,154396.0,Salaried,Graduate,Urban,0,0
+62522.0,734.0,264011.0,Salaried,Graduate,Urban,3,0
+68373.0,622.0,233377.0,Salaried,Graduate,Urban,3,0
+118235.0,659.0,121732.0,Salaried,Graduate,Semiurban,1,1
+65213.0,547.0,288061.0,Self-employed,Graduate,Urban,4,0
+91255.0,613.0,72264.0,Salaried,Graduate,Rural,3,1
+50644.0,567.0,175134.0,Salaried,Graduate,Urban,0,0
+58774.0,647.0,166655.0,Salaried,Not Graduate,Semiurban,1,0
+65301.0,650.0,109838.0,Salaried,Graduate,Semiurban,4,0
+46421.0,687.0,205822.0,Salaried,Graduate,Urban,0,0
+60111.0,773.0,291381.0,Self-employed,Graduate,Rural,4,0
+86313.0,731.0,286058.0,Salaried,Not Graduate,Semiurban,2,0
+45791.0,558.0,241511.0,Salaried,,Rural,3,0
+65002.0,726.0,35847.0,Self-employed,Graduate,Semiurban,3,0
+82010.0,688.0,66444.0,Salaried,Graduate,Semiurban,2,0
+45213.0,673.0,194124.0,Salaried,Graduate,Urban,2,0
+91290.0,678.0,177090.0,Salaried,Graduate,Semiurban,2,1
+66749.0,695.0,137663.0,Salaried,Graduate,Semiurban,3,0
+61037.0,628.0,341952.0,Self-employed,Graduate,Semiurban,3,0
+16804.0,666.0,188998.0,Salaried,Not Graduate,Urban,2,0
+56033.0,769.0,226105.0,Self-employed,Graduate,Urban,2,0
+73918.0,627.0,263971.0,Salaried,Graduate,Urban,3,0
+106888.0,603.0,184671.0,Salaried,Graduate,Urban,3,0
+78629.0,675.0,400240.0,Salaried,Graduate,Semiurban,3,0
+92029.0,595.0,100068.0,Salaried,Not Graduate,Rural,2,1
+35981.0,551.0,128484.0,Salaried,Not Graduate,Urban,2,0
+61956.0,654.0,99860.0,Salaried,Graduate,Urban,2,0
+94298.0,789.0,312826.0,Salaried,Not Graduate,Urban,2,0
+43694.0,677.0,248177.0,Salaried,Graduate,Urban,0,0
+88165.0,693.0,133747.0,Self-employed,Graduate,Semiurban,2,1
+82600.0,520.0,106571.0,Salaried,Graduate,Urban,2,0
+71593.0,713.0,297716.0,Salaried,Graduate,Rural,0,0
+57111.0,687.0,210743.0,Self-employed,,Rural,4,0
+41329.0,630.0,299886.0,Salaried,Graduate,Semiurban,3,0
+107609.0,694.0,174887.0,Self-employed,Graduate,Rural,0,1
+80165.0,693.0,223481.0,Self-employed,Not Graduate,Semiurban,1,1
+73175.0,601.0,205519.0,Salaried,Graduate,Rural,2,0
+55092.0,705.0,126951.0,Salaried,Graduate,Urban,4,0
+65909.0,770.0,167748.0,Salaried,Not Graduate,Rural,2,1
+68953.0,663.0,79334.0,Salaried,Graduate,Urban,4,0
+74597.0,615.0,221999.0,Salaried,Graduate,Urban,0,0
+82624.0,667.0,244706.0,Salaried,Graduate,Rural,2,0
+46221.0,744.0,264164.0,Self-employed,Graduate,Urban,4,0
+29802.0,588.0,236656.0,Salaried,Graduate,Urban,4,0
+67023.0,723.0,169102.0,Salaried,Graduate,Urban,1,0
+23067.0,629.0,311918.0,Salaried,Graduate,Urban,3,0
+57232.0,698.0,255846.0,Self-employed,Graduate,Urban,0,0
+52779.0,638.0,298026.0,Self-employed,Not Graduate,Semiurban,0,0
+76802.0,637.0,303359.0,Self-employed,Not Graduate,Semiurban,4,0
+112582.0,794.0,169324.0,Self-employed,Graduate,Rural,3,0
+,574.0,212970.0,Salaried,Not Graduate,Urban,1,0
+119580.0,716.0,245838.0,Salaried,Not Graduate,Rural,4,1
+59406.0,810.0,82323.0,Salaried,Not Graduate,Semiurban,4,1
+73347.0,731.0,84207.0,Salaried,Not Graduate,Rural,0,0
+31044.0,580.0,69559.0,Salaried,Graduate,Rural,0,0
+88925.0,584.0,170811.0,Salaried,Graduate,Rural,1,0
+65995.0,624.0,151668.0,Self-employed,Not Graduate,Urban,3,0
+63525.0,692.0,57968.0,Salaried,Graduate,Semiurban,2,1
+18503.0,697.0,192695.0,Self-employed,Not Graduate,Rural,2,0
+66771.0,585.0,171872.0,Salaried,Not Graduate,Semiurban,2,0
+85300.0,615.0,280490.0,Salaried,Graduate,Urban,2,0
+59329.0,619.0,351103.0,Salaried,Graduate,Semiurban,3,0
+93181.0,666.0,218798.0,Self-employed,Not Graduate,Rural,0,0
+92189.0,829.0,120786.0,Self-employed,Graduate,Urban,2,0
+49614.0,610.0,234972.0,Salaried,Not Graduate,Semiurban,1,0
+103283.0,607.0,180791.0,Salaried,Not Graduate,Rural,3,0
+66087.0,595.0,159589.0,Salaried,Graduate,Semiurban,0,0
+66194.0,728.0,106764.0,Salaried,Graduate,Urban,0,1
+67376.0,677.0,140541.0,Salaried,Graduate,Semiurban,2,0
+66664.0,613.0,164888.0,Salaried,Not Graduate,Semiurban,2,0
+12000.0,653.0,248348.0,Self-employed,Graduate,Semiurban,2,0
+60548.0,621.0,223437.0,Salaried,Graduate,Semiurban,4,0
+32265.0,702.0,335174.0,Salaried,Graduate,Semiurban,3,0
+104032.0,850.0,237319.0,Self-employed,Graduate,Rural,1,1
+103066.0,721.0,216065.0,Salaried,Graduate,Rural,3,1
+85447.0,673.0,153970.0,Self-employed,Graduate,Rural,2,0
+59277.0,630.0,91816.0,Salaried,Not Graduate,Semiurban,1,1
+40808.0,579.0,131559.0,Salaried,Graduate,Urban,0,0
+49218.0,,120514.0,Self-employed,Not Graduate,Semiurban,0,0
+111623.0,731.0,20000.0,Salaried,Not Graduate,Urban,1,1
+48387.0,645.0,94266.0,Self-employed,Graduate,Semiurban,4,0
+12000.0,,316188.0,Self-employed,Graduate,Urban,2,0
+89724.0,682.0,211331.0,Salaried,Graduate,Semiurban,2,0
+,738.0,147995.0,Salaried,Graduate,Semiurban,1,0
+104821.0,702.0,213871.0,Salaried,Graduate,Semiurban,1,0
+89920.0,667.0,20000.0,Salaried,Graduate,Semiurban,3,1
+93836.0,608.0,203978.0,Salaried,Graduate,Urban,0,0
+66270.0,669.0,288587.0,Self-employed,Graduate,Urban,3,0
+15169.0,743.0,169705.0,Salaried,Graduate,Semiurban,4,0
+65669.0,642.0,29381.0,Salaried,Graduate,Rural,4,1
+79918.0,713.0,144815.0,Salaried,Graduate,Rural,1,0
+61754.0,599.0,288737.0,Self-employed,Graduate,Rural,4,0
+60660.0,739.0,201984.0,Self-employed,Graduate,Urban,1,0
+41861.0,703.0,59444.0,Salaried,Graduate,Urban,1,0
+40958.0,590.0,381248.0,Salaried,Graduate,Semiurban,1,0
+109116.0,663.0,73426.0,Self-employed,Graduate,Semiurban,0,1
+109984.0,750.0,159351.0,Salaried,Graduate,Semiurban,1,1
+64936.0,586.0,91822.0,Self-employed,Graduate,Rural,4,0
+71757.0,600.0,91940.0,Self-employed,Not Graduate,Semiurban,3,0
+41459.0,675.0,141567.0,Self-employed,Graduate,Semiurban,1,1
+80422.0,840.0,234073.0,Salaried,Graduate,Rural,1,1
+107232.0,630.0,289695.0,Salaried,Graduate,Urban,1,0
+28298.0,717.0,147176.0,Self-employed,Not Graduate,Rural,0,0
+76133.0,700.0,94138.0,Salaried,Not Graduate,Semiurban,0,1
+77937.0,636.0,220684.0,Self-employed,Graduate,Urban,4,0
+77663.0,692.0,223177.0,Salaried,Graduate,Rural,3,0
+104428.0,646.0,200432.0,Self-employed,Graduate,Rural,3,0
+113864.0,653.0,203438.0,Salaried,Not Graduate,Rural,1,0
+59396.0,555.0,170432.0,Salaried,Graduate,Urban,4,0
+81156.0,678.0,188343.0,Salaried,Not Graduate,Urban,0,0
+67022.0,747.0,164560.0,Salaried,Graduate,Semiurban,4,0
+49829.0,684.0,270971.0,Salaried,Graduate,Urban,2,0
+71500.0,762.0,369419.0,Self-employed,Graduate,Urban,1,0
+81116.0,724.0,195271.0,Salaried,Graduate,Semiurban,3,0
+70206.0,676.0,179441.0,Self-employed,Graduate,Urban,2,0
+43852.0,633.0,201748.0,Salaried,Not Graduate,Semiurban,1,0
+53875.0,644.0,124077.0,Salaried,Graduate,Semiurban,3,0
+54058.0,570.0,245023.0,Self-employed,Graduate,Urban,3,0
+44781.0,660.0,217500.0,Salaried,Not Graduate,Semiurban,3,0
+72525.0,691.0,144260.0,Self-employed,Not Graduate,Urban,2,0
+75035.0,809.0,256676.0,Self-employed,Not Graduate,Urban,1,0
+88508.0,720.0,181614.0,Salaried,Not Graduate,Semiurban,2,0
+44417.0,,97545.0,Self-employed,Graduate,Semiurban,4,0
+51141.0,572.0,209886.0,Salaried,Not Graduate,Urban,1,0
+102310.0,665.0,200144.0,Salaried,Graduate,Semiurban,4,0
+61052.0,741.0,261636.0,Salaried,Not Graduate,Semiurban,0,0
+65723.0,663.0,250681.0,Self-employed,Not Graduate,Semiurban,0,0
+60798.0,721.0,170716.0,Salaried,Graduate,Urban,1,0
+92193.0,666.0,139873.0,Salaried,Graduate,Semiurban,0,1
+93123.0,734.0,180148.0,Self-employed,Not Graduate,Semiurban,4,0
+91717.0,560.0,210881.0,Salaried,Not Graduate,Urban,1,0
+65638.0,800.0,221119.0,Self-employed,Graduate,Semiurban,0,0
+44062.0,597.0,205620.0,Salaried,Not Graduate,Rural,3,0
+111205.0,740.0,172285.0,Salaried,Graduate,Urban,4,1
+85551.0,660.0,264729.0,Salaried,Graduate,Semiurban,4,1
+54040.0,671.0,122684.0,Salaried,Graduate,Rural,0,1
+99172.0,662.0,390749.0,Salaried,Graduate,Urban,3,0
+52145.0,699.0,244861.0,Self-employed,Graduate,Rural,1,0
+98857.0,714.0,84164.0,Self-employed,Not Graduate,Semiurban,4,0
+100479.0,759.0,195744.0,Salaried,Graduate,Rural,3,0
+42884.0,786.0,245678.0,Salaried,Not Graduate,Rural,3,0
+78962.0,705.0,150304.0,Salaried,Not Graduate,Rural,4,0
+83773.0,809.0,52913.0,Salaried,Graduate,Semiurban,4,1
+127758.0,687.0,91680.0,Salaried,Not Graduate,Semiurban,0,1
+47185.0,761.0,226078.0,Salaried,Not Graduate,Urban,3,0
+99381.0,712.0,30858.0,Self-employed,Graduate,Urban,0,0
+65416.0,639.0,56806.0,Self-employed,Graduate,Rural,4,0
+35207.0,694.0,225631.0,Self-employed,Graduate,Semiurban,3,0
+62120.0,718.0,161083.0,Salaried,Graduate,Rural,0,0
+65059.0,678.0,120859.0,Salaried,Graduate,Urban,1,0
+39587.0,711.0,137948.0,Salaried,Graduate,Urban,4,0
+72492.0,745.0,54981.0,Salaried,,Urban,3,0
+87987.0,678.0,221179.0,Salaried,Not Graduate,Semiurban,1,0
+70717.0,459.0,111444.0,Self-employed,Not Graduate,Urban,4,0
+51996.0,806.0,134461.0,Salaried,Not Graduate,Urban,3,0
+61437.0,658.0,209477.0,Salaried,Graduate,Rural,0,0
+64891.0,618.0,158187.0,Salaried,Graduate,Rural,1,0
+70216.0,596.0,120104.0,Self-employed,Graduate,Rural,4,0
+91636.0,655.0,20000.0,Salaried,Graduate,Urban,1,1
+71527.0,638.0,211231.0,Self-employed,Graduate,Urban,0,0
+31335.0,625.0,186714.0,Salaried,Not Graduate,Semiurban,3,0
+51504.0,629.0,136022.0,Salaried,Graduate,Urban,4,0
+68985.0,720.0,91821.0,Self-employed,Graduate,Semiurban,2,0
+91979.0,832.0,181085.0,Salaried,Graduate,Rural,4,1
+96148.0,742.0,220840.0,Self-employed,Graduate,Urban,0,1
+107592.0,,188310.0,Salaried,Graduate,Rural,3,1
+68135.0,652.0,319236.0,Salaried,Graduate,Urban,3,0
+83319.0,688.0,239906.0,Salaried,Not Graduate,Urban,4,0
+30093.0,712.0,170881.0,Self-employed,Not Graduate,Urban,2,0
+75317.0,631.0,242754.0,Self-employed,Graduate,Rural,4,0
+39194.0,648.0,184136.0,Salaried,Graduate,Semiurban,0,0
+63499.0,744.0,183841.0,Salaried,Graduate,Rural,0,0
+137716.0,762.0,290191.0,Salaried,Graduate,Urban,3,0
+72285.0,685.0,103665.0,Salaried,Graduate,Rural,0,1
+44268.0,590.0,181981.0,Salaried,Graduate,Semiurban,4,0
+74787.0,658.0,281125.0,Salaried,Graduate,Semiurban,0,0
+52590.0,572.0,206264.0,Self-employed,Graduate,Rural,3,0
+41942.0,686.0,148630.0,Salaried,Graduate,Rural,2,0
+115475.0,699.0,34976.0,Salaried,Not Graduate,Semiurban,3,1
+90603.0,660.0,20000.0,Self-employed,,Urban,3,1
+73293.0,698.0,356475.0,Salaried,Graduate,Rural,2,0
+55596.0,711.0,206224.0,Self-employed,Graduate,Urban,2,0
+57541.0,699.0,130354.0,Salaried,Not Graduate,Rural,2,0
+102020.0,590.0,209704.0,Salaried,Graduate,Semiurban,3,1
+72358.0,661.0,99448.0,Salaried,Graduate,Urban,3,0
+12000.0,711.0,151848.0,Salaried,Graduate,Urban,2,0
+123103.0,798.0,100020.0,Salaried,Not Graduate,Semiurban,1,1
+69393.0,660.0,59872.0,Salaried,Not Graduate,Semiurban,0,1
+73241.0,721.0,20000.0,Salaried,Graduate,Rural,3,1
+91081.0,746.0,44199.0,Salaried,Graduate,Semiurban,1,1
+76170.0,665.0,266809.0,Salaried,Graduate,Urban,2,0
+82926.0,766.0,96115.0,Salaried,Graduate,Semiurban,4,1
+54831.0,770.0,225466.0,Self-employed,Graduate,Rural,3,0
+35485.0,784.0,261315.0,Salaried,Graduate,Rural,1,0
+71726.0,714.0,181409.0,Salaried,Graduate,Semiurban,2,0
+99359.0,850.0,154622.0,Salaried,Not Graduate,Rural,1,1
+49453.0,634.0,191307.0,Salaried,Graduate,Urban,3,0
+47527.0,839.0,144587.0,Salaried,Graduate,Semiurban,0,0
+94304.0,738.0,282332.0,Self-employed,Not Graduate,Rural,4,0
+54026.0,781.0,339505.0,Salaried,Not Graduate,Semiurban,4,0
+55147.0,656.0,303234.0,Salaried,Graduate,Urban,1,0
+56045.0,743.0,20000.0,Salaried,Graduate,Semiurban,1,1
+63440.0,787.0,142853.0,Salaried,Graduate,Urban,2,0
+27233.0,598.0,180354.0,Self-employed,Not Graduate,Urban,3,0
+52056.0,668.0,219360.0,Salaried,Graduate,Urban,3,0
+70529.0,519.0,33178.0,Salaried,,Rural,0,0
+70358.0,667.0,31807.0,Self-employed,Graduate,Urban,3,0
+92792.0,619.0,291077.0,Salaried,Graduate,Semiurban,0,0
+109145.0,664.0,132475.0,Self-employed,Graduate,Rural,1,1
+101300.0,850.0,53570.0,Salaried,Graduate,Rural,3,1
+86952.0,809.0,86191.0,Salaried,Graduate,Semiurban,4,0
+61430.0,572.0,213190.0,Salaried,Not Graduate,Semiurban,3,0
+50046.0,722.0,110083.0,Salaried,Graduate,Urban,0,0
+65429.0,740.0,200538.0,Salaried,Not Graduate,Semiurban,3,0
+79054.0,655.0,96808.0,Salaried,Graduate,Urban,0,0
+84727.0,693.0,31743.0,Salaried,Graduate,Urban,1,1
+79954.0,701.0,301072.0,Salaried,Graduate,Urban,0,1
+62092.0,579.0,213846.0,Salaried,Graduate,Semiurban,4,0
+83885.0,603.0,151631.0,Salaried,Graduate,Urban,1,0
+95261.0,693.0,135684.0,Salaried,Not Graduate,Urban,2,0
+86124.0,687.0,304517.0,Self-employed,Graduate,Rural,3,0
+64232.0,627.0,230280.0,Salaried,Graduate,Urban,4,0
+44988.0,620.0,277479.0,Self-employed,Graduate,Semiurban,4,0
+44418.0,673.0,130386.0,Salaried,Graduate,Semiurban,0,0
+48651.0,746.0,184307.0,Salaried,Graduate,Semiurban,1,0
+71170.0,674.0,214187.0,Salaried,Graduate,Urban,2,0
+77475.0,802.0,133244.0,Salaried,Graduate,Urban,3,1
+31051.0,628.0,171880.0,Salaried,Not Graduate,Rural,1,0
+52904.0,694.0,130393.0,Salaried,Graduate,Semiurban,1,0
+70839.0,653.0,213920.0,Self-employed,Graduate,Urban,3,0
+43408.0,724.0,67681.0,Salaried,Graduate,Urban,2,0
+75414.0,621.0,228617.0,Salaried,Graduate,Semiurban,3,0
+57622.0,825.0,206411.0,Salaried,,Urban,1,1
+47638.0,553.0,162719.0,Salaried,Not Graduate,Semiurban,2,0
+66277.0,809.0,218209.0,Self-employed,Not Graduate,Semiurban,0,0
+74415.0,687.0,148980.0,Salaried,Not Graduate,Semiurban,0,0
+44635.0,721.0,123039.0,Salaried,Graduate,Rural,0,0
+59177.0,780.0,226217.0,Salaried,Graduate,Semiurban,0,0
+76224.0,744.0,229896.0,Salaried,Graduate,Rural,1,0
+46710.0,625.0,136882.0,Self-employed,Not Graduate,Semiurban,0,1
+25214.0,725.0,129591.0,Salaried,Not Graduate,Semiurban,0,0
+28122.0,820.0,164447.0,Self-employed,Graduate,Semiurban,4,0
+,613.0,133080.0,Salaried,Graduate,Semiurban,4,0
+33358.0,839.0,309635.0,Salaried,Graduate,Urban,1,0
+56655.0,709.0,206900.0,Salaried,Not Graduate,Rural,4,0
+104959.0,648.0,181241.0,Salaried,Graduate,Rural,0,1
+31914.0,613.0,100718.0,Salaried,Graduate,Urban,0,0
+58217.0,663.0,242814.0,Salaried,Graduate,Semiurban,1,0
+116175.0,533.0,128014.0,Self-employed,Graduate,Rural,1,0
+74795.0,649.0,124516.0,Self-employed,Graduate,Rural,0,0
+56175.0,660.0,245672.0,Salaried,Graduate,Semiurban,4,0
+61235.0,599.0,212922.0,Salaried,Not Graduate,Urban,4,0
+75305.0,736.0,20000.0,Salaried,Graduate,Semiurban,1,1
+105699.0,664.0,166589.0,Salaried,Not Graduate,Urban,1,0
+52260.0,,190669.0,Salaried,Graduate,Semiurban,3,0
+46817.0,656.0,151134.0,Salaried,Graduate,Semiurban,4,0
+31909.0,707.0,193631.0,Salaried,Graduate,Semiurban,1,0
+67474.0,685.0,26177.0,Salaried,Graduate,Urban,3,1
+31264.0,627.0,20000.0,Salaried,Graduate,Semiurban,0,0
+53869.0,689.0,97085.0,Salaried,Graduate,Semiurban,2,1
+43192.0,676.0,203991.0,Salaried,Graduate,Urban,4,0
+90779.0,595.0,20000.0,Salaried,Graduate,Urban,2,1
+52798.0,658.0,108299.0,Self-employed,Not Graduate,Urban,3,0
+74526.0,723.0,20000.0,Salaried,Graduate,Rural,3,1
+26502.0,723.0,159377.0,Self-employed,Graduate,Semiurban,3,0
+68156.0,663.0,346421.0,Self-employed,Graduate,Semiurban,3,0
+36124.0,731.0,161540.0,Salaried,Graduate,Semiurban,4,0
+54784.0,607.0,170862.0,Self-employed,Not Graduate,Rural,0,0
+118069.0,609.0,251335.0,Self-employed,Graduate,Semiurban,4,0
+87372.0,661.0,181811.0,Self-employed,Not Graduate,Urban,4,0
+61918.0,792.0,161726.0,Self-employed,Not Graduate,Urban,4,0
+141775.0,692.0,258765.0,Salaried,Graduate,Urban,1,1
+43036.0,659.0,220110.0,Salaried,Graduate,Rural,2,0
+92965.0,796.0,204533.0,Self-employed,Graduate,Semiurban,1,1
+28216.0,658.0,168204.0,Self-employed,Not Graduate,Rural,4,0
+59146.0,848.0,150585.0,Salaried,Graduate,Semiurban,2,0
+32653.0,642.0,257960.0,Salaried,Graduate,Rural,1,0
+71175.0,604.0,151401.0,Salaried,Graduate,Rural,3,0
+66343.0,668.0,284656.0,Self-employed,Not Graduate,Semiurban,0,0
+57616.0,661.0,90993.0,Salaried,Not Graduate,Urban,1,0
+91209.0,619.0,301872.0,Salaried,Graduate,Urban,1,0
+51390.0,850.0,220123.0,Salaried,Graduate,Semiurban,1,0
+72844.0,,97675.0,Salaried,Not Graduate,Rural,2,0
+84693.0,715.0,223263.0,Self-employed,Not Graduate,Semiurban,0,1
+29403.0,645.0,124724.0,Salaried,Graduate,Urban,4,0
+47038.0,637.0,182841.0,Salaried,Graduate,Semiurban,2,0
+66293.0,757.0,138637.0,Salaried,Graduate,Semiurban,1,1
+80124.0,554.0,168702.0,Self-employed,Graduate,Urban,0,0
+99110.0,594.0,260022.0,Salaried,Graduate,Rural,4,0
+59819.0,661.0,224073.0,Salaried,Graduate,Semiurban,4,0
+57405.0,781.0,84344.0,Salaried,Not Graduate,Urban,2,0
+44058.0,652.0,89212.0,Self-employed,Graduate,Urban,1,0
+72920.0,711.0,203016.0,Self-employed,Graduate,Semiurban,2,0
+57869.0,682.0,209171.0,Salaried,Graduate,Semiurban,4,0
+58423.0,777.0,122672.0,Salaried,Graduate,Urban,1,0
+62747.0,561.0,315262.0,Self-employed,Graduate,Semiurban,3,0
+78239.0,735.0,249147.0,Salaried,Graduate,Semiurban,4,1
+51470.0,665.0,126826.0,Salaried,Graduate,Urban,3,0
+46468.0,749.0,118608.0,Self-employed,Graduate,Semiurban,4,0
+75361.0,619.0,160636.0,Self-employed,Not Graduate,Semiurban,4,0
+12000.0,682.0,151792.0,Self-employed,Not Graduate,Urban,0,0
+50512.0,672.0,286773.0,Self-employed,Graduate,Urban,1,0
+37369.0,605.0,263684.0,Salaried,Graduate,Urban,0,0
+93878.0,584.0,182981.0,Salaried,Graduate,Semiurban,2,1
+54418.0,,237622.0,Salaried,Not Graduate,Rural,2,0
+51543.0,690.0,249953.0,Salaried,Not Graduate,Semiurban,0,0
+63833.0,623.0,184952.0,Salaried,Graduate,Rural,2,0
+50711.0,655.0,214223.0,Salaried,Graduate,Urban,0,0
+55336.0,539.0,230506.0,Self-employed,Graduate,Semiurban,2,0
+67331.0,652.0,221446.0,Salaried,Graduate,Semiurban,1,0
+54871.0,757.0,113802.0,Self-employed,Graduate,Rural,4,0
+54699.0,733.0,122395.0,Salaried,Graduate,Rural,3,0
+40756.0,673.0,155469.0,Salaried,Graduate,Semiurban,3,0
+37309.0,698.0,119934.0,Salaried,Graduate,Semiurban,4,0
+66455.0,618.0,54786.0,Salaried,Graduate,Rural,0,0
+72358.0,802.0,237456.0,Salaried,Graduate,Rural,1,0
+30724.0,835.0,209445.0,Salaried,Not Graduate,Rural,3,0
+83239.0,692.0,66154.0,Salaried,Graduate,Urban,3,0
+83337.0,850.0,159522.0,Salaried,Graduate,Urban,0,1
+88393.0,629.0,164336.0,Salaried,Not Graduate,Semiurban,1,0
+72197.0,586.0,195465.0,Salaried,Graduate,Rural,1,0
+80290.0,627.0,88037.0,Salaried,Graduate,Urban,0,0
+117441.0,664.0,64910.0,Salaried,Graduate,Urban,3,1
+57763.0,850.0,224177.0,Salaried,Graduate,Semiurban,0,1
+39903.0,659.0,49613.0,Salaried,Not Graduate,Urban,4,0
+28183.0,616.0,160224.0,Salaried,Graduate,Rural,2,0
+107136.0,613.0,152283.0,Self-employed,Graduate,Urban,3,1
+107451.0,766.0,169521.0,Self-employed,Graduate,Rural,2,0
+42810.0,755.0,201481.0,Salaried,Not Graduate,Urban,4,0
+47544.0,644.0,315879.0,Salaried,Not Graduate,Semiurban,1,0
+57224.0,539.0,44043.0,Salaried,Graduate,Semiurban,2,0
+94382.0,595.0,254509.0,Salaried,Graduate,Urban,0,0
+34105.0,809.0,20000.0,Salaried,Graduate,Semiurban,4,1
+17801.0,732.0,298465.0,Salaried,Not Graduate,Rural,2,0
+117020.0,685.0,20000.0,Self-employed,Graduate,Semiurban,0,1
+72497.0,820.0,387094.0,Salaried,Graduate,Urban,4,0
+75906.0,827.0,146870.0,Salaried,Graduate,Semiurban,4,1
+60077.0,677.0,289683.0,Self-employed,Not Graduate,Urban,0,0
+76179.0,679.0,272153.0,Salaried,Graduate,Semiurban,4,0
+28659.0,636.0,142898.0,Salaried,Graduate,Semiurban,3,0
+44818.0,659.0,149421.0,Salaried,Not Graduate,Semiurban,1,0
+67524.0,569.0,108841.0,Salaried,Graduate,Urban,3,0
+12000.0,568.0,246926.0,Self-employed,Graduate,Urban,3,0
+57740.0,551.0,144005.0,Salaried,Graduate,Urban,2,0
+56260.0,761.0,110386.0,Salaried,Graduate,Semiurban,3,0
+57735.0,563.0,225668.0,Salaried,Graduate,Semiurban,0,0
+51774.0,826.0,103740.0,Salaried,Graduate,Semiurban,4,1
+41099.0,625.0,152037.0,Salaried,Graduate,Urban,4,0
+21271.0,810.0,189104.0,Salaried,Graduate,Urban,1,0
+68474.0,653.0,125393.0,Salaried,Not Graduate,Semiurban,2,1
+57797.0,563.0,138218.0,Salaried,Graduate,Semiurban,1,0
+31993.0,776.0,310474.0,Self-employed,Not Graduate,Rural,1,0
+66501.0,785.0,162640.0,Self-employed,Graduate,Urban,1,0
+57921.0,612.0,149432.0,Self-employed,Graduate,Urban,4,0
+53935.0,655.0,165114.0,Salaried,Graduate,Urban,3,0
+13235.0,612.0,218629.0,Self-employed,Graduate,Semiurban,4,0
+81386.0,671.0,92122.0,Self-employed,Graduate,Semiurban,3,0
+35407.0,688.0,216313.0,Salaried,Graduate,Urban,3,0
+66518.0,654.0,201745.0,Salaried,Graduate,Urban,0,0
+45602.0,544.0,27964.0,Salaried,Not Graduate,Semiurban,4,0
+55671.0,636.0,332512.0,Self-employed,Graduate,Urban,3,0
+92655.0,733.0,304169.0,Self-employed,Not Graduate,Semiurban,0,0
+77759.0,664.0,111952.0,Self-employed,Graduate,Urban,0,1
+92121.0,655.0,84594.0,Salaried,Graduate,Urban,3,0
+72929.0,610.0,199384.0,Self-employed,Graduate,Urban,1,0
+74507.0,634.0,58802.0,Salaried,Not Graduate,Rural,1,1
+22253.0,786.0,295964.0,Salaried,Graduate,Urban,1,0
+57379.0,595.0,140181.0,Salaried,Not Graduate,Urban,4,0
+59602.0,734.0,317854.0,Self-employed,Not Graduate,Rural,1,0
+94368.0,684.0,109926.0,Self-employed,Graduate,Urban,1,1
+52850.0,698.0,170463.0,Salaried,Not Graduate,Urban,1,0
+71357.0,625.0,287713.0,Salaried,Not Graduate,Urban,0,0
+70418.0,654.0,152525.0,Salaried,Not Graduate,Semiurban,0,1
+92784.0,680.0,203128.0,Salaried,Graduate,Semiurban,2,1
+61790.0,641.0,272876.0,Self-employed,Not Graduate,Rural,0,0
+84867.0,,132736.0,Salaried,Graduate,Rural,3,0
+24083.0,714.0,72752.0,Salaried,Not Graduate,Semiurban,2,0
+26264.0,843.0,56010.0,Salaried,Not Graduate,Urban,2,0
+12000.0,701.0,229592.0,Salaried,Graduate,Rural,1,0
+83864.0,537.0,213046.0,Self-employed,Graduate,Rural,3,0
+81168.0,767.0,270241.0,Salaried,Graduate,Rural,2,0
+86524.0,665.0,156706.0,Salaried,Not Graduate,Urban,0,1
+48743.0,831.0,58387.0,Self-employed,Not Graduate,Semiurban,2,1
+51475.0,790.0,20000.0,Salaried,Not Graduate,Semiurban,0,1
+62095.0,642.0,423777.0,Salaried,Not Graduate,Rural,2,0
+99649.0,734.0,224788.0,Salaried,Graduate,Urban,2,0
+105652.0,635.0,191627.0,Self-employed,Not Graduate,Rural,2,0
+84051.0,680.0,203684.0,Salaried,Graduate,Semiurban,1,0
+72944.0,731.0,58336.0,Salaried,Graduate,Rural,2,1
+97049.0,763.0,112436.0,Salaried,Graduate,Semiurban,3,1
+58860.0,747.0,328183.0,Salaried,Graduate,Rural,4,0
+55617.0,686.0,235960.0,Salaried,Graduate,Urban,4,0
+61903.0,850.0,115094.0,Salaried,Not Graduate,Urban,0,1
+41511.0,653.0,75721.0,Salaried,Graduate,Urban,3,0
+60800.0,559.0,136166.0,Salaried,Not Graduate,Rural,0,0
+38182.0,574.0,153188.0,Salaried,Graduate,Urban,2,0
+89600.0,791.0,354177.0,Salaried,Not Graduate,Semiurban,3,0
+78048.0,674.0,163997.0,Salaried,Graduate,Rural,2,0
+99309.0,692.0,78888.0,Self-employed,Not Graduate,Rural,4,0
+25897.0,639.0,175019.0,Salaried,Graduate,Semiurban,4,0
+110641.0,646.0,202469.0,Self-employed,Graduate,Rural,4,1
+27261.0,621.0,71154.0,Self-employed,Graduate,Urban,3,0
+36241.0,715.0,214184.0,Self-employed,Graduate,Semiurban,3,0
+50100.0,673.0,282758.0,Salaried,Graduate,Semiurban,4,0
+96385.0,713.0,191787.0,Salaried,Graduate,Rural,1,1
+70414.0,705.0,112249.0,Salaried,Graduate,Urban,1,1
+59148.0,648.0,135046.0,Salaried,Not Graduate,Urban,1,0
+45977.0,571.0,38999.0,Salaried,Graduate,Semiurban,3,1
+31978.0,564.0,168624.0,Salaried,Graduate,Semiurban,1,0
+92183.0,850.0,206416.0,Salaried,Graduate,Rural,0,1
+84167.0,791.0,103786.0,Self-employed,Graduate,Semiurban,3,0
+97459.0,781.0,344875.0,Salaried,Graduate,Rural,3,0
+74524.0,629.0,247344.0,Self-employed,Graduate,Semiurban,2,0
+12000.0,681.0,27614.0,Self-employed,Graduate,Rural,4,1
+35130.0,619.0,29358.0,Salaried,Graduate,Semiurban,3,0
+76157.0,582.0,96358.0,Salaried,Graduate,Urban,4,0
+56127.0,636.0,313721.0,Salaried,Graduate,Urban,1,0
+51588.0,779.0,255728.0,Self-employed,Not Graduate,Rural,0,0
+38523.0,743.0,318016.0,Self-employed,Graduate,Urban,1,0
+87742.0,607.0,180868.0,Salaried,Not Graduate,Semiurban,4,0
+75949.0,656.0,162193.0,Salaried,Graduate,Urban,4,0
+77029.0,736.0,73962.0,Salaried,Graduate,Rural,0,0
+49794.0,637.0,209723.0,Self-employed,Graduate,Urban,4,0
+69231.0,686.0,163326.0,Self-employed,Not Graduate,Semiurban,2,0
+32894.0,710.0,160053.0,Self-employed,Graduate,Semiurban,4,0
+61884.0,709.0,317534.0,Salaried,Graduate,Urban,3,0
+12000.0,699.0,169261.0,Salaried,Not Graduate,Semiurban,0,0
+27365.0,631.0,293133.0,Salaried,Graduate,Rural,2,0
+57265.0,639.0,45014.0,Salaried,Graduate,Semiurban,0,0
+122003.0,595.0,408490.0,Salaried,Graduate,Rural,1,0
+21782.0,563.0,148272.0,Self-employed,Graduate,Rural,3,0
+35154.0,671.0,240111.0,Self-employed,Not Graduate,Semiurban,3,0
+70203.0,741.0,253633.0,Salaried,Graduate,Semiurban,3,0
+107466.0,576.0,137725.0,Salaried,Graduate,Rural,3,0
+69852.0,700.0,249618.0,Salaried,Graduate,Semiurban,0,0
+81851.0,739.0,254035.0,Self-employed,Not Graduate,Semiurban,2,0
+56898.0,542.0,119383.0,Self-employed,Graduate,Rural,2,0
+52745.0,660.0,120389.0,Salaried,Graduate,Rural,2,0
+66972.0,803.0,183851.0,Salaried,Not Graduate,Semiurban,1,1
+49201.0,721.0,170183.0,Salaried,Graduate,Urban,3,0
+82382.0,540.0,298416.0,Salaried,Not Graduate,Semiurban,3,0
+26449.0,729.0,239727.0,Salaried,Not Graduate,Rural,2,0
+86360.0,624.0,174014.0,Salaried,Graduate,Urban,0,0
+65944.0,732.0,231517.0,Salaried,Not Graduate,Rural,0,0
+59847.0,628.0,20000.0,Salaried,Not Graduate,Semiurban,1,0
+25568.0,676.0,127699.0,Salaried,Graduate,Urban,2,0
+41485.0,640.0,204465.0,Self-employed,Graduate,Semiurban,4,0
+93768.0,680.0,274806.0,Salaried,Not Graduate,Semiurban,3,1
+59994.0,637.0,196980.0,Salaried,Graduate,Rural,2,0
+71682.0,663.0,303950.0,Self-employed,Graduate,Urban,1,0
+43891.0,592.0,253775.0,Salaried,Graduate,Rural,0,0
+64303.0,717.0,138492.0,Salaried,Not Graduate,Urban,0,0
+32068.0,693.0,168097.0,Salaried,Not Graduate,Rural,0,0
+67397.0,559.0,214716.0,Self-employed,Not Graduate,Rural,4,0
+73895.0,754.0,141866.0,Salaried,Graduate,Urban,0,0
+72695.0,667.0,310160.0,Salaried,Not Graduate,Rural,4,0
+43314.0,692.0,85758.0,Salaried,Graduate,Semiurban,2,1
+56791.0,737.0,206869.0,Salaried,Graduate,Semiurban,3,0
+77893.0,705.0,242513.0,Salaried,Graduate,Rural,4,0
+59925.0,767.0,153357.0,Salaried,Graduate,Rural,3,0
+58105.0,658.0,134202.0,Salaried,Graduate,Semiurban,0,1
+110683.0,758.0,173533.0,Salaried,Graduate,Rural,4,0
+42176.0,689.0,249020.0,Salaried,Graduate,Urban,0,0
+90930.0,718.0,137513.0,Salaried,Not Graduate,Urban,2,0
+37288.0,710.0,89142.0,Salaried,Graduate,Urban,3,0
+80715.0,773.0,277800.0,Salaried,Not Graduate,Urban,1,1
+81996.0,734.0,213940.0,Self-employed,Graduate,Semiurban,3,0
+52751.0,647.0,265668.0,Salaried,Graduate,Urban,3,0
+35781.0,632.0,244543.0,Salaried,Not Graduate,Semiurban,4,0
+17710.0,676.0,365291.0,Self-employed,Graduate,Urban,4,0
+50237.0,623.0,274773.0,Self-employed,Not Graduate,Urban,1,0
+77629.0,601.0,118453.0,Salaried,Not Graduate,Rural,3,1
+39137.0,520.0,219973.0,Self-employed,Graduate,Urban,4,0
+67327.0,564.0,132613.0,Salaried,Graduate,Semiurban,0,0
+29566.0,829.0,141399.0,Self-employed,Graduate,Rural,3,0
+59387.0,631.0,59937.0,Salaried,Not Graduate,Semiurban,4,0
+37471.0,823.0,155680.0,Salaried,Graduate,Rural,0,0
+63128.0,710.0,226328.0,Self-employed,Not Graduate,Rural,3,0
+52974.0,676.0,174388.0,Salaried,Not Graduate,Urban,0,0
+36431.0,567.0,86554.0,Self-employed,Graduate,Semiurban,2,0
+49187.0,680.0,50543.0,Salaried,Not Graduate,Urban,4,0
+42580.0,822.0,359507.0,Salaried,Graduate,Semiurban,4,0
+33466.0,797.0,207639.0,Self-employed,Graduate,Semiurban,3,0
+90986.0,701.0,109954.0,Salaried,Graduate,Semiurban,3,1
+56356.0,594.0,219252.0,Self-employed,Not Graduate,Rural,1,0
+12147.0,608.0,366081.0,Self-employed,Graduate,Semiurban,4,0
+50041.0,616.0,232739.0,Salaried,Not Graduate,Rural,3,0
+86953.0,776.0,20000.0,Salaried,Graduate,Semiurban,4,1
+46727.0,802.0,405445.0,Salaried,Graduate,Urban,3,0
+100946.0,695.0,22814.0,Salaried,Not Graduate,Urban,0,1
+44440.0,657.0,162489.0,Salaried,Not Graduate,Semiurban,2,0
+77082.0,796.0,83661.0,Salaried,Graduate,Semiurban,3,1
+89879.0,607.0,117100.0,Self-employed,Graduate,Urban,3,0
+75805.0,684.0,204175.0,Salaried,Graduate,Semiurban,1,0
+32012.0,715.0,20000.0,Salaried,Graduate,Urban,0,1
+42381.0,615.0,172329.0,Salaried,Not Graduate,Semiurban,4,0
+93082.0,632.0,277524.0,Salaried,Graduate,Semiurban,4,0
+45689.0,626.0,108325.0,Salaried,Graduate,Urban,4,0
+88416.0,786.0,61826.0,Salaried,Not Graduate,Urban,3,1
+54673.0,824.0,168159.0,Salaried,Graduate,Urban,4,0
+68394.0,689.0,151241.0,Salaried,Not Graduate,Semiurban,2,0
+31733.0,660.0,129406.0,Self-employed,Graduate,Rural,3,0
+50402.0,635.0,78991.0,Self-employed,Graduate,Urban,2,0
+43993.0,680.0,224131.0,Salaried,Graduate,Semiurban,3,0
+,639.0,230597.0,Self-employed,Graduate,Semiurban,0,0
+67237.0,673.0,89420.0,Self-employed,Not Graduate,Semiurban,1,1
+76104.0,711.0,101183.0,Salaried,Graduate,Urban,1,1
+53227.0,650.0,191602.0,Self-employed,Graduate,Urban,2,0
+42674.0,666.0,97977.0,Salaried,Graduate,Rural,4,0
+69385.0,666.0,195186.0,Salaried,Graduate,Rural,0,0
+40290.0,656.0,304784.0,Salaried,Graduate,Semiurban,3,0
+90882.0,647.0,174915.0,Self-employed,Graduate,Semiurban,4,0
+62251.0,737.0,76843.0,Self-employed,Graduate,Urban,3,1
+57173.0,547.0,213329.0,Self-employed,Not Graduate,Urban,3,0
+76092.0,798.0,164899.0,Self-employed,Graduate,Urban,0,0
+63167.0,690.0,167237.0,Salaried,Graduate,Rural,3,0
+25207.0,726.0,220402.0,Salaried,Graduate,Urban,1,0
+39526.0,734.0,238738.0,Salaried,Not Graduate,Urban,1,0
+90385.0,627.0,183018.0,Salaried,Graduate,Urban,4,0
+67013.0,611.0,174842.0,Salaried,Graduate,Urban,3,0
+24642.0,603.0,355401.0,Self-employed,Graduate,Semiurban,4,0
+73451.0,661.0,282047.0,Salaried,Graduate,Semiurban,2,0
+51578.0,732.0,250851.0,Salaried,Graduate,Semiurban,1,0
+44012.0,636.0,191153.0,Self-employed,Graduate,Semiurban,4,1
+37523.0,726.0,94512.0,Self-employed,Not Graduate,Semiurban,3,0
+88998.0,502.0,275828.0,Salaried,Graduate,Rural,4,0
+17828.0,651.0,192265.0,Salaried,Not Graduate,Urban,0,0
+44899.0,768.0,130941.0,Self-employed,Graduate,Urban,2,0
+67883.0,667.0,159333.0,Salaried,Graduate,Rural,4,0
+102881.0,618.0,97874.0,Salaried,Graduate,Semiurban,4,0
+,631.0,269873.0,Salaried,Graduate,Semiurban,3,0
+44695.0,453.0,238058.0,Salaried,Not Graduate,Urban,0,0
+101704.0,604.0,195439.0,Salaried,Graduate,Urban,2,0
+32477.0,759.0,176363.0,Salaried,Not Graduate,Urban,0,0
+71368.0,636.0,122143.0,Salaried,Graduate,Rural,4,0
+76707.0,645.0,20000.0,Salaried,Graduate,Semiurban,3,1
+43853.0,505.0,59901.0,Salaried,Graduate,Urban,0,0
+81742.0,558.0,116875.0,Salaried,Not Graduate,Urban,3,0
+52667.0,769.0,104098.0,Salaried,Graduate,Urban,3,0
+81683.0,726.0,204596.0,Salaried,Not Graduate,Urban,0,1
+20850.0,583.0,248977.0,Self-employed,Graduate,Semiurban,0,0
+73039.0,633.0,169083.0,Salaried,Graduate,Semiurban,1,0
+55109.0,678.0,299758.0,Salaried,Not Graduate,Rural,0,0
+92593.0,590.0,113454.0,Salaried,Graduate,Semiurban,2,0
+63944.0,530.0,168479.0,Salaried,Not Graduate,Rural,4,0
+94982.0,668.0,175666.0,Salaried,Graduate,Rural,0,1
+77183.0,723.0,272836.0,Salaried,Not Graduate,Rural,3,0
+61940.0,724.0,189000.0,Self-employed,Graduate,Rural,2,0
+83904.0,746.0,191353.0,Self-employed,Not Graduate,Urban,4,0
+84057.0,563.0,39338.0,Salaried,Graduate,Urban,2,0
+76326.0,684.0,103508.0,Salaried,Not Graduate,Urban,3,0
+12000.0,660.0,273156.0,Self-employed,Graduate,Semiurban,4,0
+41419.0,673.0,20000.0,Self-employed,Not Graduate,Semiurban,0,1
+98219.0,664.0,294154.0,Salaried,Not Graduate,Urban,1,0
+34857.0,630.0,222471.0,Self-employed,,Rural,1,0
+86179.0,454.0,116461.0,Self-employed,Graduate,Rural,0,0
+81955.0,767.0,109276.0,Self-employed,Graduate,Semiurban,3,1
+47582.0,705.0,341156.0,Salaried,Not Graduate,Semiurban,0,0
+17114.0,569.0,299969.0,Self-employed,Graduate,Urban,1,0
+51346.0,715.0,169848.0,Salaried,Graduate,Semiurban,0,0
+114872.0,646.0,191440.0,Salaried,Graduate,Urban,3,0
+44281.0,649.0,125075.0,Salaried,Graduate,Semiurban,3,0
+45938.0,622.0,191457.0,Salaried,Graduate,Urban,2,0
+41058.0,720.0,122718.0,Self-employed,Graduate,Urban,2,0
+94155.0,620.0,173324.0,Salaried,Graduate,Semiurban,2,0
+59170.0,598.0,333878.0,Salaried,Graduate,Semiurban,0,0
+49978.0,765.0,171873.0,Salaried,Not Graduate,Urban,1,0
+98923.0,667.0,90918.0,Salaried,Graduate,Rural,4,1
+78908.0,669.0,63858.0,Salaried,Not Graduate,Urban,0,1
+42937.0,732.0,190805.0,Salaried,Graduate,Rural,3,0
+35634.0,630.0,115324.0,Salaried,Graduate,Urban,0,0
+92796.0,645.0,200961.0,Salaried,Graduate,Urban,0,0
+65403.0,703.0,42342.0,Salaried,Graduate,Rural,1,1
+27822.0,564.0,238671.0,Salaried,Not Graduate,Semiurban,1,0
+22205.0,697.0,89886.0,Salaried,Graduate,Semiurban,1,0
+38215.0,623.0,183935.0,Self-employed,Graduate,Semiurban,4,0
+35252.0,744.0,151244.0,Self-employed,Graduate,Semiurban,4,0
+15894.0,721.0,326063.0,Self-employed,Graduate,Rural,3,0
+38612.0,711.0,194577.0,Salaried,Not Graduate,Urban,0,0
+42942.0,559.0,345365.0,Salaried,Graduate,Rural,4,0
+53896.0,672.0,227663.0,Self-employed,Graduate,Rural,4,0
+105630.0,592.0,301160.0,Salaried,Graduate,Rural,0,0
+58596.0,677.0,162252.0,Salaried,Not Graduate,Rural,1,0
+60978.0,506.0,209368.0,Salaried,Graduate,Semiurban,3,0
+77222.0,564.0,283585.0,Salaried,Graduate,Semiurban,0,0
+59304.0,769.0,256922.0,Salaried,Not Graduate,Semiurban,0,0
+74604.0,708.0,225134.0,Salaried,Graduate,Rural,3,0
+71735.0,653.0,152126.0,Salaried,Not Graduate,Semiurban,1,0
+67942.0,612.0,166504.0,Salaried,Graduate,Semiurban,2,0
+131395.0,599.0,276701.0,Salaried,Not Graduate,Rural,3,0
+86867.0,695.0,294402.0,Self-employed,Graduate,Urban,2,0
+39039.0,654.0,129607.0,Self-employed,Graduate,Rural,3,0
+73885.0,796.0,116780.0,Salaried,Graduate,Rural,0,0
+45998.0,666.0,103149.0,Salaried,Graduate,Urban,0,0
+75710.0,684.0,250525.0,Salaried,Graduate,Urban,1,0
+31996.0,576.0,100995.0,Salaried,Graduate,Semiurban,1,0
+38413.0,653.0,249496.0,Self-employed,Graduate,Urban,1,0
+73254.0,693.0,226384.0,Salaried,Not Graduate,Rural,3,0
+88944.0,652.0,133667.0,Salaried,Graduate,Urban,0,1
+77063.0,644.0,312928.0,Self-employed,Not Graduate,Urban,0,0
+85499.0,705.0,55708.0,Salaried,Graduate,Urban,1,0
+73972.0,794.0,321060.0,Salaried,Graduate,Rural,1,0
+69140.0,691.0,207105.0,Self-employed,Not Graduate,Semiurban,0,0
+52911.0,766.0,20000.0,Salaried,Not Graduate,Rural,0,1
+84512.0,727.0,315310.0,Salaried,Not Graduate,Rural,2,0
+89597.0,761.0,262638.0,Self-employed,Graduate,Semiurban,0,0
+,634.0,143602.0,Salaried,Graduate,Urban,0,0
+62194.0,664.0,97999.0,Salaried,Not Graduate,Urban,4,0
+103194.0,665.0,46629.0,Salaried,Graduate,Rural,0,1
+64510.0,721.0,385313.0,Salaried,Graduate,Urban,0,0
+66816.0,739.0,101513.0,Salaried,Graduate,Rural,0,1
+76621.0,689.0,72595.0,Salaried,Not Graduate,Rural,2,1
+62653.0,746.0,202773.0,Salaried,Not Graduate,Semiurban,3,0
+45312.0,638.0,40779.0,Salaried,Not Graduate,Semiurban,3,0
+74071.0,746.0,96568.0,Salaried,Not Graduate,Rural,3,0
+64070.0,756.0,264572.0,Self-employed,Graduate,Rural,0,0
+109214.0,731.0,219458.0,Salaried,Graduate,Semiurban,1,0
+83923.0,690.0,147159.0,Salaried,Graduate,Semiurban,3,1
+50708.0,733.0,181556.0,Self-employed,,Semiurban,3,0
+,613.0,142390.0,Salaried,Graduate,Semiurban,1,0
+72389.0,695.0,174730.0,Salaried,Not Graduate,Rural,4,0
+96426.0,703.0,115246.0,Salaried,Graduate,Semiurban,4,0
+52413.0,580.0,130680.0,Salaried,Graduate,Rural,3,0
+69528.0,716.0,128092.0,Self-employed,Graduate,Urban,3,0
+62622.0,586.0,118302.0,Salaried,Graduate,Rural,4,0
+66404.0,648.0,268732.0,Self-employed,Graduate,Semiurban,3,0
+43755.0,683.0,245460.0,Salaried,Graduate,Rural,2,0
+78822.0,625.0,100749.0,Salaried,Graduate,Urban,1,0
+75031.0,686.0,78477.0,Salaried,Graduate,Rural,1,1
+95845.0,685.0,166631.0,Salaried,Not Graduate,Semiurban,4,0
+64759.0,618.0,363199.0,Salaried,Not Graduate,Semiurban,1,0
+55116.0,723.0,92645.0,Salaried,Not Graduate,Urban,3,1
+83943.0,623.0,166296.0,Salaried,Graduate,Urban,2,0
+45939.0,850.0,187541.0,Self-employed,Graduate,Urban,1,0
+91040.0,672.0,170765.0,Self-employed,Graduate,Urban,2,0
+90988.0,592.0,141052.0,Salaried,Not Graduate,Semiurban,0,0
+95175.0,606.0,278182.0,Self-employed,Graduate,Semiurban,3,0
+74039.0,,218629.0,Salaried,Graduate,Semiurban,0,0
+,649.0,251893.0,Salaried,Not Graduate,Semiurban,0,0
+67621.0,578.0,230097.0,Salaried,Not Graduate,Semiurban,1,0
+74122.0,744.0,255986.0,Salaried,Graduate,Urban,2,0
+51557.0,649.0,314674.0,Salaried,Not Graduate,Rural,1,0
+96995.0,729.0,293139.0,Salaried,Graduate,Semiurban,4,1
+78922.0,750.0,377608.0,Self-employed,Graduate,Semiurban,4,0
+43587.0,701.0,283474.0,Salaried,Graduate,Rural,1,0
+110189.0,850.0,123097.0,Self-employed,Not Graduate,Rural,4,1
+67337.0,551.0,252022.0,Salaried,Graduate,Semiurban,0,0
+38742.0,619.0,240387.0,Salaried,Not Graduate,Semiurban,0,0
+45074.0,661.0,343225.0,Salaried,Graduate,Rural,1,0
+100707.0,850.0,97792.0,Salaried,Graduate,Rural,4,1
+108800.0,815.0,227426.0,Salaried,Graduate,Urban,2,1
+89228.0,777.0,122109.0,Self-employed,Not Graduate,Semiurban,3,0
+96663.0,620.0,223566.0,Salaried,Not Graduate,Rural,3,0
+94199.0,629.0,161747.0,Salaried,Not Graduate,Rural,2,0
+78366.0,618.0,220755.0,Self-employed,Not Graduate,Urban,4,0
+72897.0,621.0,60121.0,Salaried,Graduate,Semiurban,4,0
+77957.0,792.0,247424.0,Self-employed,Not Graduate,Semiurban,2,0
+82664.0,662.0,197515.0,Salaried,Graduate,Urban,3,0
+47202.0,672.0,192936.0,Salaried,Graduate,Semiurban,3,0
+82567.0,738.0,345769.0,Salaried,Graduate,Semiurban,2,0
+100007.0,555.0,147489.0,Salaried,Graduate,Urban,0,0
+60047.0,684.0,209093.0,Salaried,Graduate,Urban,1,0
+57482.0,598.0,188523.0,Salaried,Graduate,Rural,4,0
+76437.0,658.0,196833.0,Self-employed,Graduate,Rural,1,0
+49408.0,636.0,368853.0,Self-employed,Not Graduate,Rural,3,0
+33396.0,632.0,185424.0,Salaried,Not Graduate,Rural,4,0
+92545.0,697.0,131781.0,Salaried,Graduate,Rural,3,0
+54177.0,697.0,339027.0,Salaried,Not Graduate,Semiurban,1,0
+65443.0,664.0,153846.0,Salaried,Graduate,Urban,4,0
+50357.0,708.0,43560.0,Salaried,,Rural,0,0
+95642.0,615.0,117028.0,Salaried,Not Graduate,Semiurban,3,0
+85476.0,731.0,74040.0,Salaried,Graduate,Semiurban,1,1
+59222.0,665.0,27003.0,Salaried,Not Graduate,Rural,3,0
+36682.0,644.0,149144.0,Self-employed,Graduate,Urban,2,0
+56674.0,620.0,174032.0,Salaried,Graduate,Rural,2,0
+78684.0,662.0,280345.0,Self-employed,Graduate,Semiurban,1,0
+69527.0,820.0,233499.0,Self-employed,Not Graduate,Urban,2,1
+67618.0,675.0,229626.0,Salaried,Graduate,Rural,4,0
+70081.0,594.0,104077.0,Salaried,Graduate,Rural,4,1
+83211.0,749.0,255219.0,Salaried,Graduate,Semiurban,2,1
+63995.0,645.0,298255.0,Self-employed,Graduate,Semiurban,4,0
+,701.0,213539.0,Salaried,Graduate,Urban,4,1
+41314.0,635.0,215914.0,Salaried,Not Graduate,Urban,3,0
+126292.0,776.0,72501.0,Salaried,Graduate,Urban,2,1
+58187.0,636.0,269627.0,Self-employed,Graduate,Urban,0,0
+69886.0,785.0,331371.0,Salaried,Graduate,Urban,2,0
+78595.0,601.0,207451.0,Self-employed,Graduate,Semiurban,1,0
+55141.0,658.0,129480.0,Salaried,Not Graduate,Urban,0,0
+65188.0,785.0,166230.0,Salaried,Not Graduate,Semiurban,4,0
+64896.0,693.0,144264.0,Salaried,Graduate,Urban,1,0
+43063.0,850.0,149362.0,Salaried,Graduate,Urban,3,0
+75526.0,660.0,235079.0,Salaried,Graduate,Rural,4,0
+25419.0,699.0,203754.0,Salaried,Not Graduate,Rural,2,0
+107065.0,823.0,265335.0,Self-employed,Not Graduate,Rural,3,0
+84031.0,566.0,211527.0,Self-employed,Not Graduate,Urban,3,0
+80339.0,557.0,106553.0,Salaried,Graduate,Semiurban,2,0
+23321.0,620.0,137441.0,Salaried,Graduate,Urban,4,0
+45979.0,741.0,132159.0,Salaried,Not Graduate,Semiurban,4,0
+98344.0,559.0,164150.0,Salaried,Graduate,Rural,1,0
+164630.0,725.0,332551.0,Self-employed,Graduate,Semiurban,4,0
+93673.0,720.0,346166.0,Self-employed,Not Graduate,Rural,0,0
+89887.0,831.0,251111.0,Self-employed,Not Graduate,Semiurban,0,1
+77599.0,758.0,190095.0,Salaried,Graduate,Urban,2,1
+44660.0,707.0,64260.0,Salaried,Graduate,Urban,3,1
+88884.0,782.0,198701.0,Self-employed,Not Graduate,Rural,2,1
+38571.0,720.0,112849.0,Salaried,Graduate,Semiurban,3,0
+35946.0,645.0,318594.0,Salaried,Not Graduate,Urban,1,0
+34435.0,594.0,43481.0,Salaried,Graduate,Urban,4,0
+88417.0,637.0,212681.0,Self-employed,Not Graduate,Rural,4,0
+63622.0,677.0,105690.0,Salaried,Not Graduate,Urban,0,0
+67421.0,693.0,179191.0,Self-employed,Graduate,Rural,2,0
+64630.0,520.0,236616.0,Salaried,Graduate,Semiurban,1,0
+37983.0,664.0,266867.0,Salaried,Graduate,Urban,3,0
+48902.0,682.0,174841.0,Salaried,Not Graduate,Semiurban,2,0
+50110.0,721.0,244703.0,Self-employed,Graduate,Rural,1,0
+31273.0,802.0,123690.0,Salaried,Graduate,Semiurban,1,0
+52899.0,694.0,200871.0,Self-employed,Not Graduate,Urban,1,0
+39049.0,612.0,265188.0,Salaried,Not Graduate,Urban,0,0
+78864.0,544.0,208228.0,Self-employed,Not Graduate,Rural,0,0
+80863.0,732.0,135006.0,Self-employed,Graduate,Semiurban,3,1
+33953.0,615.0,156281.0,Salaried,Not Graduate,Semiurban,4,0
+57881.0,745.0,266331.0,Self-employed,Not Graduate,Urban,2,0
+109545.0,785.0,87193.0,Salaried,Graduate,Semiurban,4,1
+41462.0,564.0,99733.0,Self-employed,Not Graduate,Rural,0,0
+75239.0,722.0,231135.0,Self-employed,Graduate,Urban,4,0
+67533.0,777.0,142673.0,Salaried,Not Graduate,Rural,2,1
+91229.0,756.0,56490.0,Salaried,Not Graduate,Rural,3,1
+72091.0,523.0,294820.0,Self-employed,Graduate,Urban,0,0
+54649.0,616.0,86534.0,Self-employed,Graduate,Rural,3,0
+66602.0,584.0,163048.0,Salaried,Graduate,Semiurban,1,0
+66953.0,719.0,127341.0,Self-employed,Graduate,Semiurban,4,0
+62799.0,711.0,154697.0,Salaried,Not Graduate,Urban,3,0
+33341.0,478.0,104807.0,Salaried,Not Graduate,Rural,4,0
+94834.0,657.0,240714.0,Salaried,Graduate,Semiurban,4,0
+90594.0,740.0,189420.0,Salaried,Graduate,Rural,3,1
+39939.0,691.0,263611.0,Salaried,Graduate,Urban,1,0
+57783.0,691.0,128221.0,Salaried,Graduate,Urban,1,0
+59598.0,653.0,361307.0,Salaried,Graduate,Rural,4,0
+37244.0,601.0,20000.0,Salaried,Graduate,Semiurban,3,1
+20197.0,679.0,45264.0,Self-employed,Graduate,Urban,4,0
+48906.0,684.0,329012.0,Self-employed,Graduate,Rural,3,0
+56446.0,726.0,220294.0,Self-employed,Not Graduate,Urban,3,0
+30410.0,732.0,209018.0,Salaried,Graduate,Rural,0,0
+69247.0,686.0,216658.0,Self-employed,Graduate,Rural,4,0
+92909.0,762.0,228553.0,Salaried,Not Graduate,Urban,1,0
+85211.0,652.0,205480.0,Salaried,Not Graduate,Semiurban,1,1
+61960.0,572.0,97898.0,Self-employed,Graduate,Rural,0,0
+20830.0,716.0,249546.0,Salaried,Not Graduate,Rural,0,0
+82177.0,689.0,236158.0,Self-employed,Not Graduate,Semiurban,1,1
+68513.0,717.0,301417.0,Salaried,Not Graduate,Semiurban,4,0
+75184.0,585.0,329960.0,Salaried,Graduate,Semiurban,4,0
+111466.0,814.0,208090.0,Salaried,Graduate,Urban,2,1
+45205.0,733.0,75658.0,Salaried,Graduate,Semiurban,1,1
+12000.0,658.0,330664.0,Salaried,Not Graduate,Urban,1,0
+39717.0,610.0,93457.0,Salaried,Not Graduate,Urban,4,0
+76665.0,761.0,208727.0,Salaried,Graduate,Semiurban,0,0
+65646.0,597.0,158178.0,Self-employed,Graduate,Rural,0,0
+35825.0,850.0,143397.0,Salaried,Graduate,Urban,0,0
+30927.0,634.0,244966.0,Salaried,Graduate,Urban,4,0
+56489.0,809.0,200779.0,Salaried,Not Graduate,Urban,0,0
+35094.0,666.0,223626.0,Salaried,Graduate,Urban,4,0
+77495.0,799.0,110667.0,Salaried,Graduate,Rural,0,0
+55126.0,625.0,165204.0,Salaried,Graduate,Semiurban,2,0
+49949.0,681.0,114590.0,Self-employed,Not Graduate,Urban,4,1
+46801.0,740.0,163079.0,Salaried,Not Graduate,Rural,0,0
+71315.0,730.0,169905.0,Self-employed,Graduate,Urban,1,0
+66023.0,763.0,336766.0,Salaried,Graduate,Semiurban,3,0
+69847.0,643.0,157952.0,Salaried,Not Graduate,Rural,4,0
+69323.0,686.0,20000.0,Salaried,Not Graduate,Rural,4,0
+63267.0,774.0,298583.0,Salaried,Graduate,Urban,0,0
+40205.0,627.0,218187.0,Salaried,Graduate,Semiurban,3,0
+47471.0,723.0,168864.0,Salaried,Graduate,Semiurban,1,0
+55528.0,664.0,142837.0,Salaried,Graduate,Semiurban,2,0
+114565.0,695.0,99511.0,Salaried,Graduate,Urban,4,1
+32628.0,686.0,344734.0,Salaried,Not Graduate,Rural,4,0
+54945.0,621.0,184407.0,Self-employed,Graduate,Semiurban,0,0
+67358.0,660.0,32291.0,Self-employed,Not Graduate,Semiurban,2,1
+57720.0,691.0,207858.0,Salaried,Graduate,Rural,1,0
+90775.0,672.0,282525.0,Salaried,Graduate,Rural,3,0
+57596.0,798.0,193297.0,Salaried,Graduate,Rural,4,0
+59371.0,756.0,103365.0,Self-employed,Graduate,Urban,1,0
+84551.0,702.0,95759.0,Salaried,Not Graduate,Urban,0,0
+108457.0,623.0,102028.0,Salaried,Graduate,Semiurban,0,0
+98780.0,618.0,309341.0,Self-employed,Graduate,Urban,0,0
+61720.0,828.0,173909.0,Salaried,Not Graduate,Semiurban,1,0
+63812.0,604.0,37308.0,Salaried,Graduate,Rural,4,0
+66121.0,689.0,212651.0,Self-employed,Graduate,Semiurban,1,1
+68528.0,707.0,191988.0,Self-employed,Not Graduate,Urban,2,0
+44664.0,657.0,141844.0,Salaried,Graduate,Rural,3,0
+87478.0,605.0,93265.0,Salaried,Graduate,Semiurban,3,1
+69959.0,621.0,89569.0,Salaried,Graduate,Semiurban,1,1
+63923.0,639.0,272364.0,Salaried,Graduate,Semiurban,0,0
+34493.0,627.0,201039.0,Salaried,Graduate,Urban,0,0
+66495.0,780.0,220685.0,Salaried,Not Graduate,Rural,1,0
+19563.0,679.0,200804.0,Salaried,,Urban,0,0
+51040.0,641.0,207854.0,Self-employed,Not Graduate,Semiurban,2,0
+51486.0,688.0,140186.0,Self-employed,Graduate,Urban,3,0
+71888.0,730.0,162505.0,Self-employed,Graduate,Urban,3,0
+110116.0,654.0,279018.0,Salaried,Graduate,Urban,4,0
+78726.0,748.0,300240.0,Salaried,Graduate,Urban,1,0
+99762.0,585.0,76122.0,Salaried,Graduate,Rural,3,0
+80485.0,768.0,162298.0,Salaried,Not Graduate,Rural,4,0
+92001.0,679.0,251339.0,Salaried,Not Graduate,Urban,0,0
+109571.0,676.0,339977.0,Self-employed,Not Graduate,Urban,3,0
+47436.0,628.0,331467.0,Salaried,Graduate,Rural,0,0
+45869.0,588.0,112361.0,Salaried,Not Graduate,Urban,2,0
+81051.0,555.0,288379.0,Salaried,Graduate,Semiurban,4,0
+64912.0,623.0,184984.0,Self-employed,Not Graduate,Urban,2,0
+70288.0,724.0,268775.0,Salaried,Not Graduate,Semiurban,2,0
+59032.0,608.0,247004.0,Salaried,Graduate,Rural,3,0
+50690.0,564.0,72563.0,Salaried,Graduate,Urban,2,0
+103898.0,612.0,226748.0,Self-employed,Not Graduate,Rural,3,0
+38603.0,651.0,265484.0,Salaried,Graduate,Rural,4,0
+81473.0,654.0,178287.0,Salaried,Not Graduate,Rural,0,0
+77581.0,670.0,159063.0,Self-employed,Not Graduate,Rural,2,0
+27104.0,757.0,46409.0,Salaried,Graduate,Rural,4,0
+45061.0,774.0,238107.0,Salaried,Graduate,Semiurban,1,0
+49095.0,830.0,197744.0,Self-employed,Graduate,Rural,2,0
+78550.0,558.0,101614.0,Salaried,Not Graduate,Urban,3,0
+56191.0,616.0,152304.0,Salaried,Graduate,Rural,4,0
+62946.0,732.0,193133.0,Salaried,Graduate,Semiurban,1,0
+30016.0,646.0,132516.0,Salaried,Graduate,Urban,4,0
+120822.0,745.0,180228.0,Salaried,Not Graduate,Urban,3,1
+66709.0,696.0,31256.0,Self-employed,Not Graduate,Urban,0,1
+76976.0,798.0,294701.0,Self-employed,Graduate,Semiurban,4,1
+52025.0,758.0,181352.0,Salaried,Not Graduate,Urban,1,0
+49337.0,760.0,86555.0,Self-employed,Not Graduate,Urban,1,0
+110904.0,649.0,20000.0,Self-employed,Not Graduate,Urban,2,1
+18999.0,673.0,267476.0,Salaried,Graduate,Semiurban,2,0
+71688.0,657.0,227438.0,Self-employed,Graduate,Urban,2,0
+35924.0,567.0,197908.0,Self-employed,Not Graduate,Urban,0,0
+55280.0,790.0,253410.0,Self-employed,Graduate,Urban,4,0
+49686.0,736.0,253176.0,Salaried,Graduate,Semiurban,1,1
+41337.0,654.0,196527.0,Self-employed,Not Graduate,Urban,0,0
+65851.0,778.0,158392.0,Salaried,Graduate,Rural,2,1
+12000.0,633.0,144543.0,Salaried,Graduate,Urban,3,0
+57428.0,542.0,215780.0,Salaried,Graduate,Urban,0,0
+62833.0,756.0,298748.0,Salaried,Graduate,Semiurban,4,0
+32377.0,584.0,171253.0,Salaried,Graduate,Rural,3,0
+101317.0,665.0,305501.0,Salaried,Graduate,Semiurban,4,0
+50733.0,695.0,211718.0,Salaried,Graduate,Urban,3,0
+59300.0,709.0,212359.0,Self-employed,Not Graduate,Semiurban,0,0
+50787.0,744.0,384434.0,Salaried,Graduate,Semiurban,1,0
+63042.0,724.0,320478.0,Salaried,Graduate,Semiurban,4,0
+96395.0,721.0,322682.0,Salaried,Graduate,Rural,2,0
+124352.0,621.0,112203.0,Salaried,Graduate,Rural,0,1
+,702.0,366336.0,Salaried,Graduate,Semiurban,0,0
+91112.0,567.0,173012.0,Salaried,Graduate,Urban,2,0
+106194.0,797.0,160663.0,Salaried,Graduate,Semiurban,2,0
+70973.0,575.0,20000.0,Self-employed,Graduate,Rural,1,1
+102686.0,654.0,207735.0,Salaried,Graduate,Rural,0,0
+84018.0,581.0,87915.0,Salaried,Graduate,Urban,3,0
+68456.0,625.0,214702.0,Self-employed,Not Graduate,Urban,2,0
+73408.0,681.0,81267.0,Salaried,Not Graduate,Urban,0,1
+21286.0,640.0,332804.0,Salaried,Not Graduate,Rural,0,0
+72011.0,766.0,226884.0,Salaried,Graduate,Semiurban,1,0
+27950.0,697.0,373789.0,Salaried,Graduate,Urban,2,0
+25994.0,645.0,93043.0,Salaried,Graduate,Urban,1,0
+69629.0,670.0,311680.0,Self-employed,Graduate,Urban,0,0
+38262.0,771.0,26769.0,Salaried,Graduate,Rural,4,1
+64829.0,748.0,197686.0,Self-employed,Graduate,Semiurban,3,0
+68322.0,595.0,126312.0,Salaried,Graduate,Urban,2,0
+69393.0,629.0,141924.0,Self-employed,Not Graduate,Semiurban,1,0
+43301.0,716.0,136098.0,Salaried,Not Graduate,Semiurban,3,0
+86568.0,707.0,102249.0,Salaried,Graduate,Semiurban,4,1
+62858.0,601.0,72926.0,Salaried,Graduate,Rural,3,0
+75586.0,736.0,142394.0,Salaried,Graduate,Urban,1,1
+36285.0,613.0,189862.0,Salaried,Graduate,Urban,1,0
+60720.0,778.0,278914.0,Salaried,Graduate,Urban,4,0
+91335.0,720.0,205105.0,Salaried,Graduate,Semiurban,0,0
+88284.0,595.0,279156.0,Salaried,Graduate,Rural,1,0
+45865.0,640.0,54355.0,Salaried,Not Graduate,Urban,0,0
+51907.0,639.0,143198.0,Salaried,Graduate,Rural,3,0
+41272.0,692.0,240435.0,Salaried,Graduate,Semiurban,2,0
+49246.0,665.0,209171.0,Salaried,Graduate,Rural,0,0
+31422.0,594.0,106800.0,Salaried,Graduate,Semiurban,4,0
+61684.0,575.0,259396.0,Salaried,Graduate,Urban,2,0
+80195.0,721.0,134842.0,Salaried,Not Graduate,Rural,1,0
+46159.0,701.0,113924.0,Salaried,Graduate,Rural,4,0
+62825.0,688.0,221391.0,Self-employed,Graduate,Semiurban,3,0
+59708.0,700.0,180524.0,Self-employed,Not Graduate,Rural,0,0
+90323.0,634.0,135552.0,Salaried,Graduate,Urban,4,0
+50322.0,694.0,132666.0,Salaried,Graduate,Semiurban,0,1
+51195.0,850.0,89067.0,Salaried,,Urban,4,1
+44695.0,768.0,146361.0,Salaried,Graduate,Semiurban,1,1
+37700.0,658.0,273501.0,Salaried,Not Graduate,Urban,1,0
+77700.0,641.0,200787.0,Salaried,Graduate,Urban,0,0
+61757.0,465.0,261480.0,Salaried,Not Graduate,Urban,4,0
+66315.0,760.0,223866.0,Salaried,Graduate,Semiurban,2,0
+95591.0,739.0,127959.0,Salaried,Not Graduate,Rural,3,0
+96970.0,639.0,39823.0,Salaried,Not Graduate,Urban,4,1
+25490.0,573.0,101217.0,Self-employed,Not Graduate,Semiurban,2,0
+80548.0,593.0,122945.0,Self-employed,Not Graduate,Urban,1,0
+70416.0,713.0,116370.0,Salaried,Not Graduate,Semiurban,3,0
+53922.0,673.0,263387.0,Self-employed,Graduate,Urban,2,0
+,732.0,262500.0,Self-employed,Graduate,Semiurban,1,0
+23567.0,686.0,368010.0,Salaried,Graduate,Rural,4,0
+100103.0,753.0,115084.0,Salaried,Graduate,Semiurban,4,1
+77359.0,708.0,315783.0,Self-employed,Graduate,Semiurban,1,0
+44235.0,742.0,315258.0,Salaried,Not Graduate,Semiurban,3,0
+50950.0,523.0,160258.0,Salaried,Not Graduate,Urban,4,0
+24124.0,587.0,220252.0,Salaried,Not Graduate,Urban,3,0
+57465.0,653.0,285462.0,Salaried,Graduate,Urban,0,0
+53414.0,761.0,174991.0,Salaried,Not Graduate,Semiurban,4,0
+33197.0,821.0,168407.0,Self-employed,Not Graduate,Rural,0,0
+83641.0,668.0,126676.0,Salaried,Not Graduate,Semiurban,3,0
+95643.0,634.0,20000.0,Salaried,Not Graduate,Semiurban,2,0
+64343.0,533.0,185990.0,Salaried,Graduate,Urban,0,0
+57664.0,745.0,119661.0,Salaried,Graduate,Urban,3,0
+75440.0,639.0,88595.0,Self-employed,Not Graduate,Rural,1,0
+64529.0,850.0,215886.0,Salaried,Not Graduate,Urban,4,0
+39028.0,,56638.0,Salaried,Not Graduate,Rural,4,0
+49336.0,838.0,248517.0,Salaried,Not Graduate,Urban,2,1
+57886.0,736.0,221106.0,Self-employed,Not Graduate,Urban,3,0
+70956.0,603.0,145984.0,Self-employed,Not Graduate,Urban,0,0
+65224.0,697.0,174619.0,Salaried,Not Graduate,Rural,4,0
+70049.0,738.0,78831.0,Salaried,Not Graduate,Urban,3,1
+28404.0,663.0,243779.0,Salaried,Graduate,Semiurban,1,0
+80965.0,743.0,195926.0,Self-employed,Graduate,Urban,0,0
+65082.0,741.0,202257.0,Self-employed,Graduate,Semiurban,2,0
+126265.0,725.0,222661.0,Salaried,Graduate,Semiurban,4,1
+55697.0,679.0,125395.0,Self-employed,Not Graduate,Semiurban,4,0
+72763.0,592.0,50880.0,Salaried,Not Graduate,Urban,0,1
+132901.0,674.0,261372.0,Salaried,Graduate,Urban,3,0
+69658.0,693.0,238541.0,Salaried,Graduate,Rural,0,0
+63377.0,539.0,134495.0,Salaried,Graduate,Semiurban,1,0
+41314.0,693.0,214774.0,Salaried,Not Graduate,Urban,2,0
+101678.0,673.0,286928.0,Salaried,Graduate,Semiurban,0,0
+37182.0,583.0,276790.0,Self-employed,Graduate,Urban,0,0
+75251.0,655.0,132012.0,Self-employed,Graduate,Semiurban,4,0
+53635.0,657.0,53455.0,Salaried,Graduate,Semiurban,3,0
+60456.0,825.0,68037.0,Salaried,Graduate,Urban,3,1
+30826.0,697.0,153503.0,Self-employed,Not Graduate,Semiurban,2,0
+97235.0,758.0,304297.0,Salaried,Not Graduate,Semiurban,2,0
+58333.0,671.0,118082.0,Self-employed,Graduate,Rural,0,0
+35838.0,539.0,129312.0,Salaried,Graduate,Semiurban,2,0
+95065.0,730.0,127563.0,Salaried,Graduate,Semiurban,3,1
+52901.0,,134803.0,Self-employed,Graduate,Rural,1,0
+73031.0,655.0,179046.0,Salaried,Graduate,Urban,2,0
+60936.0,743.0,90497.0,Self-employed,Graduate,Urban,2,0
+84947.0,716.0,186185.0,Salaried,Graduate,Urban,2,0
+77971.0,515.0,270540.0,Salaried,Not Graduate,Rural,3,0
+58871.0,732.0,259283.0,Salaried,Not Graduate,Urban,4,0
+85104.0,672.0,314826.0,Salaried,Graduate,Rural,0,0

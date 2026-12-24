@@ -1,0 +1,1209 @@
+City,Property_Type,Area_sqft,Bedrooms,Bathrooms,Property_Age_Years,Parking_Spots,Furnishing,Monthly_Rent_INR
+Nagpur,Apartment,708.0,2,2.0,10,0,Semi-Furnished,14588.0
+Mumbai,Apartment,1602.0,4,4.0,10,1,Unfurnished,30442.0
+Pune,Villa,1872.0,4,4.0,20,2,Semi-Furnished,42445.0
+Pune,Independent House,1515.0,4,4.0,29,0,Semi-Furnished,25149.0
+Pune,Apartment,1056.0,2,2.0,2,2,Unfurnished,26810.0
+Aurangabad,Independent House,850.0,3,3.0,27,3,Unfurnished,21159.0
+Thane,Apartment,1160.0,2,2.0,24,1,Unfurnished,21583.0
+Nagpur,Independent House,1577.0,3,3.0,9,3,Unfurnished,29886.0
+Nashik,Apartment,1665.0,5,5.0,21,1,Unfurnished,33099.0
+Pune,Independent House,1132.0,3,3.0,28,1,Unfurnished,27918.0
+Thane,Villa,1305.0,5,5.0,26,0,Unfurnished,37023.0
+Thane,Villa,530.0,2,2.0,4,2,Unfurnished,27088.0
+Mumbai,Apartment,1080.0,3,3.0,4,1,Unfurnished,31469.0
+Nashik,Apartment,1750.0,5,5.0,8,1,Furnished,35471.0
+Mumbai,Apartment,1078.0,2,1.0,8,2,Furnished,25447.0
+Aurangabad,Apartment,1329.0,4,4.0,18,1,Semi-Furnished,36056.0
+Pune,Apartment,1514.0,3,3.0,20,2,Unfurnished,36509.0
+Pune,Apartment,1480.0,2,2.0,3,1,Semi-Furnished,32112.0
+Pune,Independent House,1178.0,3,3.0,3,1,Semi-Furnished,34626.0
+Nagpur,Apartment,901.0,3,3.0,14,0,Semi-Furnished,15679.0
+Mumbai,Apartment,350.0,2,2.0,23,2,Semi-Furnished,22608.0
+Pune,Independent House,650.0,2,2.0,24,2,Semi-Furnished,19835.0
+Nashik,Independent House,1007.0,2,2.0,8,0,Semi-Furnished,24270.0
+Nagpur,Apartment,1437.0,3,3.0,3,0,Semi-Furnished,28272.0
+Pune,Apartment,1223.0,3,2.0,27,1,Semi-Furnished,19910.0
+Pune,Apartment,1617.0,4,4.0,22,1,Semi-Furnished,35691.0
+Nagpur,Independent House,626.0,1,1.0,26,1,Unfurnished,20500.0
+Mumbai,Apartment,391.0,1,1.0,27,1,Furnished,14085.0
+Pune,Independent House,1389.0,4,4.0,6,1,Semi-Furnished,30819.0
+Pune,Apartment,1884.0,5,5.0,27,1,Semi-Furnished,38274.0
+Nagpur,Apartment,1220.0,4,4.0,22,1,Unfurnished,25797.0
+Aurangabad,Villa,907.0,3,3.0,24,2,Unfurnished,18678.0
+Aurangabad,Apartment,1509.0,5,5.0,14,1,Furnished,36807.0
+Mumbai,Independent House,1727.0,3,2.0,21,2,Semi-Furnished,36339.0
+Pune,Apartment,628.0,3,3.0,14,3,Unfurnished,23554.0
+Thane,Apartment,994.0,2,1.0,24,2,Semi-Furnished,18369.0
+Mumbai,Apartment,1560.0,3,3.0,23,1,Semi-Furnished,38871.0
+Pune,Apartment,1241.0,3,3.0,3,3,Unfurnished,26683.0
+Thane,Apartment,804.0,2,2.0,23,2,Unfurnished,21375.0
+Pune,Apartment,1013.0,1,1.0,17,2,Furnished,24068.0
+Nashik,Independent House,768.0,2,2.0,0,2,Semi-Furnished,20746.0
+Pune,Independent House,526.0,1,1.0,29,2,Furnished,13715.0
+Pune,Independent House,1269.0,4,4.0,20,1,,34539.0
+Nashik,Apartment,595.0,1,1.0,29,0,Semi-Furnished,8654.0
+Nagpur,Villa,1087.0,3,3.0,13,1,Semi-Furnished,30764.0
+Mumbai,Independent House,745.0,2,2.0,18,2,Semi-Furnished,14654.0
+Mumbai,Apartment,1317.0,3,2.0,20,1,Semi-Furnished,32261.0
+Nagpur,Apartment,985.0,1,1.0,19,1,Furnished,14480.0
+Nashik,Apartment,1026.0,1,1.0,13,0,Semi-Furnished,19918.0
+Mumbai,Independent House,488.0,2,1.0,18,1,Unfurnished,11979.0
+Mumbai,Apartment,1230.0,3,3.0,8,3,Unfurnished,28055.0
+Pune,Apartment,948.0,2,2.0,13,0,Unfurnished,16783.0
+Pune,Independent House,796.0,1,1.0,28,2,Semi-Furnished,16160.0
+Mumbai,Independent House,1304.0,3,3.0,8,1,Semi-Furnished,25939.0
+Pune,Apartment,1508.0,3,3.0,28,1,Unfurnished,30598.0
+Nashik,Independent House,1832.0,5,5.0,7,2,Furnished,40541.0
+Mumbai,Apartment,1208.0,2,2.0,10,3,Unfurnished,28622.0
+Pune,Apartment,1225.0,1,1.0,14,3,Semi-Furnished,27104.0
+Nagpur,Apartment,736.0,1,1.0,24,2,Unfurnished,10154.0
+Aurangabad,Apartment,847.0,3,3.0,6,1,Unfurnished,20641.0
+Mumbai,Villa,1615.0,4,4.0,4,3,Unfurnished,43112.0
+Pune,Independent House,943.0,2,1.0,7,2,Unfurnished,26549.0
+Mumbai,Apartment,1889.0,4,4.0,13,3,Furnished,48399.0
+Nagpur,Apartment,616.0,1,1.0,2,0,Semi-Furnished,13026.0
+Thane,Apartment,1071.0,3,3.0,15,2,Furnished,30349.0
+Thane,Apartment,1058.0,2,2.0,13,3,Semi-Furnished,28200.0
+Nagpur,Independent House,858.0,1,1.0,6,0,Unfurnished,18073.0
+Pune,Apartment,1012.0,2,1.0,18,1,Semi-Furnished,14570.0
+Nashik,Independent House,1060.0,2,2.0,24,0,Semi-Furnished,18185.0
+Pune,Apartment,1212.0,3,3.0,16,1,Furnished,29042.0
+Mumbai,Independent House,1105.0,2,2.0,2,1,Semi-Furnished,27315.0
+Pune,Apartment,1576.0,5,5.0,4,1,Semi-Furnished,34532.0
+Nashik,Apartment,2185.0,6,5.0,28,1,Unfurnished,40130.0
+Thane,Apartment,1455.0,4,3.0,25,1,Semi-Furnished,30177.0
+Aurangabad,Villa,1311.0,4,4.0,27,1,Unfurnished,29643.0
+Mumbai,Independent House,730.0,1,1.0,20,1,Semi-Furnished,26369.0
+Nagpur,Apartment,917.0,2,2.0,30,1,Unfurnished,19463.0
+Thane,Apartment,435.0,2,2.0,19,1,Semi-Furnished,19757.0
+Nagpur,Apartment,1349.0,4,4.0,11,2,Semi-Furnished,25668.0
+Pune,Independent House,527.0,1,1.0,6,1,Unfurnished,22025.0
+Pune,Villa,1433.0,2,2.0,27,3,Unfurnished,33445.0
+Nashik,Independent House,831.0,1,1.0,22,2,Semi-Furnished,14241.0
+Mumbai,Independent House,1299.0,3,3.0,16,2,Semi-Furnished,32264.0
+Nagpur,Apartment,1367.0,3,3.0,21,1,,30968.0
+Nagpur,Independent House,358.0,1,1.0,23,2,Semi-Furnished,8276.0
+Mumbai,Apartment,816.0,2,2.0,13,1,Semi-Furnished,19764.0
+Mumbai,Independent House,1300.0,3,3.0,21,1,Furnished,28819.0
+Mumbai,Apartment,1351.0,3,3.0,21,1,Unfurnished,30924.0
+Mumbai,Independent House,1485.0,4,4.0,4,2,Semi-Furnished,43153.0
+Aurangabad,Apartment,1006.0,1,1.0,7,1,Semi-Furnished,20052.0
+Thane,Apartment,1111.0,2,1.0,17,2,Semi-Furnished,25010.0
+Nagpur,Apartment,1900.0,4,4.0,17,2,Semi-Furnished,42419.0
+Thane,Apartment,1234.0,3,3.0,18,2,Unfurnished,28906.0
+Aurangabad,Apartment,1495.0,4,3.0,12,1,Semi-Furnished,32477.0
+Mumbai,Apartment,1039.0,2,2.0,22,3,Unfurnished,24632.0
+Nashik,Independent House,518.0,1,1.0,15,1,Unfurnished,5693.0
+Mumbai,Apartment,1346.0,4,3.0,19,1,Unfurnished,34002.0
+Thane,Independent House,1379.0,4,3.0,15,2,Unfurnished,30833.0
+Nagpur,Independent House,1546.0,4,4.0,19,0,Furnished,37922.0
+Mumbai,Villa,772.0,1,1.0,12,1,Unfurnished,18441.0
+Aurangabad,Independent House,853.0,1,1.0,0,1,Semi-Furnished,14996.0
+Nagpur,Villa,350.0,1,1.0,7,0,Unfurnished,14871.0
+Mumbai,Villa,1386.0,3,2.0,3,2,Semi-Furnished,39431.0
+Pune,Villa,1492.0,4,4.0,13,1,Semi-Furnished,33575.0
+Nashik,Villa,868.0,2,2.0,13,0,Semi-Furnished,18860.0
+Nagpur,Villa,965.0,4,4.0,22,1,Unfurnished,21121.0
+Mumbai,Apartment,1060.0,2,2.0,20,3,Unfurnished,29492.0
+Aurangabad,Apartment,1818.0,4,3.0,19,1,Semi-Furnished,37375.0
+Mumbai,Villa,1531.0,2,1.0,24,1,Unfurnished,38823.0
+Pune,Apartment,1629.0,5,5.0,18,0,Semi-Furnished,35323.0
+Nashik,Independent House,1088.0,2,1.0,7,0,Unfurnished,21427.0
+Pune,Villa,963.0,1,1.0,13,2,Semi-Furnished,20768.0
+Nashik,Independent House,1612.0,4,4.0,17,2,Unfurnished,31955.0
+Nagpur,Apartment,454.0,2,2.0,27,1,Furnished,13332.0
+Pune,Independent House,1365.0,5,5.0,12,3,Furnished,32088.0
+Nagpur,Independent House,604.0,1,1.0,6,2,Unfurnished,10760.0
+Nagpur,Apartment,1480.0,4,4.0,2,1,Semi-Furnished,33319.0
+Mumbai,Independent House,1363.0,3,3.0,22,1,Unfurnished,31603.0
+Nagpur,Independent House,777.0,2,2.0,21,2,Semi-Furnished,16995.0
+Mumbai,Villa,1242.0,3,3.0,13,1,Unfurnished,30822.0
+Nashik,Apartment,674.0,3,3.0,1,3,Semi-Furnished,17077.0
+Aurangabad,Villa,709.0,1,1.0,0,3,Unfurnished,18111.0
+Pune,Apartment,984.0,1,1.0,22,1,Unfurnished,17949.0
+Pune,Independent House,829.0,1,1.0,12,1,Semi-Furnished,23753.0
+Pune,Villa,1564.0,3,3.0,8,2,Semi-Furnished,38996.0
+Nagpur,Apartment,2025.0,5,5.0,19,1,Semi-Furnished,37678.0
+Nashik,Apartment,1150.0,2,1.0,0,1,Furnished,22617.0
+Aurangabad,Villa,1147.0,3,2.0,30,1,Unfurnished,25423.0
+Mumbai,Apartment,1461.0,4,4.0,30,2,Unfurnished,34033.0
+Mumbai,Apartment,1014.0,2,2.0,26,2,Semi-Furnished,30702.0
+Thane,Villa,1337.0,4,3.0,2,1,Unfurnished,30971.0
+Nashik,Independent House,357.0,1,1.0,24,1,Semi-Furnished,11611.0
+Nashik,Villa,855.0,1,1.0,30,2,Unfurnished,13897.0
+Aurangabad,Independent House,498.0,2,2.0,29,1,Semi-Furnished,15543.0
+Nagpur,Apartment,350.0,1,1.0,21,1,Unfurnished,
+Nashik,Apartment,1544.0,2,2.0,18,2,Unfurnished,32561.0
+Nashik,Apartment,1018.0,2,2.0,21,2,Unfurnished,20955.0
+Aurangabad,Apartment,1803.0,5,5.0,0,0,Semi-Furnished,41048.0
+Pune,Apartment,1777.0,5,5.0,25,2,Semi-Furnished,39351.0
+Nashik,Apartment,1118.0,3,3.0,7,2,Semi-Furnished,26348.0
+Mumbai,Apartment,969.0,2,2.0,14,1,Unfurnished,29825.0
+Pune,Apartment,827.0,3,3.0,25,0,Unfurnished,23484.0
+Nagpur,Apartment,350.0,2,2.0,0,1,Unfurnished,16468.0
+Pune,Apartment,920.0,3,2.0,11,1,Unfurnished,24213.0
+Thane,Independent House,1029.0,2,2.0,11,1,Unfurnished,24847.0
+Nagpur,Apartment,861.0,2,1.0,25,0,Furnished,14619.0
+Nagpur,Apartment,735.0,1,1.0,26,1,Semi-Furnished,13465.0
+Pune,Apartment,1107.0,3,3.0,11,1,Unfurnished,21371.0
+Nagpur,Apartment,988.0,2,2.0,3,2,Unfurnished,19122.0
+Pune,Apartment,1200.0,2,2.0,6,2,Semi-Furnished,27742.0
+Thane,Apartment,728.0,3,3.0,4,2,Furnished,24424.0
+Pune,Apartment,1932.0,4,4.0,11,0,Furnished,41012.0
+Mumbai,Apartment,1369.0,3,3.0,16,0,Unfurnished,32555.0
+Nagpur,Apartment,1074.0,2,2.0,5,1,Semi-Furnished,28392.0
+Nashik,Apartment,813.0,2,2.0,2,1,Furnished,20242.0
+Nagpur,Independent House,735.0,2,2.0,4,1,Semi-Furnished,12797.0
+Aurangabad,Apartment,1472.0,4,4.0,18,1,Unfurnished,31463.0
+Pune,Apartment,969.0,2,2.0,13,1,,25467.0
+Nagpur,Independent House,1162.0,3,2.0,26,1,Unfurnished,25664.0
+Nashik,Independent House,1315.0,3,3.0,30,1,Furnished,37591.0
+Mumbai,Independent House,913.0,2,2.0,5,1,Semi-Furnished,21453.0
+Pune,Apartment,1248.0,3,3.0,28,0,Semi-Furnished,23105.0
+Nagpur,Apartment,361.0,1,1.0,17,2,Semi-Furnished,11073.0
+Aurangabad,Independent House,737.0,2,2.0,23,0,Semi-Furnished,18870.0
+Pune,Independent House,350.0,1,1.0,2,1,Furnished,16984.0
+Nagpur,Villa,969.0,2,2.0,23,1,Furnished,28845.0
+Thane,Apartment,962.0,1,1.0,22,1,Unfurnished,18718.0
+Nagpur,Apartment,1876.0,5,5.0,20,1,Unfurnished,40834.0
+Nagpur,Villa,810.0,2,2.0,13,2,Furnished,22740.0
+Pune,Apartment,1199.0,3,3.0,22,1,Unfurnished,31516.0
+Nagpur,Villa,1312.0,4,4.0,15,1,Unfurnished,28037.0
+Pune,Independent House,1722.0,4,4.0,10,2,Furnished,39593.0
+Mumbai,Apartment,1327.0,3,3.0,8,1,Furnished,33087.0
+Thane,Independent House,1448.0,3,3.0,27,0,Unfurnished,29236.0
+Thane,Apartment,1887.0,5,5.0,15,1,Furnished,48890.0
+Nagpur,Independent House,434.0,2,2.0,24,3,Semi-Furnished,15495.0
+Aurangabad,Independent House,892.0,1,1.0,26,1,Furnished,23799.0
+Nagpur,Independent House,976.0,2,2.0,24,0,Unfurnished,24526.0
+Aurangabad,Apartment,1106.0,3,3.0,21,2,Unfurnished,23213.0
+Pune,Apartment,868.0,2,2.0,13,1,Furnished,25082.0
+Nashik,Apartment,1581.0,4,4.0,15,0,Semi-Furnished,37131.0
+Nashik,Independent House,874.0,3,3.0,12,1,Unfurnished,24709.0
+Aurangabad,Villa,860.0,2,2.0,9,2,Semi-Furnished,28568.0
+Thane,Apartment,1326.0,3,2.0,26,2,Furnished,33783.0
+Pune,Apartment,822.0,2,2.0,11,1,Semi-Furnished,13800.0
+Mumbai,Independent House,692.0,2,2.0,28,2,Unfurnished,25898.0
+Nashik,Apartment,585.0,2,2.0,28,1,Semi-Furnished,5807.0
+Nagpur,Independent House,1075.0,4,3.0,27,2,Semi-Furnished,28097.0
+Nashik,Independent House,1556.0,4,4.0,22,2,Unfurnished,38331.0
+Pune,Independent House,1463.0,3,3.0,16,3,Furnished,30043.0
+Nagpur,Apartment,1317.0,3,3.0,7,2,Unfurnished,23020.0
+Mumbai,Independent House,1178.0,3,2.0,4,2,Semi-Furnished,34284.0
+Pune,Apartment,895.0,2,2.0,23,1,Unfurnished,22845.0
+Mumbai,Apartment,1089.0,1,1.0,18,1,Furnished,27967.0
+Mumbai,Independent House,615.0,3,3.0,22,1,Semi-Furnished,17345.0
+Mumbai,Independent House,1194.0,3,3.0,7,2,Furnished,40518.0
+Thane,Apartment,1547.0,4,4.0,25,1,Unfurnished,36966.0
+Nagpur,Independent House,448.0,1,1.0,27,2,Semi-Furnished,6422.0
+Pune,Apartment,1681.0,3,2.0,21,0,Unfurnished,35778.0
+Pune,Independent House,350.0,1,1.0,29,1,Semi-Furnished,3500.0
+Nashik,Independent House,803.0,2,2.0,3,1,Semi-Furnished,23126.0
+Nashik,Independent House,676.0,1,1.0,18,1,Unfurnished,8197.0
+Nagpur,Independent House,826.0,2,2.0,18,3,Semi-Furnished,22623.0
+Nashik,Apartment,978.0,3,2.0,20,1,Semi-Furnished,23415.0
+Nashik,Apartment,1652.0,5,5.0,1,1,Semi-Furnished,42406.0
+Nashik,Apartment,705.0,2,2.0,4,3,Semi-Furnished,20757.0
+Nagpur,Apartment,739.0,2,2.0,16,2,Unfurnished,15330.0
+Nagpur,Apartment,815.0,2,2.0,7,0,Furnished,14792.0
+Aurangabad,Apartment,894.0,3,3.0,1,1,Furnished,20077.0
+Aurangabad,Apartment,856.0,3,3.0,27,2,Semi-Furnished,24162.0
+Nagpur,Apartment,566.0,1,1.0,24,0,Furnished,13333.0
+Mumbai,Independent House,1230.0,3,3.0,24,0,Unfurnished,32202.0
+Pune,Apartment,1068.0,2,1.0,10,2,Furnished,26846.0
+Pune,Apartment,1540.0,5,4.0,24,3,Semi-Furnished,31403.0
+Nagpur,Independent House,1641.0,5,5.0,28,1,Unfurnished,34879.0
+Pune,Apartment,470.0,2,1.0,2,0,Semi-Furnished,13155.0
+Pune,Apartment,1784.0,3,3.0,20,0,Semi-Furnished,28159.0
+Thane,Apartment,1338.0,3,3.0,5,2,Semi-Furnished,36576.0
+Mumbai,Independent House,1655.0,5,5.0,25,1,Furnished,39748.0
+Nagpur,Apartment,1085.0,2,2.0,21,0,Semi-Furnished,20105.0
+Pune,Apartment,1396.0,3,3.0,20,1,Semi-Furnished,32515.0
+Mumbai,Apartment,1360.0,2,2.0,21,1,Furnished,31619.0
+Mumbai,Independent House,1688.0,6,5.0,13,3,Semi-Furnished,44043.0
+Mumbai,Independent House,869.0,2,1.0,11,2,Unfurnished,31350.0
+Pune,Apartment,873.0,2,2.0,0,1,Semi-Furnished,23704.0
+Pune,Villa,1020.0,3,2.0,9,2,Furnished,32557.0
+Mumbai,Independent House,1694.0,4,3.0,20,2,Unfurnished,29302.0
+Thane,Villa,1768.0,5,5.0,18,1,Unfurnished,42667.0
+Mumbai,Independent House,660.0,1,1.0,28,1,Unfurnished,20454.0
+Aurangabad,Independent House,1354.0,4,4.0,2,1,Unfurnished,29912.0
+Nagpur,Apartment,1118.0,2,2.0,27,0,Unfurnished,25582.0
+Nagpur,Independent House,1033.0,3,3.0,10,0,Unfurnished,19030.0
+Aurangabad,Independent House,1358.0,2,2.0,29,1,Semi-Furnished,28886.0
+Mumbai,Apartment,1914.0,5,5.0,15,2,Semi-Furnished,44504.0
+Mumbai,Apartment,1382.0,3,3.0,19,1,Semi-Furnished,28080.0
+Pune,Apartment,944.0,1,1.0,7,1,Semi-Furnished,21438.0
+Pune,Apartment,873.0,3,3.0,11,2,Semi-Furnished,22123.0
+Nashik,Apartment,1350.0,3,3.0,1,2,Unfurnished,32815.0
+Pune,Apartment,1249.0,3,3.0,22,3,Semi-Furnished,28420.0
+Pune,Apartment,1616.0,4,4.0,16,1,Unfurnished,38459.0
+Nashik,Apartment,1729.0,3,3.0,30,1,Semi-Furnished,29657.0
+Thane,Apartment,1249.0,2,2.0,6,0,Semi-Furnished,28045.0
+Thane,Apartment,1400.0,3,2.0,0,2,Unfurnished,25405.0
+Mumbai,Villa,1847.0,5,5.0,13,3,Unfurnished,49553.0
+Nagpur,Independent House,1691.0,3,3.0,5,1,Unfurnished,26942.0
+Nagpur,Independent House,768.0,4,4.0,4,1,Furnished,28544.0
+Mumbai,Villa,546.0,1,1.0,26,1,Semi-Furnished,19272.0
+Nagpur,Apartment,574.0,2,2.0,18,2,Semi-Furnished,11905.0
+Nagpur,Villa,410.0,1,1.0,25,2,Semi-Furnished,14981.0
+Nagpur,Independent House,1310.0,3,3.0,8,2,Semi-Furnished,30485.0
+Thane,Apartment,620.0,1,1.0,26,0,Semi-Furnished,8934.0
+Nagpur,Independent House,1433.0,3,2.0,6,1,Semi-Furnished,33352.0
+Nagpur,Apartment,,2,2.0,13,1,Unfurnished,24960.0
+Thane,Apartment,1547.0,3,2.0,30,2,Furnished,27723.0
+Mumbai,Apartment,1411.0,4,4.0,2,1,Unfurnished,36623.0
+Nashik,Villa,1211.0,3,3.0,4,0,Semi-Furnished,34501.0
+Pune,Apartment,1334.0,3,3.0,23,2,Unfurnished,27277.0
+Thane,Independent House,602.0,1,1.0,28,1,Semi-Furnished,9729.0
+Thane,Apartment,350.0,1,1.0,12,2,Unfurnished,13911.0
+Mumbai,Apartment,907.0,1,1.0,14,2,Semi-Furnished,27464.0
+Thane,Apartment,1322.0,3,2.0,17,0,Semi-Furnished,26684.0
+Mumbai,Apartment,586.0,2,2.0,19,1,Furnished,11225.0
+Pune,Independent House,1407.0,4,4.0,16,1,Unfurnished,24579.0
+Aurangabad,Apartment,1384.0,3,2.0,26,0,Semi-Furnished,21265.0
+Mumbai,Independent House,1182.0,2,1.0,1,1,Unfurnished,33385.0
+Nagpur,Apartment,,3,3.0,13,2,Semi-Furnished,24249.0
+Mumbai,Apartment,1092.0,3,3.0,16,2,Semi-Furnished,28491.0
+Nagpur,Apartment,,3,2.0,18,3,Furnished,28492.0
+Aurangabad,Villa,596.0,1,1.0,5,2,Unfurnished,8967.0
+Mumbai,Apartment,1573.0,3,3.0,1,1,Unfurnished,35863.0
+Nagpur,Apartment,1274.0,3,3.0,7,0,Unfurnished,24227.0
+Thane,Apartment,1355.0,3,3.0,30,1,Unfurnished,29589.0
+Thane,Apartment,813.0,2,1.0,3,1,Unfurnished,21227.0
+Nashik,Apartment,503.0,2,2.0,0,2,Unfurnished,12851.0
+Pune,Apartment,1646.0,3,3.0,10,1,Furnished,33560.0
+Mumbai,Apartment,508.0,1,1.0,28,0,Unfurnished,14323.0
+Nagpur,Villa,988.0,2,2.0,9,1,Unfurnished,20013.0
+Nagpur,Independent House,1081.0,3,3.0,14,0,Semi-Furnished,29691.0
+Pune,Independent House,1232.0,3,2.0,19,1,Furnished,33449.0
+Pune,Apartment,1265.0,2,2.0,24,1,Semi-Furnished,28141.0
+Nashik,Apartment,1120.0,2,2.0,0,3,Furnished,26364.0
+Nagpur,Apartment,526.0,2,2.0,20,0,Semi-Furnished,11691.0
+Nagpur,Independent House,1012.0,2,2.0,24,3,Unfurnished,25040.0
+Nashik,Apartment,1090.0,2,2.0,21,2,Furnished,24615.0
+Aurangabad,Apartment,1353.0,2,2.0,12,3,Unfurnished,24373.0
+Aurangabad,Apartment,1228.0,3,3.0,22,2,Unfurnished,26716.0
+Nashik,Apartment,1605.0,3,3.0,27,1,Semi-Furnished,32873.0
+Thane,Villa,1481.0,4,4.0,6,2,Unfurnished,39595.0
+Mumbai,Apartment,592.0,2,1.0,21,3,Unfurnished,15393.0
+Nashik,Apartment,1156.0,2,2.0,18,2,Unfurnished,19410.0
+Pune,Independent House,1314.0,2,2.0,16,0,Unfurnished,24480.0
+Pune,Apartment,915.0,2,2.0,7,1,Unfurnished,17526.0
+Thane,Independent House,1763.0,4,4.0,25,2,Semi-Furnished,35140.0
+Pune,Independent House,897.0,3,3.0,1,1,Semi-Furnished,27919.0
+Nashik,Apartment,586.0,1,1.0,26,0,Furnished,11808.0
+Mumbai,Apartment,382.0,2,2.0,9,1,Unfurnished,15181.0
+Nagpur,Apartment,933.0,2,1.0,5,0,Unfurnished,18406.0
+Nagpur,Apartment,935.0,2,2.0,10,1,Semi-Furnished,12496.0
+Mumbai,Apartment,972.0,1,1.0,23,1,Furnished,26695.0
+Nashik,Independent House,350.0,1,1.0,30,1,Unfurnished,7802.0
+Nashik,Apartment,1136.0,3,3.0,23,1,Semi-Furnished,20329.0
+Pune,Apartment,1616.0,4,3.0,6,1,Unfurnished,32986.0
+Nagpur,Apartment,863.0,2,1.0,3,2,Furnished,24258.0
+Mumbai,Independent House,1388.0,3,3.0,0,0,,34488.0
+Nagpur,Independent House,875.0,2,2.0,26,1,Semi-Furnished,24151.0
+Pune,Apartment,791.0,2,1.0,27,0,Semi-Furnished,22219.0
+Mumbai,Independent House,1704.0,5,5.0,22,3,Furnished,49727.0
+Pune,Apartment,1444.0,4,4.0,15,0,Furnished,34694.0
+Pune,Independent House,1514.0,4,4.0,29,3,Semi-Furnished,37041.0
+Nagpur,Apartment,2124.0,5,5.0,2,0,Semi-Furnished,36423.0
+Nagpur,Apartment,1146.0,3,,16,1,Furnished,23835.0
+Aurangabad,Villa,1140.0,4,4.0,6,2,Furnished,34946.0
+Mumbai,Independent House,1208.0,3,3.0,19,0,Unfurnished,31557.0
+Aurangabad,Apartment,1753.0,5,5.0,30,0,Furnished,27788.0
+Aurangabad,Apartment,1547.0,3,2.0,4,2,Semi-Furnished,31344.0
+Nagpur,Apartment,775.0,1,1.0,5,1,Semi-Furnished,14907.0
+Pune,Apartment,804.0,2,2.0,12,0,Semi-Furnished,20506.0
+Mumbai,Apartment,,3,2.0,11,2,Furnished,31778.0
+Nagpur,Apartment,1363.0,1,1.0,25,0,Semi-Furnished,22155.0
+Nagpur,Apartment,1347.0,4,4.0,27,1,Semi-Furnished,28030.0
+Aurangabad,Apartment,1381.0,4,4.0,23,0,Furnished,29015.0
+Aurangabad,Apartment,1070.0,3,3.0,30,1,Unfurnished,22805.0
+Pune,Independent House,1409.0,3,3.0,11,2,Semi-Furnished,27917.0
+Nashik,Independent House,1421.0,2,2.0,30,1,Semi-Furnished,28061.0
+Mumbai,Independent House,774.0,3,3.0,2,1,Unfurnished,26474.0
+Nashik,Independent House,622.0,3,3.0,2,1,Unfurnished,14130.0
+Pune,Apartment,1250.0,5,5.0,7,1,Semi-Furnished,31151.0
+Mumbai,Independent House,978.0,2,2.0,1,1,Semi-Furnished,32304.0
+Aurangabad,Independent House,545.0,1,1.0,28,3,Semi-Furnished,15099.0
+Aurangabad,Villa,1475.0,4,4.0,26,2,Semi-Furnished,34766.0
+Pune,Apartment,1327.0,2,2.0,8,2,Furnished,25816.0
+Aurangabad,Independent House,1736.0,4,4.0,25,2,Semi-Furnished,41559.0
+Pune,Independent House,1128.0,3,3.0,27,1,Semi-Furnished,21932.0
+Nashik,Apartment,1182.0,3,3.0,8,2,Unfurnished,26247.0
+Nashik,Apartment,544.0,1,1.0,10,1,Furnished,12255.0
+Pune,Apartment,1742.0,4,4.0,6,2,Unfurnished,36732.0
+Aurangabad,Apartment,1409.0,2,2.0,13,1,Semi-Furnished,32732.0
+Pune,Apartment,1525.0,3,3.0,0,2,Unfurnished,36319.0
+Thane,Independent House,1044.0,3,2.0,25,1,Semi-Furnished,28306.0
+Thane,Apartment,1124.0,2,2.0,19,2,Furnished,30658.0
+Thane,Apartment,1287.0,3,2.0,30,2,Furnished,36194.0
+Thane,Apartment,830.0,2,2.0,14,1,Unfurnished,12180.0
+Nagpur,Apartment,821.0,1,1.0,18,2,Semi-Furnished,11259.0
+Mumbai,Independent House,1987.0,5,5.0,27,0,Unfurnished,43460.0
+Nashik,Apartment,1291.0,2,2.0,8,1,Furnished,21348.0
+Mumbai,Apartment,857.0,1,1.0,12,1,Furnished,27003.0
+Mumbai,Independent House,548.0,1,1.0,9,3,Furnished,20148.0
+Nagpur,Villa,651.0,1,1.0,16,1,Semi-Furnished,
+Nagpur,Apartment,1284.0,4,4.0,22,0,Semi-Furnished,27796.0
+Aurangabad,Apartment,743.0,3,3.0,15,1,Unfurnished,19710.0
+Nagpur,Apartment,690.0,2,1.0,30,0,Unfurnished,15154.0
+Nashik,Apartment,1056.0,3,3.0,11,2,Unfurnished,20310.0
+Nagpur,Apartment,1295.0,3,3.0,10,1,Unfurnished,22997.0
+Pune,Independent House,1684.0,4,4.0,12,2,Semi-Furnished,37354.0
+Nagpur,Apartment,799.0,3,2.0,11,1,Semi-Furnished,18944.0
+Nashik,Apartment,851.0,4,3.0,15,1,Semi-Furnished,19439.0
+Pune,Apartment,1299.0,3,3.0,15,2,Furnished,25413.0
+Pune,Apartment,940.0,4,3.0,29,1,Semi-Furnished,16583.0
+Pune,Independent House,1495.0,4,4.0,15,0,Semi-Furnished,33738.0
+Mumbai,Apartment,947.0,3,3.0,30,1,Semi-Furnished,34446.0
+Nashik,Apartment,584.0,1,1.0,11,2,Unfurnished,18751.0
+Nagpur,Independent House,844.0,2,2.0,12,1,Semi-Furnished,19539.0
+Nashik,Apartment,490.0,3,3.0,3,0,Furnished,29460.0
+Aurangabad,Independent House,919.0,2,1.0,20,0,Furnished,16143.0
+Thane,Apartment,1344.0,2,2.0,20,2,Unfurnished,26563.0
+Pune,Independent House,1164.0,4,4.0,25,1,Semi-Furnished,25902.0
+Aurangabad,Apartment,1093.0,1,1.0,8,0,Unfurnished,21598.0
+Nagpur,Apartment,605.0,2,2.0,2,0,Unfurnished,21022.0
+Thane,Independent House,822.0,1,1.0,5,2,Semi-Furnished,19507.0
+Nagpur,Apartment,979.0,2,2.0,17,1,Furnished,22525.0
+Pune,Independent House,1245.0,2,2.0,28,1,Furnished,35094.0
+Nagpur,Villa,2203.0,5,5.0,27,1,Unfurnished,36286.0
+Aurangabad,Apartment,853.0,1,1.0,3,1,Furnished,21653.0
+Mumbai,Apartment,1536.0,4,3.0,18,1,Furnished,36676.0
+Thane,Independent House,656.0,2,2.0,25,3,Furnished,24108.0
+Nagpur,Apartment,705.0,1,1.0,19,1,Unfurnished,7041.0
+Aurangabad,Apartment,350.0,2,2.0,5,1,Semi-Furnished,17495.0
+Pune,Apartment,810.0,3,3.0,17,1,Semi-Furnished,18629.0
+Nagpur,Apartment,1577.0,2,2.0,20,1,Semi-Furnished,31618.0
+Nashik,Apartment,1129.0,2,2.0,11,1,Unfurnished,23878.0
+Nagpur,Independent House,1650.0,3,2.0,6,1,Unfurnished,30595.0
+Mumbai,Independent House,928.0,5,5.0,7,2,Furnished,36427.0
+Mumbai,Independent House,1585.0,4,4.0,22,2,Unfurnished,31858.0
+Nagpur,Independent House,904.0,1,1.0,20,2,Unfurnished,10175.0
+Pune,Villa,1510.0,4,4.0,21,2,Unfurnished,32001.0
+Pune,Apartment,1824.0,3,3.0,16,0,Semi-Furnished,31571.0
+Nagpur,Independent House,1041.0,2,2.0,27,0,Furnished,18388.0
+Thane,Apartment,570.0,2,1.0,23,0,Unfurnished,17589.0
+Mumbai,Apartment,1909.0,4,4.0,4,1,Semi-Furnished,43005.0
+Nagpur,Independent House,771.0,2,1.0,4,2,Unfurnished,19262.0
+Nashik,Apartment,899.0,3,3.0,8,3,Unfurnished,23419.0
+Pune,Apartment,1006.0,4,4.0,25,1,Unfurnished,27186.0
+Mumbai,Apartment,1521.0,4,4.0,28,2,Furnished,38589.0
+Pune,Independent House,1426.0,3,3.0,5,2,Unfurnished,30810.0
+Mumbai,Independent House,1412.0,3,3.0,29,0,Semi-Furnished,29497.0
+Nashik,Independent House,1022.0,3,3.0,2,0,Furnished,20973.0
+Pune,Independent House,1056.0,2,2.0,23,0,Semi-Furnished,24271.0
+Aurangabad,Apartment,1483.0,4,4.0,18,2,Unfurnished,32426.0
+Mumbai,Apartment,1837.0,4,3.0,6,1,Furnished,37754.0
+Mumbai,Apartment,614.0,3,3.0,19,1,Furnished,17643.0
+Nagpur,Independent House,1665.0,4,4.0,0,1,Unfurnished,39456.0
+Pune,Apartment,1545.0,2,2.0,14,1,Unfurnished,28336.0
+Pune,Apartment,1418.0,3,3.0,7,1,Furnished,33213.0
+Nagpur,Villa,849.0,3,3.0,4,0,Unfurnished,18596.0
+Nagpur,Apartment,1184.0,3,3.0,9,1,Semi-Furnished,24607.0
+Nashik,Independent House,1307.0,4,4.0,13,2,Semi-Furnished,24184.0
+Pune,Apartment,876.0,1,1.0,23,3,Unfurnished,24885.0
+Nashik,Independent House,1641.0,3,3.0,26,0,Furnished,22993.0
+Nagpur,Apartment,949.0,3,3.0,13,1,Semi-Furnished,25303.0
+Nashik,Independent House,1793.0,4,3.0,1,1,Furnished,32980.0
+Nagpur,Villa,519.0,1,1.0,9,2,Semi-Furnished,15262.0
+Aurangabad,Independent House,571.0,2,1.0,7,1,Semi-Furnished,17623.0
+Thane,Apartment,,1,1.0,5,1,Unfurnished,8430.0
+Nashik,Villa,1448.0,2,1.0,9,1,Semi-Furnished,29680.0
+Pune,Independent House,768.0,1,1.0,9,0,Unfurnished,14723.0
+Nagpur,Independent House,803.0,2,1.0,2,3,Semi-Furnished,21182.0
+Nashik,Apartment,1531.0,3,,17,1,Unfurnished,27198.0
+Mumbai,Independent House,1877.0,4,3.0,21,1,Semi-Furnished,34249.0
+Nagpur,Villa,831.0,1,1.0,3,1,Furnished,23453.0
+Mumbai,Independent House,1721.0,5,5.0,15,0,Furnished,48230.0
+Nagpur,Apartment,1374.0,2,2.0,16,1,Semi-Furnished,33278.0
+Pune,Villa,1141.0,3,3.0,16,1,Unfurnished,33520.0
+Mumbai,Apartment,644.0,1,1.0,5,2,Furnished,22241.0
+Aurangabad,Apartment,553.0,2,2.0,15,1,Unfurnished,12737.0
+Pune,Villa,1172.0,2,2.0,4,1,Semi-Furnished,27797.0
+Nagpur,Apartment,1202.0,3,3.0,17,2,Semi-Furnished,29934.0
+Pune,Apartment,855.0,1,1.0,3,2,Semi-Furnished,18293.0
+Nagpur,Apartment,729.0,1,1.0,19,2,Unfurnished,8848.0
+Thane,Villa,592.0,2,2.0,15,0,Semi-Furnished,16413.0
+Aurangabad,Villa,1295.0,4,4.0,1,2,Semi-Furnished,33766.0
+Mumbai,Apartment,1429.0,4,4.0,3,0,Semi-Furnished,37197.0
+Nagpur,Apartment,1448.0,3,3.0,20,1,Unfurnished,31539.0
+Nagpur,Apartment,1404.0,3,3.0,18,0,Unfurnished,24534.0
+Thane,Apartment,917.0,2,2.0,26,1,Unfurnished,20883.0
+Nagpur,Apartment,1818.0,3,3.0,23,1,Furnished,37949.0
+Nagpur,Apartment,722.0,2,2.0,5,1,Unfurnished,17368.0
+Aurangabad,Independent House,1385.0,5,4.0,10,0,Furnished,32439.0
+Pune,Apartment,977.0,2,2.0,6,1,Semi-Furnished,21534.0
+Pune,Apartment,676.0,1,1.0,30,2,Semi-Furnished,18263.0
+Pune,Independent House,874.0,1,1.0,2,0,Unfurnished,11124.0
+Nashik,Apartment,1375.0,3,3.0,26,2,Unfurnished,28549.0
+Mumbai,Apartment,1603.0,3,3.0,3,1,Semi-Furnished,42835.0
+Aurangabad,Independent House,1282.0,4,4.0,29,0,Unfurnished,25299.0
+Mumbai,Apartment,350.0,2,2.0,6,1,Furnished,19730.0
+Pune,Apartment,1455.0,3,2.0,25,0,Semi-Furnished,27205.0
+Nagpur,Independent House,350.0,2,2.0,10,2,Unfurnished,14767.0
+Nashik,Apartment,1956.0,6,5.0,10,1,Unfurnished,40483.0
+Nagpur,Apartment,1238.0,2,2.0,11,1,Semi-Furnished,26565.0
+Mumbai,Apartment,1208.0,3,3.0,8,1,Semi-Furnished,31043.0
+Mumbai,Villa,1569.0,4,4.0,2,2,Semi-Furnished,44780.0
+Thane,Apartment,1028.0,3,3.0,7,0,Furnished,30912.0
+Nagpur,Villa,1039.0,1,1.0,24,3,Unfurnished,21027.0
+Nagpur,Independent House,986.0,2,1.0,29,0,Furnished,16207.0
+Nashik,Villa,1201.0,2,2.0,12,1,Semi-Furnished,23818.0
+Pune,Apartment,1182.0,2,2.0,25,1,Furnished,18951.0
+Nagpur,Apartment,1243.0,3,3.0,18,1,Unfurnished,22345.0
+Aurangabad,Apartment,350.0,1,1.0,11,2,Unfurnished,9938.0
+Nashik,Villa,1107.0,3,3.0,12,0,Furnished,25311.0
+Nagpur,Apartment,476.0,2,2.0,12,0,Semi-Furnished,17477.0
+Nagpur,Apartment,2294.0,5,5.0,12,3,Unfurnished,43724.0
+Aurangabad,Apartment,1482.0,4,4.0,18,0,Semi-Furnished,30461.0
+Mumbai,Independent House,1539.0,4,4.0,4,2,Semi-Furnished,42541.0
+Thane,Apartment,1346.0,4,4.0,8,1,Semi-Furnished,32921.0
+Mumbai,Apartment,1429.0,3,2.0,13,2,Semi-Furnished,37321.0
+Nagpur,Apartment,769.0,2,2.0,21,0,Furnished,23101.0
+Nagpur,Independent House,1478.0,3,2.0,14,2,Furnished,33709.0
+Pune,Apartment,1508.0,4,4.0,9,2,Semi-Furnished,30516.0
+Nashik,Apartment,1223.0,2,2.0,9,1,,29101.0
+Nagpur,Apartment,1473.0,3,3.0,7,0,Semi-Furnished,28015.0
+Pune,Apartment,1595.0,4,4.0,17,0,Semi-Furnished,29109.0
+Pune,Apartment,1154.0,2,1.0,30,0,Unfurnished,26188.0
+Nashik,Independent House,678.0,2,2.0,2,1,Semi-Furnished,19294.0
+Nagpur,Independent House,1494.0,3,3.0,0,2,Semi-Furnished,29664.0
+Aurangabad,Apartment,1792.0,3,3.0,22,2,Unfurnished,36418.0
+Pune,Independent House,647.0,1,1.0,2,1,Semi-Furnished,17979.0
+Aurangabad,Apartment,1640.0,5,5.0,3,1,Semi-Furnished,33100.0
+Aurangabad,Apartment,1259.0,3,3.0,6,0,Furnished,29800.0
+Aurangabad,Apartment,1409.0,4,4.0,14,2,Semi-Furnished,30010.0
+Pune,Apartment,1506.0,2,2.0,17,1,Furnished,30876.0
+Aurangabad,Apartment,704.0,1,1.0,9,1,Unfurnished,22358.0
+Nagpur,Independent House,1273.0,3,3.0,25,1,Furnished,28394.0
+Pune,Apartment,1580.0,3,3.0,14,2,Unfurnished,33153.0
+Nagpur,Villa,1750.0,5,5.0,12,1,Unfurnished,39025.0
+Mumbai,Apartment,1518.0,4,4.0,3,1,Unfurnished,36934.0
+Nagpur,Apartment,758.0,1,1.0,5,1,Unfurnished,16908.0
+Thane,Apartment,1237.0,4,4.0,22,0,Unfurnished,28508.0
+Nagpur,Independent House,1047.0,4,3.0,5,2,Semi-Furnished,29518.0
+Mumbai,Independent House,1178.0,3,3.0,3,2,Semi-Furnished,37916.0
+Aurangabad,Apartment,1619.0,4,4.0,0,2,Semi-Furnished,34870.0
+Nagpur,Apartment,564.0,1,1.0,21,0,Semi-Furnished,5170.0
+Mumbai,Apartment,1371.0,3,3.0,10,1,Unfurnished,28748.0
+Mumbai,Apartment,1339.0,3,3.0,11,0,Furnished,33612.0
+Nashik,Apartment,742.0,1,1.0,11,0,Unfurnished,16595.0
+Nashik,Apartment,1626.0,4,4.0,4,0,Semi-Furnished,29967.0
+Aurangabad,Independent House,904.0,2,2.0,12,1,Furnished,25238.0
+Aurangabad,Apartment,1170.0,4,4.0,0,2,Unfurnished,24416.0
+Mumbai,Villa,350.0,1,1.0,14,2,Furnished,9633.0
+Pune,Apartment,1623.0,4,4.0,11,1,Furnished,35471.0
+Nagpur,Apartment,1032.0,2,1.0,30,1,Semi-Furnished,20600.0
+Nagpur,Independent House,1018.0,3,3.0,22,2,Furnished,19931.0
+Aurangabad,Apartment,1767.0,4,4.0,16,1,Furnished,31251.0
+Pune,Apartment,350.0,1,1.0,14,1,Unfurnished,8892.0
+Aurangabad,Apartment,1518.0,4,4.0,30,2,Furnished,29091.0
+Pune,Apartment,1596.0,5,5.0,10,1,Unfurnished,38791.0
+Nagpur,Villa,350.0,1,1.0,12,1,Unfurnished,13138.0
+Pune,Apartment,1262.0,4,4.0,23,1,Unfurnished,29439.0
+Pune,Apartment,990.0,1,1.0,3,1,,16979.0
+Nagpur,Apartment,707.0,3,3.0,5,2,Unfurnished,13652.0
+Pune,Apartment,605.0,2,1.0,11,0,Semi-Furnished,11683.0
+Aurangabad,Independent House,1457.0,3,3.0,28,0,Unfurnished,34203.0
+Pune,Apartment,1646.0,4,4.0,23,2,Semi-Furnished,37014.0
+Mumbai,Apartment,676.0,3,2.0,2,2,Semi-Furnished,22429.0
+Thane,Apartment,751.0,2,2.0,0,0,Semi-Furnished,21272.0
+Nagpur,Apartment,1499.0,3,2.0,22,3,Semi-Furnished,25943.0
+Mumbai,Apartment,2176.0,6,5.0,13,1,Unfurnished,47819.0
+Thane,Villa,492.0,1,1.0,19,1,Semi-Furnished,20272.0
+Mumbai,Independent House,532.0,2,2.0,21,2,Semi-Furnished,19877.0
+Mumbai,Apartment,689.0,1,1.0,9,2,Semi-Furnished,18903.0
+Mumbai,Apartment,695.0,1,1.0,19,1,Semi-Furnished,24880.0
+Nagpur,Apartment,1647.0,3,3.0,22,2,Furnished,29951.0
+Nashik,Independent House,714.0,2,2.0,18,1,Semi-Furnished,14753.0
+Thane,Independent House,2108.0,4,3.0,16,1,Furnished,41924.0
+Thane,Independent House,1350.0,4,4.0,1,2,Semi-Furnished,42976.0
+Mumbai,Apartment,1589.0,2,2.0,25,1,Semi-Furnished,34274.0
+Pune,Apartment,1422.0,3,3.0,19,3,Unfurnished,26230.0
+Nashik,Apartment,709.0,2,1.0,14,1,Semi-Furnished,16527.0
+Thane,Apartment,553.0,1,1.0,20,2,Unfurnished,15765.0
+Thane,Apartment,1559.0,4,4.0,16,2,Semi-Furnished,38330.0
+Pune,Apartment,1678.0,4,4.0,0,1,Unfurnished,43106.0
+Thane,Independent House,1340.0,4,4.0,19,0,Unfurnished,36886.0
+Nashik,Apartment,,2,2.0,7,2,Semi-Furnished,19310.0
+Aurangabad,Apartment,1198.0,3,3.0,2,1,Semi-Furnished,33161.0
+Nagpur,Apartment,1251.0,2,2.0,10,0,Furnished,27062.0
+Thane,Independent House,572.0,2,1.0,3,0,Furnished,25703.0
+Nashik,Apartment,1182.0,3,3.0,26,2,Semi-Furnished,29667.0
+Nagpur,Independent House,1157.0,2,2.0,4,3,Semi-Furnished,24567.0
+Mumbai,Apartment,387.0,1,1.0,1,0,Furnished,17404.0
+Nagpur,Apartment,350.0,1,1.0,20,2,Semi-Furnished,14446.0
+Nashik,Apartment,1044.0,2,1.0,6,1,Unfurnished,20727.0
+Mumbai,Apartment,350.0,1,1.0,26,2,Semi-Furnished,11571.0
+Mumbai,Villa,350.0,1,1.0,23,1,Semi-Furnished,20503.0
+Aurangabad,Independent House,404.0,1,1.0,8,2,Semi-Furnished,11009.0
+Nashik,Independent House,1236.0,3,3.0,28,1,Semi-Furnished,26636.0
+Nagpur,Independent House,1133.0,2,2.0,22,2,Furnished,27881.0
+Nashik,Apartment,1186.0,2,2.0,12,1,Unfurnished,27115.0
+Mumbai,Independent House,1887.0,4,4.0,7,1,Unfurnished,42137.0
+Nagpur,Independent House,1378.0,3,3.0,0,1,Unfurnished,28158.0
+Pune,Independent House,1821.0,4,3.0,17,3,Unfurnished,38752.0
+Mumbai,Villa,1235.0,4,4.0,27,1,Unfurnished,33499.0
+Aurangabad,Apartment,1616.0,4,4.0,24,2,Semi-Furnished,30978.0
+Aurangabad,Apartment,1833.0,6,5.0,5,1,Semi-Furnished,36461.0
+Nagpur,Villa,2014.0,4,4.0,19,0,Unfurnished,39176.0
+Pune,Apartment,1057.0,2,2.0,16,1,Semi-Furnished,18405.0
+Aurangabad,Villa,629.0,1,1.0,25,2,Furnished,16661.0
+Mumbai,Apartment,1177.0,2,1.0,20,1,Furnished,23340.0
+Aurangabad,Apartment,1740.0,5,5.0,1,2,Semi-Furnished,40609.0
+Mumbai,Independent House,1837.0,4,3.0,2,1,Semi-Furnished,38590.0
+Nagpur,Apartment,1207.0,3,2.0,13,2,Semi-Furnished,30942.0
+Mumbai,Apartment,1313.0,4,4.0,29,3,Semi-Furnished,34325.0
+Mumbai,Apartment,1843.0,4,4.0,27,1,Unfurnished,44295.0
+Aurangabad,Apartment,1228.0,3,3.0,6,0,Semi-Furnished,26850.0
+Pune,Villa,1444.0,3,3.0,9,1,Semi-Furnished,31974.0
+Nagpur,Independent House,1554.0,4,4.0,29,2,Semi-Furnished,35398.0
+Nashik,Apartment,1054.0,4,3.0,26,1,Semi-Furnished,23607.0
+Pune,Apartment,780.0,2,2.0,16,3,Furnished,27375.0
+Mumbai,Independent House,2225.0,5,4.0,7,2,Unfurnished,43968.0
+Thane,Apartment,896.0,2,2.0,8,2,Unfurnished,24987.0
+Nashik,Apartment,687.0,3,2.0,16,2,Semi-Furnished,19016.0
+Nashik,Apartment,1038.0,2,2.0,13,3,Semi-Furnished,31220.0
+Thane,Villa,1219.0,4,4.0,17,1,Furnished,32156.0
+Nashik,Apartment,1278.0,2,2.0,19,2,Semi-Furnished,24189.0
+Thane,Apartment,1008.0,2,2.0,13,1,Semi-Furnished,26411.0
+Mumbai,Apartment,1368.0,4,4.0,3,3,Unfurnished,41184.0
+Mumbai,Apartment,1897.0,5,4.0,19,0,Unfurnished,44752.0
+Pune,Apartment,1006.0,2,2.0,1,2,Unfurnished,26751.0
+Nagpur,Apartment,1169.0,4,4.0,0,1,Furnished,23039.0
+Mumbai,Apartment,1758.0,4,4.0,2,0,Furnished,42219.0
+Nagpur,Villa,712.0,2,2.0,6,3,Semi-Furnished,17894.0
+Nagpur,Apartment,630.0,1,1.0,6,0,Furnished,9693.0
+Nashik,Apartment,847.0,1,1.0,22,1,Furnished,
+Nashik,Apartment,1101.0,3,3.0,17,2,Semi-Furnished,22545.0
+Nagpur,Apartment,1541.0,5,5.0,5,1,Semi-Furnished,33039.0
+Nagpur,Apartment,436.0,1,1.0,15,1,Furnished,9406.0
+Mumbai,Apartment,856.0,3,3.0,14,1,Semi-Furnished,30531.0
+Pune,Apartment,663.0,1,1.0,17,1,Unfurnished,19759.0
+Mumbai,Independent House,456.0,1,1.0,18,2,Semi-Furnished,20900.0
+Nagpur,Apartment,587.0,2,2.0,22,0,Semi-Furnished,21183.0
+Aurangabad,Independent House,1477.0,4,4.0,27,1,Semi-Furnished,36985.0
+Pune,Apartment,1194.0,3,3.0,26,1,Semi-Furnished,32966.0
+Pune,Apartment,1219.0,2,2.0,19,2,Furnished,20047.0
+Pune,Apartment,1419.0,3,2.0,29,2,Unfurnished,30049.0
+Mumbai,Apartment,1341.0,4,4.0,13,2,Unfurnished,25058.0
+Thane,Apartment,1337.0,4,4.0,0,1,Semi-Furnished,35636.0
+Nagpur,Independent House,1984.0,5,5.0,28,2,Semi-Furnished,37821.0
+Nagpur,Villa,1443.0,4,3.0,0,1,Semi-Furnished,33025.0
+Nagpur,Independent House,350.0,1,1.0,10,2,Unfurnished,12469.0
+Nashik,Independent House,1399.0,4,4.0,4,1,Furnished,24431.0
+Pune,Apartment,1574.0,5,5.0,28,1,Furnished,35953.0
+Thane,Apartment,1368.0,4,3.0,10,0,Semi-Furnished,33968.0
+Nagpur,Independent House,887.0,3,3.0,8,1,Semi-Furnished,24563.0
+Mumbai,Independent House,698.0,1,1.0,23,1,Unfurnished,19621.0
+Nashik,Apartment,1170.0,2,2.0,14,1,Unfurnished,19353.0
+Mumbai,Villa,1448.0,4,4.0,11,1,Semi-Furnished,45093.0
+Pune,Villa,1531.0,4,3.0,17,2,Semi-Furnished,35907.0
+Aurangabad,Apartment,350.0,1,1.0,22,3,Furnished,12740.0
+Mumbai,Apartment,1297.0,3,2.0,24,1,Unfurnished,37866.0
+Thane,Apartment,1711.0,3,3.0,19,1,Semi-Furnished,30867.0
+Nagpur,Apartment,1488.0,3,3.0,21,1,Unfurnished,26033.0
+Mumbai,Apartment,2268.0,4,4.0,9,1,Semi-Furnished,52408.0
+Mumbai,Apartment,844.0,2,1.0,3,2,Semi-Furnished,25464.0
+Thane,Villa,618.0,1,1.0,14,0,Unfurnished,17639.0
+Nagpur,Independent House,1538.0,4,4.0,3,1,Unfurnished,36515.0
+Aurangabad,Villa,1811.0,3,3.0,27,1,Unfurnished,31610.0
+Nashik,Independent House,707.0,1,1.0,20,1,Unfurnished,14156.0
+Aurangabad,Apartment,1171.0,3,3.0,28,2,Furnished,25591.0
+Mumbai,Independent House,1255.0,3,2.0,0,1,Unfurnished,27951.0
+Pune,Apartment,1334.0,2,2.0,2,1,Semi-Furnished,30090.0
+Aurangabad,Villa,1702.0,2,2.0,3,1,Furnished,36889.0
+Pune,Apartment,2179.0,5,5.0,15,2,Semi-Furnished,37436.0
+Nagpur,Apartment,900.0,2,2.0,10,1,Semi-Furnished,22142.0
+Nashik,Independent House,1014.0,1,1.0,14,3,Unfurnished,16978.0
+Aurangabad,Apartment,493.0,2,2.0,25,1,Semi-Furnished,13457.0
+Aurangabad,Apartment,1491.0,4,4.0,0,0,Unfurnished,31380.0
+Pune,Apartment,657.0,1,1.0,8,1,Semi-Furnished,12737.0
+Nashik,Apartment,1205.0,3,3.0,19,1,Furnished,24455.0
+Nashik,Apartment,1353.0,2,2.0,12,1,Unfurnished,21023.0
+Pune,Apartment,1732.0,5,5.0,17,2,Semi-Furnished,40468.0
+Nashik,Apartment,1127.0,4,4.0,19,0,Semi-Furnished,28495.0
+Thane,Apartment,937.0,3,3.0,19,1,Unfurnished,26660.0
+Pune,Apartment,870.0,1,1.0,27,0,Furnished,16685.0
+Pune,Apartment,1579.0,3,2.0,23,1,Furnished,26565.0
+Mumbai,Independent House,999.0,1,1.0,25,0,Unfurnished,21169.0
+Aurangabad,Apartment,1174.0,2,1.0,28,2,Semi-Furnished,18995.0
+Mumbai,Apartment,1482.0,5,5.0,19,2,Semi-Furnished,41702.0
+Thane,Apartment,1716.0,4,4.0,16,1,Furnished,38012.0
+Thane,Apartment,1654.0,4,4.0,25,1,Semi-Furnished,30754.0
+Nashik,Apartment,535.0,1,1.0,14,3,Unfurnished,14823.0
+Nashik,Apartment,674.0,1,1.0,5,0,Unfurnished,9718.0
+Nagpur,Apartment,1306.0,3,3.0,28,1,Furnished,25520.0
+Pune,Apartment,1401.0,4,4.0,8,1,Furnished,38315.0
+Aurangabad,Apartment,1270.0,3,3.0,26,0,Semi-Furnished,30550.0
+Pune,Apartment,1720.0,4,4.0,17,2,Semi-Furnished,36483.0
+Nagpur,Independent House,1822.0,4,4.0,28,1,Unfurnished,30539.0
+Nagpur,Apartment,1117.0,3,3.0,4,0,Unfurnished,22067.0
+Nagpur,Independent House,1229.0,3,3.0,7,2,Semi-Furnished,28606.0
+Mumbai,Independent House,1625.0,3,3.0,15,1,Semi-Furnished,40854.0
+Thane,Apartment,1529.0,3,3.0,7,1,Unfurnished,30841.0
+Pune,Apartment,712.0,2,2.0,29,3,Semi-Furnished,22676.0
+Aurangabad,Independent House,585.0,1,1.0,2,2,Unfurnished,12991.0
+Nagpur,Independent House,380.0,1,1.0,14,1,Unfurnished,8325.0
+Aurangabad,Independent House,1143.0,2,2.0,7,1,Unfurnished,21644.0
+Thane,Apartment,891.0,2,2.0,2,1,Semi-Furnished,22142.0
+Mumbai,Apartment,851.0,2,2.0,9,2,Semi-Furnished,32271.0
+Pune,Apartment,478.0,1,1.0,22,2,Unfurnished,16318.0
+Thane,Apartment,1123.0,3,3.0,7,1,Furnished,28349.0
+Nagpur,Independent House,489.0,2,1.0,14,2,Semi-Furnished,16841.0
+Thane,Apartment,637.0,2,2.0,8,1,Unfurnished,15780.0
+Thane,Independent House,990.0,2,2.0,16,1,Unfurnished,17710.0
+Thane,Apartment,1346.0,4,4.0,30,1,Furnished,34041.0
+Aurangabad,Apartment,1158.0,3,3.0,22,1,Unfurnished,33835.0
+Mumbai,Apartment,1441.0,3,3.0,15,1,Unfurnished,32584.0
+Nashik,Apartment,1115.0,3,3.0,5,2,Unfurnished,24519.0
+Mumbai,Apartment,960.0,2,2.0,10,0,Unfurnished,18702.0
+Pune,Apartment,1002.0,1,1.0,5,3,Semi-Furnished,18428.0
+Thane,Villa,754.0,2,2.0,5,0,Unfurnished,22654.0
+Nagpur,Independent House,1155.0,2,1.0,21,1,Semi-Furnished,22476.0
+Pune,Independent House,1650.0,4,4.0,21,0,Semi-Furnished,33699.0
+Thane,Apartment,,2,2.0,10,3,Unfurnished,31408.0
+Thane,Apartment,1451.0,4,4.0,2,2,Furnished,36919.0
+Pune,Independent House,1303.0,5,5.0,18,1,Furnished,33869.0
+Thane,Villa,1239.0,2,2.0,26,1,Semi-Furnished,32846.0
+Aurangabad,Independent House,1184.0,2,2.0,28,1,Semi-Furnished,27226.0
+Nashik,Apartment,680.0,1,1.0,15,2,Unfurnished,16762.0
+Mumbai,Independent House,661.0,1,1.0,3,1,Semi-Furnished,17233.0
+Pune,Apartment,735.0,2,1.0,28,1,Furnished,10682.0
+Nagpur,Apartment,1540.0,4,4.0,24,1,Semi-Furnished,35912.0
+Pune,Apartment,871.0,1,1.0,22,1,Unfurnished,19909.0
+Pune,Villa,1410.0,3,3.0,21,1,Unfurnished,32965.0
+Nagpur,Apartment,653.0,1,1.0,1,2,Semi-Furnished,11965.0
+Nagpur,Independent House,1023.0,3,2.0,24,2,Unfurnished,25052.0
+Pune,Apartment,724.0,1,1.0,21,1,Unfurnished,16034.0
+Mumbai,Apartment,1434.0,4,4.0,5,1,Unfurnished,37223.0
+Nashik,Apartment,1978.0,5,5.0,8,1,Furnished,39630.0
+Mumbai,Apartment,613.0,1,1.0,6,1,Semi-Furnished,17177.0
+Mumbai,Apartment,1265.0,2,2.0,6,1,Semi-Furnished,30197.0
+Aurangabad,Independent House,789.0,3,3.0,12,2,Semi-Furnished,24169.0
+Aurangabad,Apartment,1444.0,4,4.0,11,1,Semi-Furnished,37162.0
+Pune,Apartment,1855.0,4,3.0,29,1,Semi-Furnished,34792.0
+Mumbai,Apartment,920.0,2,2.0,30,2,Semi-Furnished,26204.0
+Thane,Independent House,1570.0,2,2.0,2,1,Unfurnished,36519.0
+Nagpur,Independent House,1095.0,2,2.0,18,1,Semi-Furnished,29515.0
+Mumbai,Apartment,836.0,2,2.0,5,1,Semi-Furnished,22678.0
+Nashik,Independent House,981.0,3,3.0,14,1,Semi-Furnished,28418.0
+Pune,Apartment,1644.0,5,5.0,0,0,Furnished,38356.0
+Nashik,Independent House,1330.0,3,3.0,2,3,Furnished,36182.0
+Aurangabad,Independent House,1116.0,3,2.0,9,1,Semi-Furnished,25635.0
+Nashik,Apartment,1078.0,2,2.0,23,1,Unfurnished,25970.0
+Mumbai,Apartment,886.0,3,2.0,6,1,Semi-Furnished,24316.0
+Nashik,Independent House,1430.0,3,2.0,22,1,Unfurnished,33847.0
+Nashik,Villa,2072.0,5,5.0,20,1,Semi-Furnished,41389.0
+Pune,Independent House,1081.0,2,2.0,26,3,Unfurnished,28616.0
+Nagpur,Independent House,709.0,3,3.0,15,1,Unfurnished,13248.0
+Thane,Villa,1316.0,3,2.0,9,1,Semi-Furnished,37085.0
+Pune,Apartment,1382.0,4,3.0,12,0,Semi-Furnished,25375.0
+Pune,Apartment,1615.0,3,3.0,3,1,Semi-Furnished,33633.0
+Pune,Independent House,635.0,2,1.0,6,0,Semi-Furnished,22023.0
+Pune,Apartment,1279.0,4,4.0,25,1,Unfurnished,28958.0
+Mumbai,Apartment,789.0,3,3.0,6,1,Furnished,19412.0
+Mumbai,Apartment,1744.0,4,4.0,8,2,Unfurnished,42527.0
+Pune,Apartment,1478.0,4,4.0,14,2,Semi-Furnished,39486.0
+Nagpur,Apartment,1072.0,3,3.0,8,1,Unfurnished,26664.0
+Thane,Apartment,631.0,2,2.0,6,1,Furnished,18558.0
+Nagpur,Independent House,1971.0,5,4.0,10,0,Furnished,41859.0
+Thane,Independent House,1090.0,3,3.0,8,3,Unfurnished,35396.0
+Nagpur,Apartment,1542.0,4,3.0,11,1,Unfurnished,36193.0
+Mumbai,Independent House,350.0,1,1.0,17,1,Furnished,9619.0
+Aurangabad,Apartment,1210.0,3,3.0,0,0,Furnished,31864.0
+Nashik,Apartment,1487.0,3,3.0,18,2,Semi-Furnished,23426.0
+Nashik,Apartment,350.0,2,2.0,9,1,Unfurnished,4931.0
+Nagpur,Apartment,1271.0,3,3.0,22,1,Unfurnished,24872.0
+Aurangabad,Independent House,1699.0,5,5.0,16,1,Semi-Furnished,33297.0
+Mumbai,Apartment,521.0,1,1.0,17,1,Semi-Furnished,21462.0
+Thane,Apartment,1097.0,3,3.0,0,2,Unfurnished,29076.0
+Thane,Apartment,1003.0,3,3.0,20,0,Semi-Furnished,20123.0
+Nashik,Independent House,883.0,2,2.0,12,1,Semi-Furnished,24097.0
+Aurangabad,Apartment,884.0,2,2.0,22,2,Semi-Furnished,12449.0
+Thane,Apartment,767.0,2,2.0,0,1,Semi-Furnished,24801.0
+Nashik,Apartment,822.0,2,2.0,3,2,Semi-Furnished,22943.0
+Mumbai,Apartment,1124.0,3,3.0,23,2,Semi-Furnished,30682.0
+Mumbai,Apartment,1183.0,4,4.0,2,1,Semi-Furnished,44807.0
+Mumbai,Apartment,579.0,2,2.0,26,1,Unfurnished,15597.0
+Mumbai,Apartment,893.0,2,2.0,18,1,Semi-Furnished,18909.0
+Mumbai,Apartment,1193.0,3,3.0,11,1,Semi-Furnished,33519.0
+Nagpur,Apartment,1660.0,3,3.0,1,1,Semi-Furnished,31571.0
+Nagpur,Apartment,1665.0,2,2.0,16,1,Furnished,30626.0
+Pune,Apartment,1138.0,2,2.0,1,0,Semi-Furnished,19361.0
+Pune,Apartment,1199.0,3,3.0,13,2,Semi-Furnished,25912.0
+Nashik,Apartment,547.0,1,1.0,5,2,Unfurnished,13001.0
+Thane,Independent House,1182.0,3,3.0,10,1,Unfurnished,22583.0
+Pune,Independent House,350.0,2,2.0,22,2,Semi-Furnished,17236.0
+Aurangabad,Apartment,986.0,2,2.0,25,0,Furnished,15885.0
+Pune,Apartment,593.0,2,2.0,9,0,Semi-Furnished,15346.0
+Nashik,Apartment,825.0,2,2.0,24,2,Semi-Furnished,19626.0
+Nagpur,Independent House,1207.0,1,1.0,0,2,Unfurnished,26500.0
+Mumbai,Apartment,1237.0,3,3.0,1,1,Unfurnished,39666.0
+Mumbai,Independent House,1683.0,3,3.0,17,1,Unfurnished,35982.0
+Aurangabad,Apartment,1242.0,3,3.0,3,2,Unfurnished,28668.0
+Nagpur,Apartment,931.0,1,1.0,7,1,Unfurnished,19982.0
+Mumbai,Independent House,1419.0,3,3.0,27,3,Semi-Furnished,36697.0
+Aurangabad,Independent House,439.0,1,1.0,8,0,Unfurnished,3500.0
+Nashik,Apartment,1859.0,5,5.0,5,2,Unfurnished,39728.0
+Nagpur,Villa,,1,1.0,20,1,Unfurnished,9713.0
+Aurangabad,Independent House,1426.0,2,2.0,30,1,Semi-Furnished,24161.0
+Nagpur,Apartment,1376.0,3,3.0,14,2,Semi-Furnished,29755.0
+Nagpur,Apartment,899.0,1,1.0,29,3,Furnished,21252.0
+Nagpur,Apartment,956.0,1,1.0,1,1,Unfurnished,19918.0
+Aurangabad,Apartment,514.0,1,1.0,18,0,Unfurnished,12382.0
+Aurangabad,Independent House,1191.0,3,3.0,12,2,Semi-Furnished,26618.0
+Aurangabad,Apartment,1373.0,3,3.0,26,1,Furnished,23762.0
+Nashik,Independent House,915.0,3,2.0,11,1,Unfurnished,29093.0
+Aurangabad,Villa,1325.0,4,4.0,1,1,Unfurnished,28537.0
+Thane,Independent House,1433.0,4,4.0,24,0,Semi-Furnished,33883.0
+Mumbai,Apartment,820.0,1,1.0,11,0,Unfurnished,21817.0
+Mumbai,Apartment,1504.0,3,3.0,3,0,Semi-Furnished,31205.0
+Thane,Apartment,1338.0,3,3.0,12,0,Furnished,31939.0
+Mumbai,Apartment,1175.0,2,2.0,17,0,Semi-Furnished,29444.0
+Nagpur,Apartment,1469.0,3,3.0,7,2,Unfurnished,30971.0
+Thane,Apartment,1276.0,2,2.0,0,1,Unfurnished,29273.0
+Nagpur,Apartment,839.0,2,2.0,29,0,Semi-Furnished,18638.0
+Mumbai,Independent House,873.0,2,1.0,27,2,Semi-Furnished,18265.0
+Thane,Independent House,1239.0,4,4.0,24,3,Unfurnished,34147.0
+Nashik,Apartment,1610.0,4,4.0,6,2,Semi-Furnished,38887.0
+Mumbai,Apartment,1220.0,3,3.0,23,1,Unfurnished,28432.0
+Mumbai,Independent House,979.0,2,2.0,24,1,Unfurnished,20582.0
+Pune,Villa,1162.0,4,4.0,25,1,Furnished,25903.0
+Mumbai,Villa,650.0,2,1.0,22,2,Unfurnished,21206.0
+Nashik,Villa,1625.0,4,4.0,19,1,Semi-Furnished,33057.0
+Mumbai,Independent House,1738.0,3,3.0,27,1,Semi-Furnished,43125.0
+Nashik,Independent House,1844.0,3,2.0,6,2,Furnished,33444.0
+Thane,Apartment,1516.0,4,4.0,11,2,Semi-Furnished,35398.0
+Mumbai,Villa,859.0,2,2.0,7,2,Unfurnished,21521.0
+Nashik,Apartment,1087.0,3,2.0,13,1,Unfurnished,25664.0
+Aurangabad,Apartment,975.0,2,2.0,27,1,Semi-Furnished,23688.0
+Mumbai,Villa,1322.0,3,3.0,25,2,Semi-Furnished,36596.0
+Pune,Villa,1705.0,4,3.0,12,0,Semi-Furnished,40582.0
+Aurangabad,Apartment,350.0,2,2.0,10,1,Semi-Furnished,13793.0
+Aurangabad,Villa,1312.0,3,3.0,15,0,Semi-Furnished,29102.0
+Thane,Apartment,1245.0,3,3.0,4,0,Semi-Furnished,31837.0
+Nagpur,Apartment,1257.0,3,3.0,4,2,Unfurnished,27804.0
+Mumbai,Apartment,1418.0,4,4.0,19,2,Unfurnished,35091.0
+Nagpur,Independent House,775.0,3,3.0,26,0,Furnished,17906.0
+Mumbai,Apartment,1533.0,4,4.0,8,1,Semi-Furnished,42372.0
+Mumbai,Apartment,1274.0,4,3.0,17,1,Unfurnished,28606.0
+Nagpur,Apartment,1054.0,3,2.0,10,0,Semi-Furnished,24198.0
+Thane,Apartment,1148.0,1,1.0,1,1,Unfurnished,35182.0
+Nashik,Independent House,959.0,3,3.0,16,0,Unfurnished,13378.0
+Pune,Independent House,1178.0,3,3.0,8,1,Semi-Furnished,32497.0
+Aurangabad,Apartment,1384.0,3,3.0,14,1,Unfurnished,23992.0
+Nagpur,Apartment,604.0,1,1.0,25,2,Furnished,18179.0
+Pune,Independent House,995.0,2,2.0,22,1,Unfurnished,13013.0
+Nashik,Independent House,944.0,3,3.0,29,1,Semi-Furnished,23944.0
+Nashik,Villa,1125.0,3,2.0,29,1,Unfurnished,20025.0
+Aurangabad,Apartment,1021.0,3,3.0,30,1,Unfurnished,19304.0
+Pune,Villa,403.0,1,1.0,25,1,Unfurnished,15801.0
+Nagpur,Villa,1333.0,4,4.0,17,1,Unfurnished,32945.0
+Pune,Villa,1637.0,3,3.0,11,1,Furnished,41309.0
+Nashik,Apartment,847.0,2,2.0,8,1,Unfurnished,19965.0
+Aurangabad,Independent House,1208.0,1,1.0,21,1,Furnished,21464.0
+Thane,Apartment,851.0,2,1.0,28,2,Unfurnished,21138.0
+Thane,Independent House,1222.0,3,3.0,7,1,Semi-Furnished,30327.0
+Pune,Apartment,1050.0,3,2.0,15,3,Unfurnished,29149.0
+Aurangabad,Independent House,1597.0,4,3.0,15,3,Furnished,41418.0
+Thane,Apartment,907.0,2,2.0,30,0,Furnished,19361.0
+Pune,Apartment,1408.0,2,2.0,5,1,Unfurnished,32285.0
+Nagpur,Apartment,840.0,2,2.0,2,3,Furnished,21927.0
+Nagpur,Apartment,915.0,3,2.0,27,1,Semi-Furnished,20975.0
+Nashik,Apartment,1185.0,3,3.0,17,2,Unfurnished,30249.0
+Aurangabad,Independent House,459.0,1,1.0,9,1,Semi-Furnished,17736.0
+Pune,Independent House,770.0,3,2.0,1,1,Unfurnished,18245.0
+Thane,Independent House,1485.0,4,3.0,10,2,Unfurnished,38755.0
+Nagpur,Villa,853.0,2,2.0,24,1,Unfurnished,22750.0
+Nashik,Apartment,578.0,3,3.0,27,1,Unfurnished,15723.0
+Nagpur,Independent House,540.0,2,2.0,16,1,Unfurnished,15307.0
+Nashik,Apartment,1172.0,2,1.0,17,0,Semi-Furnished,26852.0
+Nagpur,Independent House,905.0,2,2.0,11,2,Unfurnished,17719.0
+Mumbai,Apartment,1159.0,3,2.0,23,1,Semi-Furnished,34055.0
+Pune,Apartment,350.0,1,1.0,9,1,Unfurnished,10584.0
+Nashik,Independent House,802.0,2,2.0,26,2,Unfurnished,19272.0
+Aurangabad,Independent House,809.0,1,1.0,26,0,Semi-Furnished,13164.0
+Pune,Apartment,1448.0,4,4.0,1,2,Furnished,36362.0
+Thane,Independent House,1501.0,3,3.0,10,1,Unfurnished,34823.0
+Pune,Apartment,1407.0,3,2.0,17,2,Furnished,30925.0
+Pune,Apartment,350.0,1,1.0,25,2,Furnished,5417.0
+Nagpur,Independent House,,3,2.0,28,0,Semi-Furnished,31236.0
+Nagpur,Apartment,1632.0,4,4.0,7,3,Semi-Furnished,31633.0
+Nagpur,Apartment,796.0,2,1.0,0,1,Unfurnished,16746.0
+Aurangabad,Apartment,1245.0,3,3.0,11,0,Unfurnished,26792.0
+Nagpur,Independent House,1306.0,3,3.0,15,0,Unfurnished,24664.0
+Mumbai,Apartment,955.0,2,2.0,1,1,Unfurnished,22847.0
+Mumbai,Apartment,1182.0,4,3.0,6,2,Unfurnished,34532.0
+Mumbai,Independent House,790.0,1,1.0,27,1,Furnished,16864.0
+Pune,Apartment,1194.0,3,3.0,14,1,Unfurnished,26521.0
+Nagpur,Apartment,1074.0,2,2.0,24,1,Semi-Furnished,20421.0
+Nagpur,Apartment,1240.0,4,3.0,10,2,Unfurnished,27934.0
+Nashik,Apartment,1921.0,5,5.0,16,1,Semi-Furnished,37620.0
+Aurangabad,Apartment,687.0,1,1.0,6,1,Semi-Furnished,13672.0
+Mumbai,Independent House,1626.0,3,3.0,20,1,Semi-Furnished,40953.0
+Pune,Apartment,1171.0,3,3.0,9,1,Unfurnished,31560.0
+Aurangabad,Independent House,1138.0,3,3.0,4,1,Semi-Furnished,23951.0
+Nagpur,Independent House,350.0,1,1.0,15,1,Unfurnished,11775.0
+Mumbai,Apartment,1540.0,3,3.0,3,1,Semi-Furnished,39103.0
+Thane,Apartment,647.0,1,1.0,9,1,Semi-Furnished,23247.0
+Pune,Independent House,737.0,1,1.0,1,3,Semi-Furnished,27665.0
+Pune,Apartment,1019.0,2,2.0,7,1,Semi-Furnished,24388.0
+Pune,Apartment,997.0,2,2.0,9,1,Furnished,24814.0
+Mumbai,Apartment,770.0,1,1.0,3,1,Unfurnished,19670.0
+Aurangabad,Independent House,1743.0,4,3.0,7,1,Unfurnished,38993.0
+Nashik,Apartment,1416.0,3,3.0,5,1,Unfurnished,
+Pune,Apartment,2147.0,4,4.0,18,2,Unfurnished,42389.0
+Pune,Villa,825.0,3,3.0,21,0,Unfurnished,19207.0
+Mumbai,Independent House,807.0,3,3.0,8,1,Unfurnished,23586.0
+Mumbai,Apartment,1964.0,4,4.0,28,2,Semi-Furnished,36103.0
+Nagpur,Independent House,608.0,1,1.0,1,1,Unfurnished,5227.0
+Mumbai,Independent House,1259.0,3,3.0,21,2,Semi-Furnished,31038.0
+Nashik,Independent House,1016.0,2,2.0,1,1,Furnished,22517.0
+Nagpur,Apartment,1035.0,3,3.0,25,0,Semi-Furnished,22967.0
+Nashik,Villa,551.0,1,,10,1,Furnished,18042.0
+Nagpur,Independent House,861.0,3,3.0,5,2,Semi-Furnished,20344.0
+Nagpur,Apartment,1969.0,5,5.0,17,3,Semi-Furnished,40516.0
+Mumbai,Apartment,1215.0,3,3.0,21,3,Unfurnished,28696.0
+Aurangabad,Apartment,1783.0,6,5.0,22,2,Furnished,43821.0
+Mumbai,Apartment,885.0,3,,30,1,Unfurnished,
+Mumbai,Apartment,1208.0,3,3.0,28,1,Semi-Furnished,29758.0
+Nagpur,Apartment,1424.0,3,3.0,29,1,Unfurnished,30640.0
+Mumbai,Independent House,1418.0,4,4.0,10,1,Unfurnished,41468.0
+Mumbai,Apartment,1072.0,2,2.0,0,1,Furnished,33400.0
+Nagpur,Apartment,1181.0,2,2.0,17,0,Furnished,24990.0
+Nashik,Apartment,1612.0,4,4.0,4,1,Semi-Furnished,36002.0
+Nagpur,Villa,1287.0,4,3.0,10,3,Furnished,31357.0
+Pune,Apartment,409.0,1,1.0,11,1,Semi-Furnished,12794.0
+Pune,Apartment,897.0,3,3.0,26,0,Furnished,22054.0
+Nashik,Apartment,689.0,1,1.0,2,0,Furnished,15540.0
+Aurangabad,Apartment,441.0,2,1.0,9,2,Furnished,14793.0
+Aurangabad,Apartment,1492.0,4,4.0,30,0,Semi-Furnished,30461.0
+Nagpur,Apartment,1603.0,3,3.0,18,1,Furnished,35950.0
+Nagpur,Apartment,829.0,2,1.0,1,3,Unfurnished,19479.0
+Pune,Apartment,1020.0,1,1.0,26,2,Furnished,25913.0
+Pune,Independent House,1985.0,5,5.0,14,2,Semi-Furnished,47969.0
+Nashik,Apartment,1087.0,3,2.0,6,3,Furnished,21273.0
+Mumbai,Apartment,1117.0,3,2.0,30,1,Semi-Furnished,28525.0
+Pune,Villa,1285.0,2,2.0,8,1,Unfurnished,27386.0
+Mumbai,Apartment,1701.0,4,4.0,29,2,Semi-Furnished,37438.0
+Pune,Independent House,1365.0,2,2.0,3,2,Semi-Furnished,22629.0
+Aurangabad,Apartment,1605.0,3,3.0,16,1,Unfurnished,36361.0
+Nashik,Apartment,749.0,2,2.0,29,1,Furnished,18478.0
+Aurangabad,Villa,1517.0,4,4.0,9,1,Furnished,36540.0
+Thane,Apartment,1120.0,4,4.0,21,2,Unfurnished,30556.0
+Nashik,Apartment,818.0,3,2.0,17,3,Unfurnished,22418.0
+Nashik,Apartment,1388.0,3,3.0,12,0,Unfurnished,27766.0
+Nashik,Apartment,2223.0,3,3.0,7,3,Semi-Furnished,39784.0
+Mumbai,Apartment,1248.0,4,4.0,21,0,Unfurnished,29329.0
+Thane,Apartment,1591.0,4,4.0,2,0,Semi-Furnished,28297.0
+Pune,Apartment,1047.0,5,5.0,30,1,Unfurnished,17550.0
+Pune,Independent House,506.0,3,3.0,21,0,Unfurnished,13644.0
+Nagpur,Apartment,1387.0,4,4.0,26,1,Furnished,32681.0
+Thane,Apartment,735.0,2,2.0,4,1,Semi-Furnished,17491.0
+Nagpur,Independent House,1064.0,2,2.0,1,1,Semi-Furnished,21796.0
+Thane,Apartment,1982.0,4,4.0,6,2,Semi-Furnished,44943.0
+Pune,Villa,402.0,1,1.0,0,1,Furnished,20798.0
+Thane,Independent House,1309.0,3,3.0,29,2,Unfurnished,33260.0
+Nagpur,Independent House,1374.0,2,2.0,27,1,Unfurnished,27716.0
+Nagpur,Apartment,1293.0,3,3.0,0,2,Semi-Furnished,28845.0
+Aurangabad,Independent House,912.0,3,2.0,19,0,Unfurnished,17713.0
+Pune,Apartment,1237.0,2,1.0,23,1,Unfurnished,26709.0
+Pune,Independent House,759.0,2,2.0,19,2,Semi-Furnished,30096.0
+Nagpur,Apartment,1810.0,4,3.0,7,1,Semi-Furnished,34021.0
+Nagpur,Apartment,1227.0,3,3.0,27,2,Unfurnished,27283.0
+Aurangabad,Apartment,1712.0,3,3.0,18,1,Semi-Furnished,34846.0
+Mumbai,Apartment,1037.0,2,2.0,25,1,Semi-Furnished,16753.0
+Aurangabad,Villa,1524.0,2,2.0,7,2,Unfurnished,30600.0
+Pune,Apartment,1450.0,3,3.0,28,1,Furnished,26557.0
+Mumbai,Apartment,680.0,2,2.0,15,1,Furnished,24306.0
+Thane,Independent House,1826.0,5,4.0,12,1,Semi-Furnished,37534.0
+Thane,Independent House,2296.0,6,5.0,16,2,Semi-Furnished,53742.0
+Mumbai,Apartment,1608.0,3,3.0,18,2,Unfurnished,34856.0
+Nashik,Independent House,596.0,2,2.0,26,1,Furnished,15575.0
+Nagpur,Apartment,807.0,2,2.0,10,3,Furnished,26746.0
+Pune,Independent House,350.0,1,1.0,3,1,Semi-Furnished,21581.0
+Mumbai,Apartment,820.0,2,2.0,12,1,Semi-Furnished,20263.0
+Pune,Apartment,1905.0,4,4.0,22,2,Semi-Furnished,34486.0
+Pune,Villa,1595.0,3,3.0,14,1,Semi-Furnished,35948.0
+Nashik,Villa,756.0,3,3.0,19,2,Semi-Furnished,27153.0
+Nagpur,Independent House,630.0,3,3.0,16,2,Unfurnished,14409.0
+Thane,Apartment,888.0,1,1.0,21,2,Unfurnished,23204.0
+Nagpur,Independent House,1616.0,4,4.0,23,3,Furnished,34314.0
+Nashik,Apartment,1368.0,3,3.0,29,3,Unfurnished,22411.0
+Mumbai,Apartment,1789.0,5,4.0,23,2,Unfurnished,42416.0
+Nashik,Apartment,891.0,2,1.0,22,2,Semi-Furnished,13364.0
+Pune,Apartment,1213.0,2,2.0,26,1,Semi-Furnished,21114.0
+Pune,Apartment,862.0,2,2.0,16,2,Semi-Furnished,22148.0
+Mumbai,Apartment,1078.0,2,2.0,4,3,Unfurnished,25618.0
+Thane,Apartment,1031.0,3,3.0,1,1,Furnished,30018.0
+Nashik,Independent House,1037.0,2,2.0,11,0,Furnished,23733.0
+Nagpur,Independent House,1409.0,3,3.0,14,1,Unfurnished,30122.0
+Nagpur,Independent House,963.0,1,1.0,28,1,Semi-Furnished,19022.0
+Nagpur,Independent House,1101.0,3,2.0,29,0,Furnished,31860.0
+Pune,Apartment,788.0,2,2.0,17,2,Semi-Furnished,24625.0
+Nagpur,Villa,1668.0,2,2.0,24,1,Unfurnished,33101.0
+Thane,Independent House,1886.0,4,4.0,25,0,Semi-Furnished,43037.0
+Pune,Apartment,1985.0,4,4.0,13,1,Furnished,42745.0
+Pune,Apartment,1506.0,4,4.0,24,1,Unfurnished,30613.0
+Nagpur,Apartment,1149.0,3,3.0,19,0,Semi-Furnished,24620.0
+Pune,Apartment,773.0,2,2.0,7,1,Semi-Furnished,21585.0
+Mumbai,Apartment,722.0,2,2.0,25,1,Semi-Furnished,18945.0
+Pune,Apartment,1132.0,3,3.0,29,0,Unfurnished,20897.0
+Nagpur,Apartment,644.0,2,1.0,25,0,Unfurnished,14382.0
+Nashik,Villa,1485.0,4,4.0,12,1,Semi-Furnished,32533.0
+Thane,Villa,1271.0,3,3.0,6,2,Semi-Furnished,31359.0
+Nagpur,Apartment,602.0,1,1.0,19,0,Unfurnished,7877.0
+Nagpur,Independent House,1074.0,3,2.0,5,2,Semi-Furnished,26671.0
+Nashik,Apartment,1523.0,3,3.0,17,1,Unfurnished,28507.0
+Pune,Apartment,1651.0,3,3.0,19,1,Unfurnished,30856.0
+Nagpur,Apartment,1259.0,3,3.0,30,1,Unfurnished,28034.0
+Nagpur,Apartment,1436.0,4,4.0,29,2,Semi-Furnished,20613.0
+Thane,Independent House,1306.0,2,1.0,7,1,Unfurnished,23072.0
+Nashik,Independent House,981.0,2,2.0,2,1,Semi-Furnished,25261.0
+Mumbai,Apartment,1235.0,3,3.0,17,1,Unfurnished,29320.0
+Nagpur,Apartment,1225.0,2,2.0,16,2,Unfurnished,24644.0
+Thane,Apartment,929.0,2,2.0,28,1,Furnished,26469.0
+Pune,Apartment,1277.0,3,3.0,29,1,Semi-Furnished,23397.0
+Pune,Apartment,1165.0,3,2.0,3,1,Semi-Furnished,27643.0
+Aurangabad,Independent House,1334.0,3,3.0,15,1,Semi-Furnished,29463.0
+Aurangabad,Apartment,1180.0,3,3.0,30,3,Unfurnished,20678.0
+Nagpur,Independent House,1171.0,3,3.0,4,1,Semi-Furnished,23337.0
+Mumbai,Apartment,419.0,1,1.0,3,2,Semi-Furnished,17478.0
+Pune,Apartment,2158.0,4,4.0,13,0,Unfurnished,45176.0
+Thane,Independent House,1476.0,4,4.0,1,1,Semi-Furnished,40869.0
+Pune,Villa,1358.0,4,4.0,2,3,Semi-Furnished,36973.0
+Pune,Apartment,1912.0,5,5.0,20,2,Unfurnished,41401.0
+Nashik,Apartment,1592.0,4,4.0,25,2,Semi-Furnished,32586.0
+Thane,Independent House,1376.0,4,4.0,8,0,Unfurnished,28949.0
+Mumbai,Apartment,1451.0,3,3.0,14,2,Unfurnished,31396.0
+Mumbai,Apartment,1874.0,5,5.0,18,1,Unfurnished,37069.0
+Nagpur,Apartment,1287.0,4,4.0,20,0,Furnished,31993.0
+Pune,Apartment,613.0,1,1.0,26,1,Unfurnished,13766.0
+Aurangabad,Apartment,546.0,2,1.0,7,2,Semi-Furnished,10345.0
+Nagpur,Independent House,1755.0,5,5.0,9,1,Furnished,42213.0
+Thane,Villa,1094.0,2,2.0,23,1,Semi-Furnished,27923.0
+Thane,Apartment,1402.0,5,5.0,22,3,Semi-Furnished,36820.0
+Mumbai,Independent House,1141.0,3,3.0,10,0,Unfurnished,34561.0
+Pune,Independent House,1364.0,3,3.0,13,1,Semi-Furnished,34973.0
+Thane,Villa,823.0,2,2.0,21,1,Semi-Furnished,20678.0
+Aurangabad,Villa,1373.0,4,4.0,4,2,Semi-Furnished,36309.0
+Nashik,Apartment,350.0,1,1.0,12,1,Unfurnished,13756.0
+Nagpur,Apartment,1061.0,3,2.0,30,2,Semi-Furnished,27754.0
+Mumbai,Independent House,609.0,1,1.0,27,1,Unfurnished,15081.0
+Aurangabad,Apartment,1177.0,2,2.0,17,1,Semi-Furnished,25309.0
+Nagpur,Independent House,1214.0,3,3.0,21,3,Semi-Furnished,21833.0
+Pune,Independent House,1110.0,3,3.0,5,2,Semi-Furnished,30663.0
+Pune,Independent House,1236.0,2,2.0,2,1,Semi-Furnished,25714.0
+Aurangabad,Apartment,436.0,1,1.0,29,2,Semi-Furnished,6685.0
+Nagpur,Apartment,721.0,3,3.0,23,1,Semi-Furnished,19680.0
+Nashik,Apartment,1081.0,3,3.0,6,1,Semi-Furnished,20560.0
+Mumbai,Apartment,1331.0,2,2.0,9,1,Furnished,40502.0
+Nashik,Independent House,1278.0,4,3.0,15,1,Unfurnished,30053.0
+Nagpur,Apartment,453.0,1,1.0,6,1,Semi-Furnished,15543.0
+Thane,Apartment,1712.0,3,3.0,13,2,Semi-Furnished,34366.0
+Nagpur,Apartment,1120.0,3,3.0,17,3,Furnished,25993.0
+Aurangabad,Apartment,1843.0,5,5.0,26,2,Furnished,51330.0
+Nagpur,Independent House,1450.0,4,4.0,13,1,Unfurnished,28138.0
+Nashik,Independent House,1649.0,5,5.0,7,1,Semi-Furnished,40004.0
+Pune,Apartment,1386.0,4,4.0,11,1,Unfurnished,36122.0
+Pune,Apartment,970.0,2,2.0,30,1,Semi-Furnished,25658.0
+Aurangabad,Apartment,1054.0,3,3.0,0,2,Semi-Furnished,30373.0
+Pune,Apartment,1528.0,5,4.0,7,2,Semi-Furnished,36703.0
+Mumbai,Apartment,1013.0,4,3.0,25,0,Unfurnished,25194.0
+Mumbai,Independent House,366.0,1,1.0,26,2,Unfurnished,10546.0
+Nagpur,Independent House,1161.0,3,3.0,4,1,Semi-Furnished,32350.0
+Nashik,Apartment,1262.0,3,3.0,17,1,Unfurnished,31126.0
+Thane,Apartment,1349.0,4,4.0,1,3,Semi-Furnished,33862.0
+Pune,Apartment,1453.0,4,3.0,2,1,Unfurnished,29505.0
+Aurangabad,Apartment,1999.0,5,4.0,14,1,Furnished,41557.0
+Nagpur,Villa,532.0,1,1.0,21,1,Furnished,16208.0
+Mumbai,Apartment,1901.0,5,5.0,2,2,Semi-Furnished,44675.0
+Nagpur,Apartment,1460.0,3,3.0,21,1,Unfurnished,31770.0
+Nagpur,Villa,1155.0,3,2.0,21,2,Unfurnished,23506.0
+Mumbai,Villa,592.0,1,1.0,25,1,Semi-Furnished,21328.0
+Nagpur,Apartment,1189.0,3,3.0,12,3,Unfurnished,23335.0
+Thane,Apartment,1410.0,3,3.0,9,1,Furnished,32777.0
+Nashik,Apartment,1140.0,3,3.0,8,0,Furnished,24151.0
+Pune,Apartment,962.0,1,1.0,1,3,Unfurnished,27068.0
+Mumbai,Apartment,905.0,2,2.0,4,2,Semi-Furnished,20633.0
+Nagpur,Apartment,823.0,2,1.0,25,1,Furnished,20653.0
+Nashik,Villa,1425.0,4,4.0,27,2,Unfurnished,34400.0
+Aurangabad,Apartment,1396.0,4,4.0,10,2,Unfurnished,31309.0
+Aurangabad,Apartment,1557.0,4,4.0,25,0,Semi-Furnished,31908.0
+Nagpur,Apartment,829.0,2,2.0,10,2,Semi-Furnished,21783.0
+Nagpur,Apartment,1716.0,4,3.0,4,0,Semi-Furnished,39638.0
+Nashik,Apartment,2197.0,6,5.0,11,0,Semi-Furnished,51545.0
+Pune,Villa,1196.0,4,4.0,28,0,Unfurnished,19654.0
+Thane,Villa,1635.0,4,4.0,24,3,Furnished,37594.0
+Mumbai,Villa,599.0,2,2.0,26,0,Unfurnished,22874.0
+Mumbai,Apartment,2153.0,5,5.0,28,1,Semi-Furnished,49128.0
+Nashik,Villa,1418.0,3,3.0,4,1,Semi-Furnished,34172.0
+Aurangabad,Villa,1672.0,3,2.0,8,1,Semi-Furnished,36468.0
+Pune,Apartment,1277.0,2,2.0,25,2,Furnished,29642.0
+Mumbai,Apartment,489.0,1,1.0,11,2,Semi-Furnished,14938.0
+Nagpur,Independent House,1361.0,4,4.0,20,2,Furnished,34357.0
+Thane,Apartment,1151.0,3,2.0,27,2,Semi-Furnished,28874.0
+Aurangabad,Independent House,1541.0,3,3.0,9,0,Unfurnished,33368.0
+Nagpur,Apartment,802.0,2,2.0,11,2,Unfurnished,15415.0
+Pune,Apartment,350.0,1,,13,1,Furnished,16869.0
+Aurangabad,Independent House,1123.0,3,3.0,20,1,Semi-Furnished,30227.0
+Mumbai,Apartment,1012.0,2,2.0,22,0,Unfurnished,21780.0
+Pune,Apartment,1460.0,4,4.0,13,1,Semi-Furnished,37962.0
+Pune,Apartment,792.0,1,1.0,1,2,Semi-Furnished,20561.0
+Nashik,Apartment,993.0,1,1.0,8,1,Semi-Furnished,23415.0
+Nashik,Apartment,997.0,3,3.0,8,1,Unfurnished,23550.0
+Nagpur,Apartment,844.0,3,3.0,30,3,Semi-Furnished,21441.0
+Pune,Apartment,1388.0,3,3.0,15,3,Unfurnished,28737.0
+Aurangabad,Apartment,1035.0,1,1.0,0,0,Semi-Furnished,20870.0
+Aurangabad,Apartment,946.0,3,3.0,4,1,Unfurnished,20992.0
+Nashik,Independent House,865.0,2,2.0,4,0,Unfurnished,23021.0
+Aurangabad,Independent House,1025.0,4,4.0,25,0,Semi-Furnished,22678.0
+Nashik,Apartment,1798.0,5,5.0,2,0,Semi-Furnished,34347.0
+Aurangabad,Apartment,1053.0,2,1.0,5,2,Furnished,21133.0
+Pune,Independent House,876.0,2,1.0,12,2,Unfurnished,23387.0
+Nagpur,Apartment,1197.0,3,3.0,2,1,Semi-Furnished,28372.0
+Nagpur,Independent House,1489.0,3,3.0,10,0,Unfurnished,24808.0
+Mumbai,Independent House,1157.0,4,4.0,26,1,Unfurnished,30121.0
+Nagpur,Apartment,1328.0,4,,21,1,Semi-Furnished,19523.0
+Aurangabad,Villa,1419.0,3,3.0,4,1,Unfurnished,34435.0
+Nagpur,Apartment,1471.0,4,4.0,23,1,Unfurnished,36952.0
+Aurangabad,Apartment,1248.0,2,1.0,24,3,Semi-Furnished,29467.0
+Pune,Villa,573.0,2,2.0,12,1,Semi-Furnished,22129.0
+Nagpur,Apartment,1104.0,2,2.0,17,0,Semi-Furnished,21728.0
+Pune,Apartment,881.0,3,3.0,12,2,Semi-Furnished,17172.0
+Nagpur,Villa,1460.0,3,2.0,15,0,Semi-Furnished,35002.0
+Nagpur,Villa,1692.0,4,,16,0,Semi-Furnished,38188.0
+Nagpur,Independent House,996.0,3,3.0,15,1,Furnished,22720.0
+Thane,Apartment,1464.0,4,4.0,26,1,Semi-Furnished,22740.0
+Pune,Apartment,1310.0,3,3.0,25,0,Furnished,23517.0
+Mumbai,Independent House,1057.0,3,3.0,19,1,Semi-Furnished,27187.0
+Nagpur,Apartment,1739.0,3,3.0,27,1,Semi-Furnished,32928.0
+Nagpur,Independent House,961.0,2,2.0,0,1,Semi-Furnished,20614.0
+Mumbai,Independent House,866.0,2,2.0,18,0,Unfurnished,20999.0
+Pune,Independent House,788.0,2,2.0,26,1,Unfurnished,17373.0
+Pune,Apartment,1594.0,3,3.0,25,2,Unfurnished,35025.0
+Nagpur,Independent House,840.0,3,3.0,26,3,Semi-Furnished,22212.0
+Nashik,Villa,835.0,2,2.0,28,0,Unfurnished,15957.0
+Thane,Apartment,1601.0,3,3.0,1,1,Semi-Furnished,35274.0
+Pune,Apartment,1299.0,2,2.0,25,1,Unfurnished,25119.0
+Pune,Independent House,1086.0,2,2.0,27,2,Unfurnished,26212.0
+Pune,Apartment,794.0,1,1.0,17,1,Unfurnished,15019.0
+Nagpur,Apartment,1249.0,2,2.0,16,1,Furnished,36765.0
+Pune,Apartment,706.0,3,3.0,2,1,Unfurnished,17698.0
+Aurangabad,Independent House,1232.0,3,3.0,2,1,Furnished,24988.0
+Nagpur,Independent House,1211.0,4,4.0,7,2,Furnished,29202.0
+Aurangabad,Independent House,1120.0,1,1.0,17,1,Unfurnished,21599.0
+Nagpur,Apartment,1230.0,3,3.0,11,3,Semi-Furnished,31211.0
+Mumbai,Apartment,1406.0,4,4.0,4,1,Semi-Furnished,37773.0
+Nashik,Villa,396.0,1,1.0,1,1,Unfurnished,14305.0
+Pune,Apartment,712.0,2,2.0,24,3,Semi-Furnished,14898.0
+Aurangabad,Villa,1453.0,4,3.0,15,2,Furnished,31794.0
+Nashik,Apartment,1086.0,3,3.0,23,0,Semi-Furnished,25008.0
+Mumbai,Apartment,1505.0,3,3.0,7,1,Furnished,42023.0
+Pune,Independent House,1860.0,5,5.0,28,0,Unfurnished,31710.0
+Nagpur,Apartment,1800.0,5,5.0,12,3,Furnished,38156.0
+Mumbai,Apartment,1564.0,3,3.0,2,1,Semi-Furnished,38628.0
+Nagpur,Apartment,1194.0,3,3.0,5,2,Furnished,28232.0
+Aurangabad,Independent House,1647.0,4,4.0,2,1,Unfurnished,32890.0
+Aurangabad,Apartment,903.0,1,1.0,14,1,Semi-Furnished,18904.0
+Mumbai,Apartment,1236.0,3,3.0,2,2,Semi-Furnished,26945.0
+Nashik,Apartment,1046.0,2,2.0,9,0,Furnished,20943.0
+Nashik,Villa,958.0,3,2.0,23,2,Furnished,34399.0
+Pune,Villa,846.0,1,1.0,16,1,Semi-Furnished,13511.0
+Nagpur,Apartment,1331.0,4,4.0,10,1,Furnished,27698.0
+Pune,Apartment,514.0,2,2.0,5,2,Semi-Furnished,18905.0
+Mumbai,Apartment,350.0,1,1.0,0,1,Unfurnished,19485.0
+Nashik,Independent House,1571.0,3,3.0,29,2,,41418.0
+Nashik,Independent House,1323.0,4,4.0,13,3,Unfurnished,36786.0
+Nagpur,Apartment,1497.0,3,3.0,13,1,Unfurnished,33898.0
+Thane,Apartment,1103.0,3,3.0,13,0,Semi-Furnished,23395.0
+Nagpur,Apartment,1350.0,3,2.0,2,1,Semi-Furnished,36111.0
+Nagpur,Apartment,948.0,1,1.0,22,2,Furnished,22792.0
+Nagpur,Apartment,936.0,3,2.0,12,1,Semi-Furnished,17577.0
+Mumbai,Apartment,686.0,2,2.0,16,0,Furnished,19049.0
+Thane,Villa,1900.0,4,4.0,4,1,Semi-Furnished,50674.0
+Nashik,Apartment,753.0,2,2.0,9,1,Semi-Furnished,17899.0
+Mumbai,Apartment,1808.0,6,5.0,18,1,Furnished,45793.0
+Aurangabad,Independent House,648.0,1,1.0,3,1,Unfurnished,9948.0
+Thane,Independent House,775.0,3,3.0,5,2,Unfurnished,21839.0
+Mumbai,Independent House,1661.0,4,4.0,10,1,Unfurnished,42829.0
+Aurangabad,Villa,1394.0,3,3.0,27,1,Semi-Furnished,29484.0
+Thane,Villa,1324.0,4,4.0,10,1,Unfurnished,27650.0
+Nagpur,Apartment,765.0,2,2.0,0,1,Semi-Furnished,14149.0
+Mumbai,Apartment,1555.0,4,4.0,9,3,Semi-Furnished,38281.0
+Nashik,Apartment,793.0,1,1.0,16,1,Furnished,14607.0
+Mumbai,Apartment,1278.0,3,3.0,28,0,Semi-Furnished,27561.0
+Pune,Apartment,851.0,2,2.0,10,1,Unfurnished,20108.0
+Pune,Apartment,1797.0,4,4.0,22,0,Unfurnished,35874.0
+Aurangabad,Independent House,1318.0,2,2.0,8,1,Semi-Furnished,33272.0
+Aurangabad,Apartment,1712.0,5,5.0,5,0,Unfurnished,40734.0
+Nagpur,Independent House,1087.0,2,2.0,28,1,Unfurnished,25161.0
+Nashik,Villa,855.0,2,2.0,24,0,Unfurnished,16323.0
+Nashik,Apartment,581.0,1,1.0,4,2,Furnished,18018.0
+Pune,Independent House,1257.0,3,3.0,23,1,Semi-Furnished,26214.0
+Pune,Apartment,1649.0,2,2.0,27,2,Semi-Furnished,39158.0
+Pune,Apartment,1374.0,4,4.0,28,1,Furnished,28063.0
+Nashik,Apartment,855.0,2,2.0,14,1,Semi-Furnished,18895.0
+Pune,Apartment,964.0,2,2.0,28,1,Furnished,24629.0
+Nashik,Apartment,964.0,4,4.0,22,1,Unfurnished,21759.0
+Nashik,Apartment,1139.0,3,3.0,16,0,Semi-Furnished,19703.0
+Thane,Independent House,1442.0,4,4.0,6,1,Furnished,34831.0
+Nashik,Independent House,1209.0,3,3.0,6,0,Unfurnished,33862.0
+Nagpur,Villa,1449.0,4,4.0,22,1,Unfurnished,33361.0
+Nagpur,Villa,1336.0,3,2.0,15,2,Semi-Furnished,31776.0
+Mumbai,Independent House,727.0,3,3.0,18,1,Furnished,28739.0
+Nagpur,Independent House,1190.0,2,2.0,28,2,Unfurnished,25928.0
+Pune,Apartment,734.0,1,1.0,8,1,Semi-Furnished,10752.0
+Pune,Apartment,1191.0,3,3.0,21,2,Furnished,29570.0
+Nagpur,Independent House,1333.0,5,5.0,29,1,Furnished,25060.0
+Nagpur,Apartment,827.0,2,2.0,2,3,Semi-Furnished,26236.0
+Nagpur,Villa,601.0,2,2.0,22,3,Furnished,21625.0
+Nagpur,Apartment,1240.0,3,3.0,25,1,Furnished,24327.0
+Thane,Villa,1102.0,2,2.0,25,0,Unfurnished,25783.0
+Pune,Apartment,1638.0,4,4.0,7,1,Semi-Furnished,30373.0
+Thane,Apartment,879.0,3,3.0,1,1,Unfurnished,18751.0
+Nagpur,Independent House,,3,3.0,3,1,Unfurnished,36186.0
+Mumbai,Apartment,1426.0,3,3.0,20,1,Unfurnished,37793.0
+Mumbai,Apartment,523.0,2,2.0,2,1,Unfurnished,13176.0
+Mumbai,Apartment,871.0,2,1.0,17,1,Semi-Furnished,24489.0
+Aurangabad,Apartment,1165.0,3,3.0,20,1,Unfurnished,24064.0
+Pune,Independent House,1102.0,2,2.0,11,1,Semi-Furnished,26545.0
+Nashik,Independent House,781.0,2,2.0,18,2,Semi-Furnished,22636.0
+Nagpur,Apartment,394.0,1,1.0,4,3,Unfurnished,15025.0
+Aurangabad,Apartment,1023.0,3,3.0,7,1,Unfurnished,24410.0
+Mumbai,Independent House,1058.0,2,2.0,7,1,Semi-Furnished,28777.0
+Nagpur,Apartment,1392.0,3,3.0,23,1,Semi-Furnished,30244.0
+Pune,Independent House,1232.0,4,4.0,28,1,Unfurnished,27508.0
+Nagpur,Villa,703.0,1,1.0,1,1,Unfurnished,21345.0
+Nashik,Independent House,1476.0,3,3.0,6,1,Unfurnished,32872.0
+Pune,Apartment,904.0,2,,1,1,Furnished,17662.0
+Mumbai,Independent House,1551.0,3,2.0,1,1,Unfurnished,35583.0
+Mumbai,Apartment,956.0,3,3.0,12,0,Semi-Furnished,32058.0
+Pune,Independent House,923.0,3,3.0,3,1,Furnished,26209.0
+Thane,Apartment,1149.0,3,2.0,19,1,Semi-Furnished,28317.0
+Nashik,Apartment,1473.0,4,3.0,12,1,Semi-Furnished,28504.0
+Mumbai,Apartment,1260.0,3,3.0,2,1,Furnished,33981.0
+Nagpur,Apartment,609.0,2,2.0,2,1,Semi-Furnished,17888.0
+Pune,Independent House,1557.0,4,4.0,20,3,Unfurnished,34509.0
+Pune,Apartment,872.0,4,3.0,1,1,Furnished,29138.0
+Nashik,Villa,549.0,1,1.0,26,2,Furnished,13593.0
+Nagpur,Apartment,442.0,1,1.0,2,1,Furnished,15560.0
+Nagpur,Independent House,1695.0,5,4.0,28,2,Semi-Furnished,37520.0
+Aurangabad,Apartment,1787.0,4,4.0,16,2,Unfurnished,35432.0
+Pune,Apartment,924.0,1,1.0,23,1,Semi-Furnished,17468.0
+Pune,Apartment,1030.0,3,3.0,27,2,Unfurnished,22494.0
+Nagpur,Villa,1128.0,3,2.0,11,3,Unfurnished,28585.0
+Nagpur,Apartment,625.0,2,1.0,29,2,Semi-Furnished,16047.0
+Pune,Apartment,1165.0,3,2.0,3,1,Semi-Furnished,27643.0
+Nashik,Apartment,1038.0,2,2.0,13,3,Semi-Furnished,31220.0
+Nagpur,Apartment,1469.0,3,3.0,7,2,Unfurnished,30971.0
+Nashik,Independent House,1088.0,2,1.0,7,0,Unfurnished,21427.0
+Nagpur,Apartment,690.0,2,1.0,30,0,Unfurnished,15154.0
+Aurangabad,Villa,1140.0,4,4.0,6,2,Furnished,34946.0
+Nashik,Villa,2072.0,5,5.0,20,1,Semi-Furnished,41389.0
+Mumbai,Independent House,1655.0,5,5.0,25,1,Furnished,39748.0
