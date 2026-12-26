@@ -2,7 +2,7 @@
 
 Welcome to my Supervised Machine Learning Practice repository!
 
-This repository contains 22 hands-on Python practice projects focused on understanding and implementing supervised machine learning algorithms using real-world and practice datasets.
+This repository contains 24 hands-on Python practice projects focused on understanding and implementing supervised machine learning algorithms using real-world and practice datasets.
 
 ## Technologies & Libraries
 
