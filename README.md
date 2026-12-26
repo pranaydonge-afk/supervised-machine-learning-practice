@@ -20,6 +20,7 @@ This repository contains 24 hands-on Python practice projects focused on underst
 - Multiple Linear Regression
 - Decision Tree Regressor
 - Random Forest Regressor
+- Random Forest Classifier
 
 ### Classification
 - Logistic Regression
