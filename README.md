@@ -2,7 +2,7 @@
 
 Welcome to my Supervised Machine Learning Practice repository!
 
-This repository contains 24 hands-on Python practice projects focused on understanding and implementing supervised machine learning algorithms using real-world and practice datasets.
+This repository contains 24 hands-on Python practice projects focused on learning, implementing, and evaluating supervised machine learning algorithms using real-world and practice datasets.
 
 ## Technologies & Libraries
 
@@ -20,7 +20,6 @@ This repository contains 24 hands-on Python practice projects focused on underst
 - Multiple Linear Regression
 - Decision Tree Regressor
 - Random Forest Regressor
-- Random Forest Classifier
 
 ### Classification
 - Logistic Regression
@@ -37,7 +36,16 @@ This repository contains 24 hands-on Python practice projects focused on underst
 - Model Training and Prediction
 - Model Evaluation
 - Hyperparameter Tuning
+- Feature Importance
 - Data Visualization
+
+## Projects Included
+
+The repository includes practical implementations using different datasets, including:
+
+- Credit Card Fraud Detection using Random Forest
+- Bank Marketing Prediction using Random Forest
+- Classification and Regression practice projects
 
 ## Repository Structure
 
@@ -47,7 +55,7 @@ This repository contains 24 hands-on Python practice projects focused on underst
 
 ## Objective
 
-The main objective of this repository is to develop practical knowledge of supervised machine learning, understand different algorithms, and improve Python programming and problem-solving skills.
+The main objective of this repository is to develop practical knowledge of supervised machine learning, understand different algorithms, improve Python programming skills, and gain hands-on experience in solving machine learning problems.
 
 ## Connect With Me
 
